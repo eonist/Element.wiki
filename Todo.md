@@ -2,3 +2,4 @@
 - [ ] Start adding Swift code to this repo base on the code on BitBucket
 - [ ] Sync this wiki to mac mini and macbook.
 - [ ] We need gitSync to work with private repos, so that we can upload Element to bitbucket.
+- [ ] Add the xcode libs to bitbucket priv repo
