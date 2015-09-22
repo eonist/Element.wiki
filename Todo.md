@@ -5,3 +5,4 @@
 - [ ] Add the xcode libs to bitbucket priv repo
 - [ ] TODO: mostly this project will consist off research post in wiki and issues, about regexp, super class tests, database integration, svg drawing, graphics drawing etc, to see if Element is even viable to be made for swift.
 - [ ] Todo: other people must have writtem swift gotchas / guides, find them
+- [ ] TODO: research optional chaining: [here](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/OptionalChaining.html) 
