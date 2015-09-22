@@ -2,3 +2,4 @@
 
 xcode-select -p
 xcode-select -s "path to xcode"
+- do xcrun
