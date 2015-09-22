@@ -7,4 +7,5 @@ xcrun swift
 - to get help:
 :help
 
--to run a .swift doc:
+-to run a .swift doc: (remember to use the println method to show a response in cmd line)
+xcrun swift someDoc.swift
