@@ -2,4 +2,7 @@
 
 xcode-select -p
 xcode-select -s "path to xcode"
-- do xcrun
+- to start repl in rhe cmd line:
+xcrun swift
+- to get help:
+:help
