@@ -6,3 +6,5 @@ xcode-select -s "path to xcode"
 xcrun swift
 - to get help:
 :help
+
+-to run a .swift doc:
