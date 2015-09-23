@@ -3,23 +3,23 @@
 - [ ] Sync this wiki to mac mini and macbook.
 - [ ] We need gitSync to work with private repos, so that we can upload Element to bitbucket.
 - [ ] Add the xcode libs to bitbucket priv repo
-- [ ] TODO: mostly this project will consist off research post in wiki and issues, about regexp, super class tests, database integration, svg drawing, graphics drawing etc, to see if Element is even viable to be made for swift.
-- [ ] Todo: other people must have writtem swift gotchas / guides, find them
-- [ ] TODO: research optional chaining: [here](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/OptionalChaining.html) 
-- [ ] TODO: research interface builder
-- [ ] TODO: custom operators
-- [x] TODO: how do you throw an error in swift
-- [ ] TODO: can you use is type in conjunction with Protocols
-- [ ] TODO: naming scheme for protocols, IPlayble or?
-- [ ] TODO: how do you use a windown in swift, do you have access to evry part of it?
-- [ ] TODO: does custom windows have a shadow? do extensive research into the window in swift
-- [ ] TODO: does swift have display containers, and can you querry them for childrens? parent?
-- [ ] TODO: how do you deal with events in swift? can you obtain targets from events, bubbling etc?
-- [ ] TODO: what is the prefered commenting style in swift? javadoc or?
-- [ ] TODO: does swift have typeOf?
-- [ ] TODO: can you get classtype from class path?
-- [ ] TODO: class derived from instance
-- [ ] TODO: qualifiedSuperclassName?
-- [ ] TODO: qualifiedClassName
-- [ ] TODO: does swift have arry methods such as pop, shift, unshift etc?
-- [ ] 
+- [ ] mostly this project will consist off research post in wiki and issues, about regexp, super class tests, database integration, svg drawing, graphics drawing etc, to see if Element is even viable to be made for swift.
+- [ ] other people must have writtem swift gotchas / guides, find them
+- [ ] research optional chaining: [here](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/OptionalChaining.html) 
+- [ ] research interface builder
+- [ ] custom operators
+- [x] how do you throw an error in swift
+- [ ] can you use is type in conjunction with Protocols
+- [ ] naming scheme for protocols, IPlayble or?
+- [ ] how do you use a windown in swift, do you have access to evry part of it?
+- [ ] does custom windows have a shadow? do extensive research into the window in swift
+- [ ] does swift have display containers, and can you querry them for childrens? parent?
+- [ ] how do you deal with events in swift? can you obtain targets from events, bubbling etc?
+- [ ] what is the prefered commenting style in swift? javadoc or?
+- [ ] does swift have typeOf?
+- [ ] can you get classtype from class path?
+- [ ] class derived from instance
+- [ ] qualifiedSuperclassName?
+- [ ] qualifiedClassName
+- [ ] does swift have arry methods such as pop, shift, unshift etc?
+- [ ] does swift hav NaN values when dealing with numbers? or do you use nil for this? whatabout negative NaN?
