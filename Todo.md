@@ -22,3 +22,4 @@
 - [ ] TODO: qualifiedSuperclassName?
 - [ ] TODO: qualifiedClassName
 - [ ] TODO: does swift have arry methods such as pop, shift, unshift etc?
+- [ ] 
