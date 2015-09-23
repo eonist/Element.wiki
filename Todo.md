@@ -13,3 +13,4 @@
 - [ ] TODO: naming scheme for protocols, IPlayble or?
 - [ ] TODO: how do you use a windown in swift, do you have access to evry part of it?
 - [ ] TODO: does custom windows have a shadow? do extensive research into the window in swift
+- [ ] TODO: how do you 
