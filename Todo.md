@@ -25,3 +25,4 @@
 - [ ] does swift hav NaN values when dealing with numbers? or do you use nil for this? whatabout negative NaN?
 - [ ] how do you dispatch an event with swift, dispatch protocol?
 - [ ] how do you make stopPropagation working in swift?
+- [ ] how does the text elemnt work in swift is it as extensive as in other languages?
