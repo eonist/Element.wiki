@@ -21,3 +21,4 @@
 - [ ] TODO: class derived from instance
 - [ ] TODO: qualifiedSuperclassName?
 - [ ] TODO: qualifiedClassName
+- [ ] TODO: does 
