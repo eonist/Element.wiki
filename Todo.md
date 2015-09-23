@@ -16,4 +16,6 @@
 - [ ] TODO: does swift have display containers, and can you querry them for childrens? parent?
 - [ ] TODO: how do you deal with events in swift? can you obtain targets from events, bubbling etc?
 - [ ] TODO: what is the prefered commenting style in swift? javadoc or?
-- [ ] TODO: does swift have typeOf
+- [ ] TODO: does swift have typeOf?
+- [ ] TODO: can you get classtype from class path?
+- [ ] TODO: 
