@@ -8,4 +8,4 @@
 - [ ] TODO: research optional chaining: [here](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/OptionalChaining.html) 
 - [ ] TODO: research interface builder
 - [ ] TODO: custom operators
-- [ ] TODO: 
+- [ ] TODO: how do you throw an error in swift
