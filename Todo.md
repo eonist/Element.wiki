@@ -20,4 +20,4 @@
 - [ ] TODO: can you get classtype from class path?
 - [ ] TODO: class derived from instance
 - [ ] TODO: qualifiedSuperclassName?
-- [ ] TODO: 
+- [ ] TODO: qualifiedClassName
