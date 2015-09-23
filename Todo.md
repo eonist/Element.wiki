@@ -2,7 +2,7 @@
 - [ ] Start adding Swift code to this repo base on the code on BitBucket
 - [ ] Sync this wiki to mac mini and macbook.
 - [ ] We need gitSync to work with private repos, so that we can upload Element to bitbucket.
-- [ ] Add the xcode libs to bitbucket priv repo
+- [ ] Add the xcode libs to bitbucket priv repo?
 - [ ] mostly this project will consist off research post in wiki and issues, about regexp, super class tests, database integration, svg drawing, graphics drawing etc, to see if Element is even viable to be made for swift.
 - [ ] other people must have writtem swift gotchas / guides, find them
 - [ ] research optional chaining: [here](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/OptionalChaining.html) 
@@ -23,3 +23,5 @@
 - [ ] qualifiedClassName
 - [ ] does swift have arry methods such as pop, shift, unshift etc?
 - [ ] does swift hav NaN values when dealing with numbers? or do you use nil for this? whatabout negative NaN?
+- [ ] how do you dispatch an event with swift, dispatch protocol?
+- [ ] how do you make stopPropagation working in swift?
