@@ -15,4 +15,4 @@
 - [ ] TODO: does custom windows have a shadow? do extensive research into the window in swift
 - [ ] TODO: does swift have display containers, and can you querry them for childrens? parent?
 - [ ] TODO: how do you deal with events in swift? can you obtain targets from events, bubbling etc?
-- [ ] TODO: what does 
+- [ ] TODO: what is the prefered commenting style in swift? javadoc or?
