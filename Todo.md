@@ -18,4 +18,6 @@
 - [ ] TODO: what is the prefered commenting style in swift? javadoc or?
 - [ ] TODO: does swift have typeOf?
 - [ ] TODO: can you get classtype from class path?
+- [ ] TODO: class derived from instance
+- [ ] TODO: qualifiedSuperclassName?
 - [ ] TODO: 
