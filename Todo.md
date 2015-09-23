@@ -8,4 +8,6 @@
 - [ ] TODO: research optional chaining: [here](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/OptionalChaining.html) 
 - [ ] TODO: research interface builder
 - [ ] TODO: custom operators
-- [ ] TODO: how do you throw an error in swift
+- [x] TODO: how do you throw an error in swift
+- [ ] TODO: can you use is type in conjunction with Protocols
+- [ ] TODO: naming scheme for protocols, IPlayble or?
