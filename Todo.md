@@ -21,4 +21,4 @@
 - [ ] TODO: class derived from instance
 - [ ] TODO: qualifiedSuperclassName?
 - [ ] TODO: qualifiedClassName
-- [ ] TODO: does 
+- [ ] TODO: does swift have arry methods such as pop, shift, unshift etc?
