@@ -13,4 +13,5 @@
 - [ ] TODO: naming scheme for protocols, IPlayble or?
 - [ ] TODO: how do you use a windown in swift, do you have access to evry part of it?
 - [ ] TODO: does custom windows have a shadow? do extensive research into the window in swift
-- [ ] TODO: does swift have display containers, and can you querry them for childrens?
+- [ ] TODO: does swift have display containers, and can you querry them for childrens? parent?
+- [ ] TODO: how do you deal with events in swift? can you obtain targets from events, bubbling etc?
