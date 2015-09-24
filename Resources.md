@@ -20,8 +20,6 @@ stackoverflow.com
 3. Click General and choose your name from the Team pop-up menu.
 4. Connect the device to your Mac and choose your device from the Scheme toolbar menu.
 5. Below the Team pop-up menu, click Fix Issue.
-
 Xcode creates a free provisioning profile for you and the warning text under the Team pop-up menu disappears.
-Click the Run button.
-
+6. Click the Run button.
 Xcode installs the app on the device before launching the app.
