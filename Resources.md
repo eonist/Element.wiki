@@ -14,7 +14,7 @@ stackoverflow.com
 **using swift with obj-c:**
 [here](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/BuildingCocoaApps/) 
 
-**opening an app on the iphone without dev account**
+**making & opening an app on the iphone without dev account**
 1. In Xcode, add your Apple ID to Accounts preferences, described in Adding Your Apple ID Account in Xcode.
 2. In the project navigator, select the project and your target to display the project editor.
 3. Click General and choose your name from the Team pop-up menu.
