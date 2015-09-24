@@ -1,4 +1,4 @@
-**swift books: **
+**swift books:**
 - apples own "the swift programing language"
 
 **swift xcode help:**
@@ -13,3 +13,5 @@ stackoverflow.com
 
 **using swift with obj-c:**
 [here](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/BuildingCocoaApps/) 
+
+**opening an app on the iphone without dev account**
