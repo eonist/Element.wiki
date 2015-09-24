@@ -10,7 +10,7 @@
 - [ ] custom operators
 - [x] how do you throw an error in swift
 - [ ] can you use is type in conjunction with Protocols
-- [ ] naming scheme for protocols, IPlayble or?
+- [ ] naming scheme for protocols, IPlayble or? [swift naming conventions](https://github.com/raywenderlich/swift-style-guide#naming) 
 - [ ] how do you use a windown in swift, do you have access to evry part of it?
 - [ ] does custom windows have a shadow? do extensive research into the window in swift
 - [ ] does swift have display containers, and can you querry them for childrens? parent?
