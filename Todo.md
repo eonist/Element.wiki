@@ -29,3 +29,4 @@
 - [ ] how does the text elemnt work in swift is it as extensive as in other languages?
 - [ ] when coding obj-c impliment some of the commenting convention found [here](https://github.com/NYTimes/objective-c-style-guide) 
 - [ ] start adding utils methods wi stub code into the Swift element project, after model from prev projects
+- [ ] download the lister app by apple to check it out [here](https://developer.apple.com/library/prerelease/ios/samplecode/Lister/Introduction/Intro.html) 
