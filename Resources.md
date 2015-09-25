@@ -23,3 +23,6 @@ stackoverflow.com
 Xcode creates a free provisioning profile for you and the warning text under the Team pop-up menu disappears.
 6. Click the Run button.
 Xcode installs the app on the device before launching the app.
+
+**cocoa pods for managing external libraries in xcode:**
+https://guides.cocoapods.org/using/getting-started.html
