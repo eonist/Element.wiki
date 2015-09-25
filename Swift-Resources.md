@@ -32,3 +32,5 @@ Xcode installs the app on the device before launching the app.
 
 **swift code conventions:**
  [here](https://github.com/github/swift-style-guide) 
+ 
+ swift open
