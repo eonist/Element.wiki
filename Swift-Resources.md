@@ -32,6 +32,7 @@ Xcode installs the app on the device before launching the app.
 
 **swift code conventions:**
  [here](https://github.com/github/swift-style-guide) 
+ [and here](https://github.com/vsouza/awesome-ios#files) 
  
 **swift open source projects on github:**
  [here](https://github.com/vsouza/awesome-ios#files) 
