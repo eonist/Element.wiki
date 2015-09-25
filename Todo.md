@@ -23,6 +23,6 @@
 - [ ] qualifiedClassName
 - [x] does swift have arry methods such as pop, shift, unshift etc? [here](https://github.com/mredig/SKUtilities/blob/master/time_conv/Utilities/SGG_SKUtilities.m) 
 - [x] does swift hav NaN values when dealing with numbers? or do you use nil for this? whatabout negative NaN? [here](http://stackoverflow.com/questions/24351377/which-is-the-swift-equivalent-of-isnan) 
-- [ ] how do you dispatch an event with swift, dispatch protocol?
+- [x] how do you dispatch an event with swift? NSNotification
 - [ ] how do you make stopPropagation working in swift?
 - [ ] how does the text elemnt work in swift is it as extensive as in other languages?
