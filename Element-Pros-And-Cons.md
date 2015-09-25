@@ -1,1 +1,7 @@
-**why not just use UI Builder and xib files??** writing Interface code as code is oreferabl wif you need to use a version control system. And you need to use a version control system,
+###Pros
+**Why not just use UI Builder and xib files??** writing Interface code as code is oreferabl wif you need to use a version control system. And you need to use a version control system,
+
+**Easy to understand for newbies** since classes are kept as simple as possible, extra functionality can be added via extension or via creating new components that conform to the core Element class
+
+familiar to webdeveloper since it uses basic css3 syntax with some extra sass like features
+###Cons
