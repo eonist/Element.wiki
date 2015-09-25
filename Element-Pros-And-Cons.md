@@ -3,5 +3,9 @@
 
 **Easy to understand for newbies** since classes are kept as simple as possible, extra functionality can be added via extension or via creating new components that conform to the core Element class
 
-familiar to webdeveloper since it uses basic css3 syntax with some extra sass like features
+**Familiar to webdeveloper** since it uses the basic css3 syntax with some extra sass like features
+
+**Easily switch between "looks"** simply by swaping .css files
+
 ###Cons
+
