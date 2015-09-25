@@ -1,0 +1,1 @@
+**why not just use UI Builder and xib files??** writing Interface code as code is oreferabl wif you need to use a version control system. And you need to use a version control system,
