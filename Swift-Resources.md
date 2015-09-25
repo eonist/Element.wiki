@@ -30,4 +30,5 @@ Xcode installs the app on the device before launching the app.
 **A few Math utils for SpriteKit:** (comments are in the .h file)
 [here](https://github.com/mredig/SKUtilities/blob/master/time_conv/Utilities/SGG_SKUtilities.m) 
 
-**swift code conventions:** [here](https://github.com/github/swift-style-guide) 
+**swift code conventions:**
+ [here](https://github.com/github/swift-style-guide) 
