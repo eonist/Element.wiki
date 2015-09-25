@@ -14,7 +14,7 @@
 - [ ] how do you use a windown in swift, do you have access to evry part of it?
 - [ ] does custom windows have a shadow? do extensive research into the window in swift
 - [ ] does swift have display containers, and can you querry them for childrens? parent?
-- [ ] how do you deal with events in swift? can you obtain targets from events, bubbling etc?
+- [x] how do you deal with events in swift? can you obtain targets from events, bubbling etc?
 - [ ] what is the prefered commenting style in swift? javadoc or?
 - [ ] does swift have typeOf?
 - [ ] can you get classtype from class path?
