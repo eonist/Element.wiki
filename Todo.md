@@ -7,7 +7,7 @@
 - [ ] other people must have writtem swift gotchas / guides, find them
 - [x] research optional chaining: [here](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/OptionalChaining.html) 
 - [ ] research interface builder
-- [ ] custom operators
+- [ ] custom operators in swift, google it
 - [x] how do you throw an error in swift
 - [ ] can you use is type in conjunction with Protocols
 - [ ] naming scheme for protocols, IPlayble or? [swift naming conventions](https://github.com/raywenderlich/swift-style-guide#naming) 
@@ -27,3 +27,4 @@
 - [ ] Do a test with NsNotif... to se if it could be used as the observer class for user interections in Element (think checkButton, lists, focus triggers etc) must be simple to use, optionaly you could use the sterling event dispatcher port
 - [ ] how do you make stopPropagation working in swift?
 - [ ] how does the text elemnt work in swift is it as extensive as in other languages?
+- [ ] impliment some of the commenting convention found: 
