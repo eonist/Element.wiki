@@ -39,3 +39,6 @@ Xcode installs the app on the device before launching the app.
  
 **swift learing resources:**
 [here](https://github.com/sanketfirodiya/iOS-learning-resources) 
+
+**opensource swift apps on github**
+[here](https://github.com/dkhamsing/open-source-ios-apps) 
