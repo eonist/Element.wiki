@@ -10,4 +10,4 @@
 **Plays nice outside xcode**. you can use Atom.io or Sublime with Element, since its all regular swift cod. no .xib files tc
 
 ###Cons
-does not come with a visual editor. This is for code only.
+Does not come with a visual editor. This is for code only. 
