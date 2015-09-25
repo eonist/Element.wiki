@@ -7,5 +7,7 @@
 
 **Easily switch between "looks"** simply by swaping .css files
 
+**Plays nice outside xcode**. you can use Atom.io or Sublime with Element, since its all regular swift cod. no .xib files tc
+
 ###Cons
-The project is out of Beta, but there wi
+does not come with a visual editor. This is for code only.
