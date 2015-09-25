@@ -21,7 +21,7 @@
 - [ ] class derived from instance
 - [ ] qualifiedSuperclassName?
 - [ ] qualifiedClassName
-- [ ] does swift have arry methods such as pop, shift, unshift etc?
+- [x] does swift have arry methods such as pop, shift, unshift etc? [here](https://github.com/mredig/SKUtilities/blob/master/time_conv/Utilities/SGG_SKUtilities.m) 
 - [ ] does swift hav NaN values when dealing with numbers? or do you use nil for this? whatabout negative NaN?
 - [ ] how do you dispatch an event with swift, dispatch protocol?
 - [ ] how do you make stopPropagation working in swift?
