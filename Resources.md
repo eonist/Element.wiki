@@ -26,3 +26,6 @@ Xcode installs the app on the device before launching the app.
 
 **cocoa pods for managing external libraries in xcode:**
 https://guides.cocoapods.org/using/getting-started.html
+
+**A few Math utils for SpriteKit:**
+https://github.com/mredig/SKUtilities/blob/master/time_conv/Utilities/SGG_SKUtilities.m
