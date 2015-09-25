@@ -28,3 +28,4 @@
 - [ ] how do you make stopPropagation working in swift?
 - [ ] how does the text elemnt work in swift is it as extensive as in other languages?
 - [ ] when coding obj-c impliment some of the commenting convention found [here](https://github.com/NYTimes/objective-c-style-guide) 
+- [ ] start adding utils methods wi stub code into the Swift element project, after model from prev projects
