@@ -27,4 +27,4 @@
 - [ ] Do a test with NsNotif... to se if it could be used as the observer class for user interections in Element (think checkButton, lists, focus triggers etc) must be simple to use, optionaly you could use the sterling event dispatcher port
 - [ ] how do you make stopPropagation working in swift?
 - [ ] how does the text elemnt work in swift is it as extensive as in other languages?
-- [ ] impliment some of the commenting convention found: 
+- [ ] impliment some of the commenting convention found 
