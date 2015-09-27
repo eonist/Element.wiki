@@ -42,3 +42,5 @@ Xcode installs the app on the device before launching the app.
 
 **opensource swift apps on github**
 [here](https://github.com/dkhamsing/open-source-ios-apps) 
+
+- [ ] research delegate
