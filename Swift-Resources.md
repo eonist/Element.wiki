@@ -11,18 +11,9 @@ stackoverflow.com
 **swift utils:**
 [actionswift](https://github.com/craiggrummitt/ActionSwift3/tree/master/ActionSwift3) 
 [swifttoolbox.io](http://www.swifttoolbox.io) 
+
 **using swift with obj-c:**
 [here](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/BuildingCocoaApps/) 
-
-**making & opening an app on the iphone without dev account**
-1. In Xcode, add your Apple ID to Accounts preferences, described in Adding Your Apple ID Account in Xcode.
-2. In the project navigator, select the project and your target to display the project editor.
-3. Click General and choose your name from the Team pop-up menu.
-4. Connect the device to your Mac and choose your device from the Scheme toolbar menu.
-5. Below the Team pop-up menu, click Fix Issue.
-Xcode creates a free provisioning profile for you and the warning text under the Team pop-up menu disappears.
-6. Click the Run button.
-Xcode installs the app on the device before launching the app.
 
 **cocoa pods for managing external libraries in xcode:**
 [here](https://guides.cocoapods.org/using/getting-started.html) 
@@ -38,9 +29,21 @@ Xcode installs the app on the device before launching the app.
  [here](https://github.com/vsouza/awesome-ios#files) 
  
 **swift learing resources:**
+[apples exelent swift tour](https://developer.apple.com/library/prerelease/mac/documentation/Swift/Conceptual/Swift_Programming_Language/) 
 [here](https://github.com/sanketfirodiya/iOS-learning-resources) 
 
 **opensource swift apps on github**
 [here](https://github.com/dkhamsing/open-source-ios-apps) 
 
 - [ ] research delegate
+
+
+**making & opening an app on the iphone without dev account**
+1. In Xcode, add your Apple ID to Accounts preferences, described in Adding Your Apple ID Account in Xcode.
+2. In the project navigator, select the project and your target to display the project editor.
+3. Click General and choose your name from the Team pop-up menu.
+4. Connect the device to your Mac and choose your device from the Scheme toolbar menu.
+5. Below the Team pop-up menu, click Fix Issue.
+Xcode creates a free provisioning profile for you and the warning text under the Team pop-up menu disappears.
+6. Click the Run button.
+Xcode installs the app on the device before launching the app.
