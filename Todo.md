@@ -31,3 +31,4 @@
 - [ ] start adding utils methods wi stub code into the Swift element project, after model from prev projects
 - [ ] download the lister app by apple to check it out [here](https://developer.apple.com/library/prerelease/ios/samplecode/Lister/Introduction/Intro.html) 
 - [ ] research delegate
+- [ ] 
