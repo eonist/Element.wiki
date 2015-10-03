@@ -1,7 +1,7 @@
 - [ ] **Upload the current Element code to BitBucket**, and sync it with macbook, ipad, iphone and mac mini( this is important becuase you can then chip away at small problems while researching on your ipad}
-- [ ] Start adding Swift code to this repo base on the code on BitBucket
-- [ ] Sync this wiki to mac mini and macbook.
-- [ ] We need gitSync to work with private repos, so that we can upload Element to bitbucket.
+- [ ] ~~Start adding Swift code to this repo base on the code on BitBucket~~
+- [x] Sync this wiki to mac mini and macbook.
+- [ ] We need gitSync to work with private repos, so that we can upload Element to bitbucket. so that it can be vcs'ed
 - [ ] Add the xcode libs to bitbucket priv repo?
 - [x] mostly this project will consist off research post in wiki and issues, about regexp, super class tests, database integration, svg drawing, graphics drawing etc, to see if Element is even viable to be made for swift.
 - [ ] other people must have writtem swift gotchas / guides, find them
@@ -28,7 +28,6 @@
 - [ ] how do you make stopPropagation working in swift?
 - [ ] how does the text elemnt work in swift is it as extensive as in other languages?
 - [ ] when coding obj-c impliment some of the commenting convention found [here](https://github.com/NYTimes/objective-c-style-guide) 
-
 - [ ] download the lister app by apple to check it out [here](https://developer.apple.com/library/prerelease/ios/samplecode/Lister/Introduction/Intro.html) 
 - [ ] research delegate
 - [ ] upscale the 1x UI previews you have now to 2x for the retina view. This may be tediouse but probably worth adding to the readme.md file
