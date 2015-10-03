@@ -6,8 +6,8 @@
 - [ ] mostly this project will consist off research post in wiki and issues, about regexp, super class tests, database integration, svg drawing, graphics drawing etc, to see if Element is even viable to be made for swift.
 - [ ] other people must have writtem swift gotchas / guides, find them
 - [x] research optional chaining: [here](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/OptionalChaining.html) 
-- [ ] research interface builder
-- [ ] custom operators in swift, google it
+- [ ] ~research interface builder
+- [x] custom operators in swift, google it
 - [x] how do you throw an error in swift
 - [ ] can you use is type in conjunction with Protocols
 - [ ] naming scheme for protocols, IPlayble or? [swift naming conventions](https://github.com/raywenderlich/swift-style-guide#naming) 
