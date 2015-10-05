@@ -3,3 +3,20 @@
 
 facade (ui layout framework) [here](https://github.com/mamaral/Facade)  
 [materialkit](https://github.com/GraphKit/MaterialKit) 
+
+**Class-Name of in a custom class in swift**:
+```swift
+var className: String? {
+    return __FILE__.lastPathComponent.stringByDeletingPathExtension
+}
+//Now you can simply call the class name on your object like so:
+
+myObject.className
+//Please note that this will only work if your class definition is made within a file that is named exactly like the class you want the name of.
+
+//As this is commonly the case the above answer should do it for most cases. But in some special cases you might need to figure out a different solution.
+
+//If you need the class name within the class (file) itself you can simply use this line:
+
+let className = __FILE__.lastPathComponent.stringByDeletingPathExtension
+```
