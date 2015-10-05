@@ -20,3 +20,13 @@ myObject.className
 
 let className = __FILE__.lastPathComponent.stringByDeletingPathExtension
 ```
+
+**Better solution for custom class name in swift: **
+```swift
+To get class name as String declare your class as following
+
+@objc(YourClassName) class YourClassName{}
+And get class name using following syntax
+
+NSStringFromClass(YourClassName)
+```
