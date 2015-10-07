@@ -1,12 +1,12 @@
 - [ ] **Upload the current Element code to BitBucket**, and sync it with macbook, ipad, iphone and mac mini( this is important becuase you can then chip away at small problems while researching on your ipad}
-- [ ] ~~Start adding Swift code to this repo base on the code on BitBucket~~
+- [x] ~~Start adding Swift code to this repo base on the code on BitBucket~~
 - [x] Sync this wiki to mac mini and macbook.
 - [ ] We need gitSync to work with private repos, so that we can upload Element to bitbucket. so that it can be vcs'ed
 - [ ] Add the xcode libs to bitbucket priv repo?
 - [x] mostly this project will consist off research post in wiki and issues, about regexp, super class tests, database integration, svg drawing, graphics drawing etc, to see if Element is even viable to be made for swift.
 - [ ] other people must have writtem swift gotchas / guides, find them
 - [x] research optional chaining: [here](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/OptionalChaining.html) 
-- [ ] ~~research interface builder~~
+- [x] ~~research interface builder~~ its bad
 - [x] custom operators in swift, google it
 - [x] how do you throw an error in swift
 - [ ] can you use is type in conjunction with Protocols
@@ -17,10 +17,10 @@
 - [x] how do you deal with events in swift? can you obtain targets from events, bubbling etc?
 - [ ] what is the prefered commenting style in swift? javadoc or?
 - [x] does swift have typeOf? not yet, sudo solutions do exist
-- [ ] can you get classtype from class path?
-- [ ] class derived from instance
-- [ ] qualifiedSuperclassName?
-- [ ] qualifiedClassName
+- [x] can you get classtype from class path? use regedp
+- [x] class derived from instance, not yet,sudo solution exist
+- [x] qualifiedSuperclassName? yes
+- [x] qualifiedClassName.5 yes
 - [x] does swift have arry methods such as pop, shift, unshift etc? [here](https://github.com/mredig/SKUtilities/blob/master/time_conv/Utilities/SGG_SKUtilities.m) 
 - [x] does swift hav NaN values when dealing with numbers? or do you use nil for this? whatabout negative NaN? [here](http://stackoverflow.com/questions/24351377/which-is-the-swift-equivalent-of-isnan) 
 - [x] how do you dispatch an event with swift? NSNotification
