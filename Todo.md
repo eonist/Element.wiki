@@ -16,7 +16,7 @@
 - [ ] does swift have display containers, and can you querry them for childrens? parent?
 - [x] how do you deal with events in swift? can you obtain targets from events, bubbling etc?
 - [ ] what is the prefered commenting style in swift? javadoc or?
-- [ ] does swift have typeOf?
+- [x] does swift have typeOf? not yet, sudo solutions do exist
 - [ ] can you get classtype from class path?
 - [ ] class derived from instance
 - [ ] qualifiedSuperclassName?
