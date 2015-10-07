@@ -30,6 +30,6 @@
 - [ ] when coding obj-c impliment some of the commenting convention found [here](https://github.com/NYTimes/objective-c-style-guide) 
 - [ ] download the lister app by apple to check it out [here](https://developer.apple.com/library/prerelease/ios/samplecode/Lister/Introduction/Intro.html) 
 - [ ] research delegate
-- [ ] upscale the 1x UI previews you have now to 2x for the retina view. This may be tediouse but probably worth adding to the readme.md file
+- [x] upscale the 1x UI previews you have now to 2x for the retina view. This may be tediouse but probably worth adding to the readme.md file. your cur lib supports retina 
 - [ ] start adding utils methods wi stub code into the Swift element project, after model from prev projects
 - [ ] do research then try to get retina support on your current codebase and setup
