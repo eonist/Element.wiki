@@ -34,3 +34,4 @@
 - [ ] start adding utils methods wi stub code into the Swift element project, after model from prev projects
 - [ ] do research then try to get retina support on your current codebase and setup
 - [ ] write a simple apllescript app that sorts markdown todo lists. 45min
+- [ ] Research nsnotificationcenter vs delegate vs Key-Value-Observation aka kvo
