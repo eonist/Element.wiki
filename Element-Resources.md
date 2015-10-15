@@ -30,3 +30,9 @@ let className = __FILE__.lastPathComponent.stringByDeletingPathExtension
 //And get class name using following syntax
 NSStringFromClass(YourClassName)
 ```
+
+Some greate stuff here related to Element style selctors:
+```
+http://nshipster.com/swift-comparison-protocols/
+
+```

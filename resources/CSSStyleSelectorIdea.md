@@ -1,3 +1,5 @@
+Found on NSHipster (nice inspiration)
+
 ```swift
 import Foundation
 
