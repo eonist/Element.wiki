@@ -1,2 +1,33 @@
 **Extensions:**  
 Add an extension folder within the utils folder that has extension for the UI elements. Initializing convenince methods etc. keep the element classes as tiny as possible. 
+
+Create an index builder for the style retrival system like this one: http://www.raywenderlich.com/82599/swift-functional-programming-tutorial
+(Also stored on your local maschine:Swift Functional Programming Tutorial - Ray Wenderlich.pdf)
+```swift
+import Foundation
+typealias Entry = (Character, [String])
+let words = ["Cat", "Chicken", "fish", "Dog","Mouse", "Guinea Pig", "monkey"]
+println(buildIndex(words))
+
+func buildIndex(words: [String]) -> [Entry] {
+  func firstLetter(str: String) -> Character {
+    return Character(str.substringToIndex(
+            advance(str.startIndex, 1)).uppercaseString)
+  }
+ 
+  return distinct(words.map(firstLetter))
+    .map {
+      (letter) -> Entry in
+      return (letter, words.filter {
+        (word) -> Bool in
+        firstLetter(word) == letter
+      })
+    }
+}
+
+[(C, [Cat, Chicken]),
+ (D, [Dog]),
+ (F, [fish]),
+ (G, [Guinea Pig]),
+ (M, [Mouse, monkey])]
+```
