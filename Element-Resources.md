@@ -36,3 +36,5 @@ Some greate stuff here related to Element style selctors:
 http://nshipster.com/swift-comparison-protocols/
 
 ```
+
+Optimizing Array, Dictionaries and other datastructures (great stuff also saved as pdf): http://www.raywenderlich.com/79850/collection-data-structures-swift
