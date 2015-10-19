@@ -35,4 +35,4 @@
 - [ ] do research then try to get retina support on your current codebase and setup
 - [ ] write a simple apllescript app that sorts markdown todo lists. 45min
 - [ ] Research nsnotificationcenter vs delegate vs Key-Value-Observation aka kvo
-- [ ] Contemplate renaming project to StyleKit (more in style with the apple world)
+- [ ] Contemplate renaming project to StyleKit (more in style with the apple world) or Element Kit? elmnt.io
