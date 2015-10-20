@@ -1,7 +1,7 @@
 **Logo idea for Element (1.0)**  
 
 
-**The shape** can be defined mathematically "The convex regular dodecahedron" Schläfli symbol: {5,3} (Platonic solids), and also programatically through [Vector notation](https://www.google.no/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCIQFjAAahUKEwivrLSh4NDIAhVFnXIKHYNoACY&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FVector_notation&usg=AFQjCNFRU28-fe6wUF1xuGkpx_HY7pxRGw)    
+**The shape** can be defined mathematically/programatically "The convex regular dodecahedron" Schläfli symbol: {5,3} (Platonic solids) through [Vector notation](https://www.google.no/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCIQFjAAahUKEwivrLSh4NDIAhVFnXIKHYNoACY&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FVector_notation&usg=AFQjCNFRU28-fe6wUF1xuGkpx_HY7pxRGw)    
 
 **The gradient** can also be defined mathematically/programmatically through: [The notation grad(f)](https://en.wikipedia.org/wiki/Gradient) The isometric cut represents 3 parts that can symbolise the the ingredients of a great app: Design, technology and Execution  
 
