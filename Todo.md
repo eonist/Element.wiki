@@ -1,3 +1,5 @@
+- [ ] Research advance use of playground: [here](http://nshipster.com/xcplayground/) 
+- [ ] Research swift framework: [here](http://ihunter.svbtle.com/how-to-import-framework-in-playground) 
 - [ ] **Upload the current Element code to BitBucket**, and sync it with macbook, ipad, iphone and mac mini( this is important becuase you can then chip away at small problems while researching on your ipad}
 - [x] ~~Start adding Swift code to this repo base on the code on BitBucket~~
 - [x] Sync this wiki to mac mini and macbook.
