@@ -5,7 +5,7 @@
 
 **The gradient** can also be defined mathematically/programmatically through: [The notation grad(f)](https://en.wikipedia.org/wiki/Gradient)  
 
-The isometric cut represents 3 parts that can symbolise all the ingredients of a great app:**Design**,**Technology** and **Execution**  
+The isometric cut represents 3 parts that can symbolise all the ingredients of a great app:**Design**, **Technology** and **Execution**  
 
 
 ![big](https://cloud.githubusercontent.com/assets/11816788/10579874/e28ae3d6-767a-11e5-83db-59c701c1b0a3.png) 
