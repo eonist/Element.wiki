@@ -5,13 +5,13 @@ Facade (ui layout framework) [here](https://github.com/mamaral/Facade)
 
 Materialkit [here](https://github.com/GraphKit/MaterialKit) 
 
-Neon UI framework: [Neon](https://github.com/mamaral/Neon)   
+Neon UI framework: [here](https://github.com/mamaral/Neon)   
 
 TWUI by twitter : [here](https://github.com/twitter/twui)   
 
-Chamelon by IconFactory: [here](http://chameleonproject.org)   
+Chameleon by IconFactory: [here](http://chameleonproject.org)   
 
-
+Snapkit w/masonry and Fuse should be mentioned
 
 **Class-Name of in a custom class in swift**:
 ```swift
