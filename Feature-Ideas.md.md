@@ -35,3 +35,8 @@ Dont forget to set all references to parent to weak, for better memory managment
 ```swift
 weak var parent: Node?
 ```
+
+Dont forget about osx cocoa example sin apple docs: help - osx 10.11 - cocoa layer - appkit - sample-code
+```swift
+
+```
