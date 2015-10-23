@@ -30,3 +30,8 @@ func buildIndex(words: [String]) -> [Entry] {
  (G, [Guinea Pig]),
  (M, [Mouse, monkey])]
 ```
+
+Dont forget to set all references to parent to weak, for better memory managment:
+```swift
+weak var parent: Node?
+```
