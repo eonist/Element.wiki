@@ -1,4 +1,5 @@
-- [ ] Get basic styling up and running with Element
+**Todo:**
+- [ ] **Today:**
 	- [ ] Get Element to recognize class type and then set style to equivalent style
 	- [ ] Start adding selector class to the fold. and style based on state etc. Compare notes on this firstFunction
 	- [ ] get line aka stroke to work
@@ -7,7 +8,7 @@
 	- [ ] Try to style Button
 	 - [ ] Try to style text of the button (see that youtube video for this)
 	- [ ] Try to style a textfield 
-- [ ] Generalities
+- [ ] **Generalities:**
  - [ ] Research advance use of playground: [here](http://nshipster.com/xcplayground/) 
  - [ ] Research swift framework: [here](http://ihunter.svbtle.com/how-to-import-framework-in-playground) 
  - [ ] ~~Upload the current Element code to BitBucket, and sync it with macbook, ipad, iphone and mac mini( this is important becuase you can then chip away at small problems while researching on your ipad}~~
