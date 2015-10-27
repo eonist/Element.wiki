@@ -7,6 +7,9 @@
 	 - [ ] Get the gradients while you are at it
 	- [ ] Try to style Button
 	 - [ ] Try to style text of the button (see that youtube video for this)
+	- [ ] Try to get events from button from from subchild of a components
+	- [ ] Try to build a button with NSView only 
+	  - [ ] Do event tests with this from subChildren of a component etc
 	- [ ] Try to style a textfield 
 - [ ] **Generalities:**
  - [ ] Research advance use of playground: [here](http://nshipster.com/xcplayground/) 
