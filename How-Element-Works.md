@@ -1,6 +1,23 @@
-Here I will atempt to eexplain how Element works: 
+Here I will attempt to explain how Element works: 
 
 
 Element is a UI framework for OSX 
 
-Element cons
+Element consits of UI components, Styles, Skins, and CSS
+
+
+
+Start by Adding a style (can also be added from a .css file):
+```swift
+StyleManager.addStyle("Button{fill:yellow;} Button:down{fill:green;}")
+```
+
+Create a Button:
+```swift
+let button = Button(self)//the lets button know who its parent is (its not needed, but if used it speeds things up)
+addSubView(button)//add the button to the view
+```
+
+Now lets look at the process Button goes through under the hood:
+
+to be continued...
