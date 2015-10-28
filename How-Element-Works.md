@@ -21,3 +21,9 @@ addSubView(button)//add the button to the view
 Now lets look at the process Button goes through under the hood:
 
 to be continued...
+
+
+**The style process of a graphic:**
+1. Draw geom
+2. Apply style to geom
+3. Realize style on geom
