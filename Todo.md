@@ -1,9 +1,8 @@
 **Todo:**
 - [ ] **Active:**
- - [ ] Merge the Element lib on your ipad to your macbook. 
-   - [ ] a way to do it is to create 2 local repos and gracefully merge them. research this, or use
-   - [ ] or do it via bitbucket 
- - [ ] Implement the selector class 
+ - [ ] Implement the selector class
+   - [ ] Test the selector scheme with button interaction
+   - [x] Get the basic selector scheme up an running 
    - [ ] Add the ability to default to "idle state style" if "down state style" isnt found etc
  - [ ] Impliment the state matchine to synthesize the skinState for Button (overdownfillcolor etc)
  - [ ] Impliment Gradient and Rounded rect
@@ -12,9 +11,7 @@
    - [x] Research drawing rounded rects see orielly book
    - [x] Research using draw dirty rect instead of filling layer with Color
  - [ ] ~~Start adding selector class to the fold. and style based on state etc. Compare notes on this firstFunction~~
- - [x] get line aka stroke to work
  - [ ] Move the current element code into the element project
- - [x] Install the awesome ios color scheme. 
    - [ ] Get the gradients while you are at it
  - [ ] Try to style text of the button (see that youtube video for this)
  - [ ] Try to get events from button from from subchild of a components
@@ -22,12 +19,17 @@
  - [ ] Do event tests with this from subChildren of a component etc
  - [ ] Try to style a textfield 
  - [ ] get a hex int to hex string converter that works (you have this but look online first)
+ - [x] get line aka stroke to work
+ - [x] Install the awesome ios color scheme.
  - [x] Get Element to recognize class type and then set style to equivalent style
  - [x] Try to style Button
    - [x] Get mutating func working with an extension
 	- [x] Get skinState to work
 	- [x] Add utility style methods like copy,overideStyleProperty etc
 - [ ] **Generalities:**
+ - [ ] Merge the Element lib on your ipad to your macbook. 
+   - [ ] a way to do it is to create 2 local repos and gracefully merge them. research this, or use
+   - [ ] or do it via bitbucket
  - [ ] Research advance use of playground: [here](http://nshipster.com/xcplayground/) 
  - [x] Research swift framework: [here](http://ihunter.svbtle.com/how-to-import-framework-in-playground) 
  - [ ] ~~Upload the current Element code to BitBucket, and sync it with macbook, ipad, iphone and mac mini( this is important becuase you can then chip away at small problems while researching on your ipad}~~
