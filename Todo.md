@@ -2,6 +2,7 @@
 - [ ] **Today:**
 	- [ ] ~~Start adding selector class to the fold. and style based on state etc. Compare notes on this firstFunction~~
 	- [x] get line aka stroke to work
+	- [ ] Move the current element code into the element project
 	- [x] Install the awesome ios color scheme. 
 	 - [ ] Get the gradients while you are at it
 	- [ ] Try to style Button
