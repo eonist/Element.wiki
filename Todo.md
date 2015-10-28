@@ -3,11 +3,11 @@
 	- [ ] ~~Start adding selector class to the fold. and style based on state etc. Compare notes on this firstFunction~~
 	- [x] get line aka stroke to work
 	- [x] Install the awesome ios color scheme. 
-	- [ ] Add utility style methods like copy
 	 - [ ] Get the gradients while you are at it
 	- [ ] Try to style Button
 	 - [x] Get mutating func working with an extension
 	 - [x] Get skinState to work
+	 - [ ] Add utility style methods like copy
 	 - [ ] Try to style text of the button (see that youtube video for this)
 	- [ ] Try to get events from button from from subchild of a components
 	- [ ] Try to build a button with NSView only 
