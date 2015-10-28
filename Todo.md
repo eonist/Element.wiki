@@ -1,9 +1,10 @@
 **Todo:**
 - [ ] **Active:**
  - [ ] Impliment Gradient and Rounded rect
+   - [ ] Research how to draw perfect round rects, the current ones are off (check other books?)
    - [ ] Reserch drawing gradient, see the Orielly book
-   - [ ] Research drawing rounded rects see orielly book
-   - [ ] Research using draw dirty rect instead of filling layer with Color
+   - [x] Research drawing rounded rects see orielly book
+   - [x] Research using draw dirty rect instead of filling layer with Color
  - [ ] ~~Start adding selector class to the fold. and style based on state etc. Compare notes on this firstFunction~~
  - [x] get line aka stroke to work
  - [ ] Move the current element code into the element project
