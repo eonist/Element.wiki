@@ -1,5 +1,7 @@
 **Todo:**
 - [ ] **Active:**
+ - [ ] Implement the selector class 
+   - [ ] Add the ability to default to "idle state style" if "down state style" isnt found etc
  - [ ] Impliment the state matchine to synthesize the skinState for Button (overdownfillcolor etc)
  - [ ] Impliment Gradient and Rounded rect
    - [ ] Research how to draw perfect round rects, the current ones are off (check other books?)
