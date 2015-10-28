@@ -3,6 +3,7 @@
 	- [ ] ~~Start adding selector class to the fold. and style based on state etc. Compare notes on this firstFunction~~
 	- [x] get line aka stroke to work
 	- [x] Install the awesome ios color scheme. 
+	- [ ] Add utility style methods like copy
 	 - [ ] Get the gradients while you are at it
 	- [ ] Try to style Button
 	 - [x] Get mutating func working with an extension
