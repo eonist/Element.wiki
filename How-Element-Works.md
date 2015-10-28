@@ -10,6 +10,8 @@ Element consits of UI components, Styles, Skins, and CSS
 Start by Adding a style (can also be added from a .css file):
 ```swift
 StyleManager.addStyle("Button{fill:yellow;} Button:down{fill:green;}")
+
+The css should follow this syntax: elementId:classIds#id:states
 ```
 
 Create a Button:
