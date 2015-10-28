@@ -1,5 +1,6 @@
 **Todo:**
 - [ ] **Active:**
+ - [ ] Impliment the state matchine to synthesize the skinState for Button (overdownfillcolor etc)
  - [ ] Impliment Gradient and Rounded rect
    - [ ] Research how to draw perfect round rects, the current ones are off (check other books?)
    - [ ] Reserch drawing gradient, see the Orielly book
