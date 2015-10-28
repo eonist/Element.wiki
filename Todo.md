@@ -1,6 +1,6 @@
 **Todo:**
 - [ ] **Today:**
-	- [ ] Start adding selector class to the fold. and style based on state etc. Compare notes on this firstFunction
+	- [ ] ~~Start adding selector class to the fold. and style based on state etc. Compare notes on this firstFunction~~
 	- [x] get line aka stroke to work
 	- [x] Install the awesome ios color scheme. 
 	 - [ ] Get the gradients while you are at it
@@ -10,7 +10,7 @@
 	- [ ] Try to build a button with NSView only 
 	  - [ ] Do event tests with this from subChildren of a component etc
 	- [ ] Try to style a textfield 
-	- [ ] Get Element to recognize class type and then set style to equivalent style
+	- [x] Get Element to recognize class type and then set style to equivalent style
 	- [ ] get a hex int to hex string converter that works (you have this but look online first)
 - [ ] **Generalities:**
  - [ ] Research advance use of playground: [here](http://nshipster.com/xcplayground/) 
