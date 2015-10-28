@@ -9,17 +9,17 @@
  - [ ] Move the current element code into the element project
  - [x] Install the awesome ios color scheme. 
    - [ ] Get the gradients while you are at it
- - [x] Try to style Button
-   - [x] Get mutating func working with an extension
-	- [x] Get skinState to work
-	- [x] Add utility style methods like copy,overideStyleProperty etc
  - [ ] Try to style text of the button (see that youtube video for this)
  - [ ] Try to get events from button from from subchild of a components
  - [ ] Try to build a button with NSView only 
  - [ ] Do event tests with this from subChildren of a component etc
  - [ ] Try to style a textfield 
- - [x] Get Element to recognize class type and then set style to equivalent style
  - [ ] get a hex int to hex string converter that works (you have this but look online first)
+ - [x] Get Element to recognize class type and then set style to equivalent style
+ - [x] Try to style Button
+   - [x] Get mutating func working with an extension
+	- [x] Get skinState to work
+	- [x] Add utility style methods like copy,overideStyleProperty etc
 - [ ] **Generalities:**
  - [ ] Research advance use of playground: [here](http://nshipster.com/xcplayground/) 
  - [x] Research swift framework: [here](http://ihunter.svbtle.com/how-to-import-framework-in-playground) 
