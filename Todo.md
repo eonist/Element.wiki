@@ -1,25 +1,29 @@
 **Todo:**
 - [ ] **Active:**
-   - [ ] **Implement Selector class**
-	- [ ] ~~Start adding selector class to the fold. and style based on state etc. Compare notes on this firstFunction~~
-	- [x] get line aka stroke to work
-	- [ ] Move the current element code into the element project
-	- [x] Install the awesome ios color scheme. 
-	 - [ ] Get the gradients while you are at it
-	- [ ] Try to style Button
-	  - [x] Get mutating func working with an extension
-	  - [x] Get skinState to work
-	  - [x] Add utility style methods like copy,overideStyleProperty etc
-	  - [ ] Try to style text of the button (see that youtube video for this)
-	- [ ] Try to get events from button from from subchild of a components
-	- [ ] Try to build a button with NSView only 
-	  - [ ] Do event tests with this from subChildren of a component etc
-	- [ ] Try to style a textfield 
-	- [x] Get Element to recognize class type and then set style to equivalent style
-	- [ ] get a hex int to hex string converter that works (you have this but look online first)
+ - [ ] **Implement Selector class**
+ - [ ] Impliment Gradient and Rounded rect
+   - [ ] Reserch drawing gradient, see the Orielly book
+   - [ ] Research drawing rounded rects see orielly book
+   - [ ] Research using draw dirty rect instead of filling layer with Color
+ - [ ] ~~Start adding selector class to the fold. and style based on state etc. Compare notes on this firstFunction~~
+ - [x] get line aka stroke to work
+ - [ ] Move the current element code into the element project
+ - [x] Install the awesome ios color scheme. 
+   - [ ] Get the gradients while you are at it
+ - [ ] Try to style Button
+   - [x] Get mutating func working with an extension
+	- [x] Get skinState to work
+	- [x] Add utility style methods like copy,overideStyleProperty etc
+ - [ ] Try to style text of the button (see that youtube video for this)
+ - [ ] Try to get events from button from from subchild of a components
+ - [ ] Try to build a button with NSView only 
+ - [ ] Do event tests with this from subChildren of a component etc
+ - [ ] Try to style a textfield 
+ - [x] Get Element to recognize class type and then set style to equivalent style
+ - [ ] get a hex int to hex string converter that works (you have this but look online first)
 - [ ] **Generalities:**
  - [ ] Research advance use of playground: [here](http://nshipster.com/xcplayground/) 
- - [ ] Research swift framework: [here](http://ihunter.svbtle.com/how-to-import-framework-in-playground) 
+ - [x] Research swift framework: [here](http://ihunter.svbtle.com/how-to-import-framework-in-playground) 
  - [ ] ~~Upload the current Element code to BitBucket, and sync it with macbook, ipad, iphone and mac mini( this is important becuase you can then chip away at small problems while researching on your ipad}~~
  - [ ] We need gitSync to work with private repos, so that we can upload Element to bitbucket. so that it can be vcs'ed
  - [ ] Add the xcode libs to bitbucket priv repo?
