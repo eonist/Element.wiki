@@ -29,3 +29,20 @@ etc
 1. Draw geom
 2. Apply style to geom
 3. Realize style on geom
+
+**There are a couple of skins available:**   
+
+```
+GraphicSkin (starts out as a Decoratable Object and can be wrapped with)
+RectDecorator
+GradientDecorator
+FilletDecorator
+AssetDecorator
+DropShadowDecorator
+```
+
+```
+TextSkin (Is not a decorator)
+...continue here
+```
+
