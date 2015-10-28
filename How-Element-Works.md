@@ -22,8 +22,10 @@ Now lets look at the process Button goes through under the hood:
 
 to be continued...
 
+**How it gets its style:**
+etc
 
-**The style process of a graphic:**
+**How a style gets applied to a component** (The style process)
 1. Draw geom
 2. Apply style to geom
 3. Realize style on geom
