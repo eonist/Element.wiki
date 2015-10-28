@@ -1,6 +1,5 @@
 **Todo:**
 - [ ] **Active:**
- - [ ] **Implement Selector class**
  - [ ] Impliment Gradient and Rounded rect
    - [ ] Reserch drawing gradient, see the Orielly book
    - [ ] Research drawing rounded rects see orielly book
@@ -10,7 +9,7 @@
  - [ ] Move the current element code into the element project
  - [x] Install the awesome ios color scheme. 
    - [ ] Get the gradients while you are at it
- - [ ] Try to style Button
+ - [x] Try to style Button
    - [x] Get mutating func working with an extension
 	- [x] Get skinState to work
 	- [x] Add utility style methods like copy,overideStyleProperty etc
