@@ -1,5 +1,8 @@
 **Todo:**
 - [ ] **Active:**
+ - [ ] Merge the Element lib on your ipad to your macbook. 
+   - [ ] a way to do it is to create 2 local repos and gracefully merge them. research this, or use
+   - [ ] or do it via bitbucket 
  - [ ] Implement the selector class 
    - [ ] Add the ability to default to "idle state style" if "down state style" isnt found etc
  - [ ] Impliment the state matchine to synthesize the skinState for Button (overdownfillcolor etc)
