@@ -48,3 +48,7 @@ TextSkin (Is not a decorator)
 ...continue here
 ```
 
+How to add styles to Element:
+1. Through a .css file (supports nesting .css files through css import)
+2. Through adding css syntax 
+
