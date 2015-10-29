@@ -9,8 +9,9 @@
  - [ ] Impliment Gradient and Rounded rect
    - [ ] Use CALayer
      - [x] try to draw a custom path
-     - [ ] try to impliment sublayers
+     - [x] try to impliment sublayers
      - [x] try to impliment CALAyer in element
+     - [ ] try to use mask with a sublayer
      - [ ] try to draw many geoms in one CALayer
      - [ ] try to draw a Gradient
      - [x] try to find a book about core graphics
