@@ -26,3 +26,6 @@ http://stackoverflow.com/questions/4733966/applying-a-gradient-to-cashapelayer
 
 **CGContextDrawRadialGradient:**
 http://stackoverflow.com/questions/26907352/how-to-draw-radial-gradients-in-a-calayer
+
+**Many CALayer examples: (IOS)**
+http://www.raywenderlich.com/90488/calayer-in-ios-with-swift-10-examples
