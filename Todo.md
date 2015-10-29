@@ -11,6 +11,7 @@
      - [x] try to draw a custom path
      - [x] try to impliment sublayers
      - [x] try to impliment CALAyer in element
+       - [x] Try to get CAGradientLayer to work. (It works but doesnt support radial gradient)
      - [ ] try to use mask with a sublayer
      - [x] try to draw many geoms in one CALayer
      - [ ] try to draw a Gradient
