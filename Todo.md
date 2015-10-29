@@ -15,6 +15,9 @@
      - [ ] try to find a bookabout core graphics
      - [ ] try to impliment all this in a utility method. 
      - [ ] Extend NSColor to support CAColor, Also make your own Color class, that supports hex colors. and an alpha and extend it to supoprt ns,ca,ui,ci etc
+       - [ ] Actually extend UInt with an nsColor method let red:NSColor = 0xFF00FF.nsColor
+         - [ ] Also extend string this way: let blue:NSColor = "0x00FFFF".nsColor
+           - [ ] also support let green = "#00FF00".nsColor and "FF0".nsColor, ""#0F0".nsColor you have code for this in the old Element lib
    - [ ] Research how to draw perfect round rects, the current ones are off (check other books?)
    - [ ] Reserch drawing gradient, see the Orielly book
    - [x] Research drawing rounded rects see orielly book
