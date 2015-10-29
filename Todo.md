@@ -1,11 +1,20 @@
 **Todo:**
 - [ ] **Active:**
  - [ ] Implement the selector class
-   - [ ] Test the selector scheme with button interaction
+   - [x] Test the selector scheme with button interaction
    - [x] Get the basic selector scheme up an running 
    - [ ] Add the ability to default to "idle state style" if "down state style" isnt found etc
  - [ ] Impliment the state matchine to synthesize the skinState for Button (overdownfillcolor etc)
  - [ ] Impliment Gradient and Rounded rect
+   - [ ] Use CALayer
+     - [ ] try to draw a custom path
+     - [ ] try to impliment sublayers
+     - [ ] try to impliment CALAyer in element
+     - [ ] try to draw many geoms in one CALayer
+     - [ ] try to draw a Gradient
+     - [ ] try to find a bookabout core graphics
+     - [ ] try to impliment all this in a utility method. 
+     - [ ] Extend NSColor to support CAColor, Also make your own Color class, that supports hex colors. and an alpha and extend it to supoprt ns,ca,ui,ci etc
    - [ ] Research how to draw perfect round rects, the current ones are off (check other books?)
    - [ ] Reserch drawing gradient, see the Orielly book
    - [x] Research drawing rounded rects see orielly book
