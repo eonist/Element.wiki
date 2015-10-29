@@ -1,6 +1,6 @@
 **Todo:**
 - [ ] **Active:**
- - [ ] **This is your bible:** "Cocoa drawing guide" 200 pages of geom 
+ - [ ] **This is your bible for a while:** "Cocoa-drawing-guide.pdf" 200 pages of geom [here](https://goo.gl/H4QolZ) 
  - [ ] Implement the selector class
    - [x] Test the selector scheme with button interaction
    - [x] Get the basic selector scheme up an running 
