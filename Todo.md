@@ -8,12 +8,13 @@
  - [ ] Impliment the state matchine to synthesize the skinState for Button (overdownfillcolor etc)
  - [ ] Impliment Gradient and Rounded rect
    - [ ] Use CALayer
-     - [ ] try to draw a custom path
+     - [x] try to draw a custom path
      - [ ] try to impliment sublayers
-     - [ ] try to impliment CALAyer in element
+     - [x] try to impliment CALAyer in element
      - [ ] try to draw many geoms in one CALayer
      - [ ] try to draw a Gradient
-     - [ ] try to find a bookabout core graphics
+     - [x] try to find a book about core graphics
+       - [ ] try to find more books about core graphics and cocoa drawing
      - [ ] try to impliment all this in a utility method. 
      - [ ] Extend NSColor to support CAColor, Also make your own Color class, that supports hex colors. and an alpha and extend it to supoprt ns,ca,ui,ci etc
        - [ ] Actually extend UInt with an nsColor method let red:NSColor = 0xFF00FF.nsColor
