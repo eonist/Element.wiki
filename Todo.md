@@ -15,7 +15,7 @@
      - [ ] try to use mask with a sublayer
      - [x] try to draw many geoms in one CALayer
      - [ ] try to draw a Gradient
-       - [ ] Use nsBezierpath and nsGradient for this not CAGradient layer
+       - [ ] Use nsBezierpath and nsGradient
      - [x] try to find a book about core graphics
        - [ ] try to find more books about core graphics and cocoa drawing
      - [ ] Start to impliment the drawing stuff in utility methods. 
