@@ -4,3 +4,7 @@
 
 **Really nice if you want to style NSTableView from the ground up:** (IOS OBJ-c, but can be adopted to OSX Swift)
 http://www.raywenderlich.com/32283/core-graphics-tutorial-lines-rectangles-and-gradients
+
+
+**Really nice angled gradients in a circle. (a nod to the film "Her")**
+https://medium.com/swift-programming/how-to-create-an-angle-gradient-border-in-swift-f4856dde4c90#.k0xunjtt5
