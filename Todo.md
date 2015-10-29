@@ -12,11 +12,12 @@
      - [x] try to impliment sublayers
      - [x] try to impliment CALAyer in element
      - [ ] try to use mask with a sublayer
-     - [ ] try to draw many geoms in one CALayer
+     - [x] try to draw many geoms in one CALayer
      - [ ] try to draw a Gradient
+       - [ ] Use nsBezierpath and nsGradient for this not CAGradient layer
      - [x] try to find a book about core graphics
        - [ ] try to find more books about core graphics and cocoa drawing
-     - [ ] try to impliment all this in a utility method. 
+     - [ ] Start to impliment the drawing stuff in utility methods. 
      - [ ] Extend NSColor to support CAColor, Also make your own Color class, that supports hex colors. and an alpha and extend it to supoprt ns,ca,ui,ci etc
        - [ ] Actually extend UInt with an nsColor method let red:NSColor = 0xFF00FF.nsColor
          - [ ] Also extend string this way: let blue:NSColor = "0x00FFFF".nsColor
