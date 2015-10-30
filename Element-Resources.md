@@ -15,7 +15,7 @@ Chameleon by IconFactory: [here](http://chameleonproject.org)
 
 Snapkit w/masonry and Fuse should be mentioned
 
-Paint code app (doesnt have line gradient!, so its useless)
+Paint code app (doesnt have line gradient! so its not a good solution for design)
 
 **Class-Name of in a custom class in swift**:
 ```swift
