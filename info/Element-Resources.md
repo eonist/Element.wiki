@@ -42,7 +42,7 @@ let className = __FILE__.lastPathComponent.stringByDeletingPathExtension
 NSStringFromClass(YourClassName)
 ```
 
-Some greate stuff here related to Element style selctors:
+Some greate stuff here related to Element style selctors (Specificity of  cascade ordering):
 ```
 http://nshipster.com/swift-comparison-protocols/
 
