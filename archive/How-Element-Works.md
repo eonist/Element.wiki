@@ -1,4 +1,6 @@
-Here I will attempt to explain how Element works: 
+**Here I will attempt to explain how Element works:** 
+
+(WORK IN PROGRESS)
 
 
 Element is a UI framework for OSX 

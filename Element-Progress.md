@@ -1,4 +1,4 @@
-So after a little research it seems that Drawing a gradient line in OSX/IOS isnt that easy. 
+**Drawing a gradient line in OSX/IOS isnt that easy**  
 There are a couple of ways to do it:
 
 1. CGContextReplacePathWithStrokedPath(context);// which creates a sort of outline og the stroke that you fill 
