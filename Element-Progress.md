@@ -1,4 +1,4 @@
-**Drawing a gradient line in OSX/IOS isnt easy**  
+##Drawing a gradient line in OSX/IOS isnt easy 
 There are a couple of ways to do it:
 
 - [ ] Try to work with the UIGraphicsGetCurrentContext
