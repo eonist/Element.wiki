@@ -1,4 +1,4 @@
-**Drawing a gradient line in OSX/IOS isnt that easy**  
+**Drawing a gradient line in OSX/IOS isnt easy**  
 There are a couple of ways to do it:
 
 1. CGContextReplacePathWithStrokedPath(context) (This seems to be the correct answere) // which creates a sort of outline og the stroke that you fill  
@@ -16,3 +16,6 @@ its mentioned [here](http://stackoverflow.com/questions/1303855/how-to-draw-a-gr
 
 5. A bit of a stretch but might work: Graham Cox's excellent GCDrawKit has a -strokedPath  
 CGContextReplacePathWithStrokedPath() method to retrieve a path that is the outline of the stroked path. Graham Cox's excellent GCDrawKit has a -strokedPath category method on NSBezierPath that will do this for you without needing to drop down to Core Graphics.
+
+
+**So what im thinking** is that I start with the Quartz books and try to make shapes etc, then make examples of masking, different lines, then make utility methods for all of this to have it all in a convenient place. You need to dig down to core graphics anyway at some point so just do it now already. Start small and make examples
