@@ -1,5 +1,6 @@
 **Todo:**
 - [ ] **Active:**
+ - [ ] DO this quartz tutorial: https://www.hackingwithswift.com/read/27/3/drawing-into-a-core-graphics-context
  - [ ] **This is your bible for a while:** "Cocoa-drawing-guide.pdf" 200 pages of geom [here](https://goo.gl/H4QolZ) 
  - [ ] Implement the selector class
    - [x] Test the selector scheme with button interaction
