@@ -45,7 +45,7 @@ NSStringFromClass(YourClassName)
 Some greate stuff here related to Element style selctors (Specificity of  cascade ordering):
 ```
 http://nshipster.com/swift-comparison-protocols/
-
+http://www.w3.org/TR/CSS2/cascade.html#cascading-order
 ```
 
 **Optimizing Array, Dictionaries and other datastructures** (great stuff also saved as pdf): http://www.raywenderlich.com/79850/collection-data-structures-swift
