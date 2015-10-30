@@ -13,6 +13,7 @@ The isometric cut represents 3 parts that can symbolise all the ingredients of a
 
 ![Element logo idea](https://cloud.githubusercontent.com/assets/11816788/10571186/cff02dc8-763c-11e5-8260-9e9696237e38.png) 
 
+The shading also represents what element is a Style kit for shading ui components
 
 Other shapes for sub brands of Element (like Element for IOS)  
 
