@@ -22,7 +22,7 @@ CGContextReplacePathWithStrokedPath() method to retrieve a path that is the outl
 
 **So what im thinking** is that I start with the Quartz books and try to make shapes etc, then make examples of masking, different lines, then make utility methods for all of this to have it all in a convenient place. You need to dig down to core graphics anyway at some point so just do it now already. Start small and make examples
 
-**Note:** the CGContextReplacePathWithStrokedPath method it also uses a gradient that clips the path. Here is the basic setup:
+**Note:** the CGContextReplacePathWithStrokedPath method it ~~also uses a gradient that clips the path~~. Here is the basic setup:
 
 ```
  const CGContextRef context = UIGraphicsGetCurrentContext();
@@ -48,7 +48,7 @@ CGContextReplacePathWithStrokedPath() method to retrieve a path that is the outl
       0);
 ```
 
-Here is another setup for CGContextReplacePathWithStrokedPath: (that doesnt use the CGContextClip):  
+**Here is another setup for CGContextReplacePathWithStrokedPath: (that doesnt use the CGContextClip):**  
 
 
 ```obj
