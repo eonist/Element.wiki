@@ -1,6 +1,7 @@
 **Todo:**
 - [ ] **Active:**
  - [ ] Do this: Best Button tutorial around: [raywenderlich](http://www.raywenderlich.com/33330/core-graphics-tutorial-glossy-buttons)  (Except GraientLine)
+ - [ ] Do this: Best NSTableView cutomization around: [raywenderlich](http://www.raywenderlich.com/32925/core-graphics-tutorial-shadows-and-gloss) 
  - [ ] Draw something in paint code and look at the end result, rotation etc. then try to load this in your dirty rect example
  - [ ] DO this quartz tutorial: https://www.hackingwithswift.com/read/27/3/drawing-into-a-core-graphics-context
  - [ ] ~~**This is your bible for a while:**~~ too dense!! "Cocoa-drawing-guide.pdf" 200 pages of geom [here](https://goo.gl/H4QolZ) 
