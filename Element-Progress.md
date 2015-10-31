@@ -49,7 +49,7 @@ CGContextReplacePathWithStrokedPath() method to retrieve a path that is the outl
       0);
 ```
 
-Here is another setup: 
+Here is another setup for CGContextReplacePathWithStrokedPath: (that doesnt use the CGContextClip):  
 
 
 ```obj
