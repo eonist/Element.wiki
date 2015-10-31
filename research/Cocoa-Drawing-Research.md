@@ -1,3 +1,6 @@
+
+Forget all this, just use quartz!
+
 **gradient in rect**
 http://www.katoemba.net/makesnosenseatall/2008/01/09/nsview-with-gradient-background/
 
