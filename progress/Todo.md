@@ -10,7 +10,7 @@
    - [ ] Draw a Rectangle with a gradient Fill
    - [ ] Draw a Rectangle with a gradient Stroke
    - [ ] Draw a Rectangle with a  gradient fill and gradient stroke 
-   - [ ] Start implementing the css test shapes 
+   - [ ] Start implementing the css test shapes (offset types)
  - [ ] Do this: Best Button tutorial around: [raywenderlich](http://www.raywenderlich.com/33330/core-graphics-tutorial-glossy-buttons)  (Except GraientLine)
  - [ ] Do this: Best NSTableView cutomization around: [raywenderlich](http://www.raywenderlich.com/32925/core-graphics-tutorial-shadows-and-gloss) 
  - [ ] Draw something in paint code and look at the end result, rotation etc. then try to load this in your dirty rect example
