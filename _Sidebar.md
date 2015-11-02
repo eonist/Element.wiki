@@ -1,9 +1,6 @@
-**Intro**
-* [[How Element Works]]
-* [[Element Pros And Cons]]
-
 **Progress**
 
+* [[Todo]]
 * [[Identity Idea]]
 * [[Feature Ideas]]
 * [[CSSStyleSelectorIdea]]
@@ -12,11 +9,12 @@
 
 * [[Styling NSButton]]
 * [[Styling NSView]]
+* [[CSSStyleSelectorIdea]]
+* [[Data Structure research]]
+* [[Class Name research]]
 
-**Resources**
+**Info**
 
-* [[Element Resources]]
-
-**MISC**
-
-* [[Todo]]
+* [[How Element Works]]
+* [[Element Pros And Cons]]
+* [[Competition]]
