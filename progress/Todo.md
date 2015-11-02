@@ -12,6 +12,9 @@
    - [ ] Do a "outline stroke" test of a stroke
    - [ ] Draw a Rectangle with a gradient Stroke
    - [ ] Draw a Rectangle with a  gradient fill and gradient stroke 
+   - [ ] Transform a rectangle, scale, skew, roatate
+   - [ ] Transparency fill with a rectangle
+   - [ ] Test dropshadow with a rectangle
    - [ ] Start implementing the css test shapes (offset types)
  - [ ] Do this: Best Button tutorial around: [raywenderlich](http://www.raywenderlich.com/33330/core-graphics-tutorial-glossy-buttons)  (Except GraientLine)
  - [ ] Do this: Best NSTableView cutomization around: [raywenderlich](http://www.raywenderlich.com/32925/core-graphics-tutorial-shadows-and-gloss) 
