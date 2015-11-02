@@ -1,7 +1,6 @@
 **Intro**
 * [[How Element Works]]
 * [[Element Pros And Cons]]
-* [[Guard alternatives]]
 
 **Progress**
 
@@ -16,7 +15,7 @@
 
 **Resources**
 
-* [[Understanding Guard]]
+* [[Element Resources]]
 
 **MISC**
 
