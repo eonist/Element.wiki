@@ -8,6 +8,8 @@
    - [ ] Draw a Rectangle with Color and stroke
    - [ ] Draw a Rectangle with just a Stroke
    - [ ] Draw a Rectangle with a gradient Fill
+   - [ ] Do a clipping test of two rects (Listing2.7 Clippingacircle)
+   - [ ] Do a outline test of a stroke
    - [ ] Draw a Rectangle with a gradient Stroke
    - [ ] Draw a Rectangle with a  gradient fill and gradient stroke 
    - [ ] Start implementing the css test shapes (offset types)
