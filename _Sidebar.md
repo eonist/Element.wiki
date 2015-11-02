@@ -2,7 +2,7 @@
 
 * [[Todo]]
 * [[Identity Idea]]
-* [[Feature Ideas]]
+* [[Feature ideas]]
 * [[CSSStyleSelectorIdea]]
 
 **Research**
