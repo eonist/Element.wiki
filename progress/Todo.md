@@ -1,7 +1,7 @@
 **Todo:**
 - [ ] **Active:**
  - [ ] Drawing Tests: (Playground) (Quartz)
-   - [ ] Draw a rect with a blue color 
+   - [x] Draw a rect with a blue color 
    - [ ] Draw a circle with a red Color
    - [ ] Draw a Triangle with a Green Color
    - [ ] Draw an Ellipse with a Purple Color
@@ -9,7 +9,7 @@
    - [ ] Draw a Rectangle with just a Stroke
    - [ ] Draw a Rectangle with a gradient Fill
    - [ ] Do a clipping test of two rects (Listing2.7 Clippingacircle)
-   - [ ] Do a outline test of a stroke
+   - [ ] Do a "outline stroke" test of a stroke
    - [ ] Draw a Rectangle with a gradient Stroke
    - [ ] Draw a Rectangle with a  gradient fill and gradient stroke 
    - [ ] Start implementing the css test shapes (offset types)
