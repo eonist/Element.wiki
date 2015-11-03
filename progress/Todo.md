@@ -10,7 +10,8 @@
      - [ ] With different styles applied (Need endFill?)
    - [x] Draw a Rectangle with just a Stroke
    - [ ] **Draw a Rectangle with a gradient Fill**
-   - [ ] Do a clipping test of two rects (Listing2.7 Clippingacircle)
+   - [ ] **Do a clipping test of two rects** (Listing2.7 Clippingacircle)
+   - [ ] Do a Quartz text test. 
    - [ ] Do a "outline stroke" test of a stroke
    - [ ] Draw a Rectangle with a gradient Stroke
    - [ ] Draw a Rectangle with a  gradient fill and gradient stroke 
@@ -22,11 +23,15 @@
      - [ ] Implement the offset align utils 
  - [ ] Do this: Best Button tutorial around: [raywenderlich](http://www.raywenderlich.com/33330/core-graphics-tutorial-glossy-buttons)  (Except GraientLine)
  - [ ] Do this: Best NSTableView cutomization around: [raywenderlich](http://www.raywenderlich.com/32925/core-graphics-tutorial-shadows-and-gloss) 
- - [ ] Draw something in paint code and look at the end result, rotation etc. then try to load this in your dirty rect example
- - [ ] DO this quartz tutorial: https://www.hackingwithswift.com/read/27/3/drawing-into-a-core-graphics-context
- - [ ] ~~**This is your bible for a while:**~~ too dense!! "Cocoa-drawing-guide.pdf" 200 pages of geom [here](https://goo.gl/H4QolZ) 
+ - [x] ~~Draw something in paint code and look at the end result, rotation etc. then try to load this in your dirty rect example~~
+   - [x] Paint code doesnt use quartz, you need quartz for gradient strokes, Paint code doesnt suppert gradient strokes
+ - [ ] Do this quartz tutorial: https://www.hackingwithswift.com/read/27/3/drawing-into-a-core-graphics-context
+ - [x] ~~**This is your bible for a while:**~~ 
+   - [ ] too dense!! "Cocoa-drawing-guide.pdf" 200 pages of geom [here](https://goo.gl/H4QolZ) 
  - [ ] **Try to fix you mac mini issues. you need access to resources to work efficiently** 
+   - [ ] Research ssd and ram: "2x ssd's 256gb" VS "1x ssd 256gb" and "1x 2gb hd" 
  - [ ] Implement the selector class
+   - [ ] Take alook at that other selector class someone else made
    - [x] Test the selector scheme with button interaction
    - [x] Get the basic selector scheme up an running 
    - [ ] Add the ability to default to "idle state style" if "down state style" isnt found etc
@@ -39,17 +44,17 @@
        - [x] Try to get CAGradientLayer to work. (It works but doesnt support radial gradient)
      - [ ] try to use mask with a sublayer
      - [x] try to draw many geoms in one CALayer
-     - [ ] try to draw a Gradient
-       - [ ] Use nsBezierpath and nsGradient
+     - [x] try to draw a Gradient
+       - [x] Use nsBezierpath and nsGradient
      - [x] try to find a book about core graphics
-       - [ ] try to find more books about core graphics and cocoa drawing
+       - [x] try to find more books about core graphics and cocoa drawing
      - [ ] Start to impliment the drawing stuff in utility methods. 
      - [ ] Extend NSColor to support CAColor, Also make your own Color class, that supports hex colors. and an alpha and extend it to supoprt ns,ca,ui,ci etc
        - [ ] Actually extend UInt with an nsColor method let red:NSColor = 0xFF00FF.nsColor
          - [ ] Also extend string this way: let blue:NSColor = "0x00FFFF".nsColor
            - [ ] also support let green = "#00FF00".nsColor and "FF0".nsColor, ""#0F0".nsColor you have code for this in the old Element lib
    - [ ] Research how to draw perfect round rects, the current ones are off (check other books?)
-   - [ ] Research drawing gradient, see the Orielly book
+   - [x] Research drawing gradient, see the Orielly book
    - [x] Research drawing rounded rects see orielly book
    - [x] Research using draw dirty rect instead of filling layer with Color
  - [ ] ~~Start adding selector class to the fold. and style based on state etc. Compare notes on this firstFunction~~
