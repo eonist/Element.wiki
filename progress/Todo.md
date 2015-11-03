@@ -6,10 +6,12 @@
    - [x] Draw a RoundRect with a Green Color
    - [x] Draw an Ellipse with a Purple Color
    - [x] Draw a Rectangle with Color and stroke
-   - [ ] Draw many shapes on context
+   - [ ] **Draw many shapes on context**
      - [ ] With different styles applied (Need endFill?)
    - [x] Draw a Rectangle with just a Stroke
-   - [ ] **Draw a Rectangle with a gradient Fill**
+   - [x] **Draw a Rectangle with a gradient Fill**
+   - [ ] Create better gradient utility methods that mimics what you need. 
+   - [ ] Make an universal draw method that is fill/stroke/gradientFill/gradientStroke aware
    - [ ] **Do a clipping test of two rects** (Listing2.7 Clippingacircle)
    - [ ] Do a Quartz text test. 
    - [ ] Do a "outline stroke" test of a stroke
