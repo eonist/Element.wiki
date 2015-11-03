@@ -6,16 +6,20 @@
    - [ ] Draw a RoundRect with a Green Color
    - [x] Draw an Ellipse with a Purple Color
    - [x] Draw a Rectangle with Color and stroke
+   - [ ] Draw many shapes on context
+     - [ ] With different styles applied (Need endFill?)
    - [ ] Draw a Rectangle with just a Stroke
    - [ ] Draw a Rectangle with a gradient Fill
    - [ ] Do a clipping test of two rects (Listing2.7 Clippingacircle)
    - [ ] Do a "outline stroke" test of a stroke
    - [ ] Draw a Rectangle with a gradient Stroke
    - [ ] Draw a Rectangle with a  gradient fill and gradient stroke 
-   - [x] Transform a rectangle, scale, skew, roatate
+   - [x] Transform a rectangle, scale, skew, rotate
    - [x] Transparency fill with a rectangle
-   - [ ] Test dropshadow with a rectangle
+   - [ ] Test drop shadow with a rectangle
    - [ ] Start implementing the css test shapes (offset types)
+     - [ ] Implement the offset align primitives 
+     - [ ] Implement the offset align utils 
  - [ ] Do this: Best Button tutorial around: [raywenderlich](http://www.raywenderlich.com/33330/core-graphics-tutorial-glossy-buttons)  (Except GraientLine)
  - [ ] Do this: Best NSTableView cutomization around: [raywenderlich](http://www.raywenderlich.com/32925/core-graphics-tutorial-shadows-and-gloss) 
  - [ ] Draw something in paint code and look at the end result, rotation etc. then try to load this in your dirty rect example
