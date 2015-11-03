@@ -9,9 +9,11 @@
    - [ ] **Draw many shapes on context**
      - [ ] With different styles applied (Need endFill?)
    - [x] Draw a Rectangle with just a Stroke
-   - [x] **Draw a Rectangle with a gradient Fill**
+   - [x] Draw a Rectangle with a gradient Fill
    - [ ] Create better gradient utility methods that mimics what you need. 
    - [ ] Make an universal draw method that is fill/stroke/gradientFill/gradientStroke aware
+     - [ ] Handle the clipping of gradientFill and gradientStroke in this draw method
+     - [ ] Make sure that you are able to continue to draw shapes in the same context afterwards
    - [ ] **Do a clipping test of two rects** (Listing2.7 Clippingacircle)
    - [ ] Do a Quartz text test. 
    - [ ] Do a "outline stroke" test of a stroke
