@@ -3,7 +3,7 @@
  - [ ] Drawing Tests: (Playground) (Quartz)
    - [x] Draw a rect with a blue color 
    - [x] Draw a circle with a red Color
-   - [ ] Draw a RoundRect with a Green Color
+   - [x] Draw a RoundRect with a Green Color
    - [x] Draw an Ellipse with a Purple Color
    - [x] Draw a Rectangle with Color and stroke
    - [ ] Draw many shapes on context
