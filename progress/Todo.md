@@ -2,17 +2,17 @@
 - [ ] **Active:**
  - [ ] Drawing Tests: (Playground) (Quartz)
    - [x] Draw a rect with a blue color 
-   - [ ] Draw a circle with a red Color
-   - [ ] Draw a Triangle with a Green Color
-   - [ ] Draw an Ellipse with a Purple Color
-   - [ ] Draw a Rectangle with Color and stroke
+   - [x] Draw a circle with a red Color
+   - [ ] Draw a RoundRect with a Green Color
+   - [x] Draw an Ellipse with a Purple Color
+   - [x] Draw a Rectangle with Color and stroke
    - [ ] Draw a Rectangle with just a Stroke
    - [ ] Draw a Rectangle with a gradient Fill
    - [ ] Do a clipping test of two rects (Listing2.7 Clippingacircle)
    - [ ] Do a "outline stroke" test of a stroke
    - [ ] Draw a Rectangle with a gradient Stroke
    - [ ] Draw a Rectangle with a  gradient fill and gradient stroke 
-   - [ ] Transform a rectangle, scale, skew, roatate
+   - [x] Transform a rectangle, scale, skew, roatate
    - [ ] Transparency fill with a rectangle
    - [ ] Test dropshadow with a rectangle
    - [ ] Start implementing the css test shapes (offset types)
