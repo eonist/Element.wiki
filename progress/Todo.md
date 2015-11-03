@@ -8,8 +8,8 @@
    - [x] Draw a Rectangle with Color and stroke
    - [ ] Draw many shapes on context
      - [ ] With different styles applied (Need endFill?)
-   - [ ] Draw a Rectangle with just a Stroke
-   - [ ] Draw a Rectangle with a gradient Fill
+   - [x] Draw a Rectangle with just a Stroke
+   - [ ] **Draw a Rectangle with a gradient Fill**
    - [ ] Do a clipping test of two rects (Listing2.7 Clippingacircle)
    - [ ] Do a "outline stroke" test of a stroke
    - [ ] Draw a Rectangle with a gradient Stroke
@@ -49,7 +49,7 @@
          - [ ] Also extend string this way: let blue:NSColor = "0x00FFFF".nsColor
            - [ ] also support let green = "#00FF00".nsColor and "FF0".nsColor, ""#0F0".nsColor you have code for this in the old Element lib
    - [ ] Research how to draw perfect round rects, the current ones are off (check other books?)
-   - [ ] Reserch drawing gradient, see the Orielly book
+   - [ ] Research drawing gradient, see the Orielly book
    - [x] Research drawing rounded rects see orielly book
    - [x] Research using draw dirty rect instead of filling layer with Color
  - [ ] ~~Start adding selector class to the fold. and style based on state etc. Compare notes on this firstFunction~~
@@ -69,15 +69,17 @@
 	- [x] Get skinState to work
 	- [x] Add utility style methods like copy,overideStyleProperty etc
 - [ ] **Generalities:**
- - [ ] Merge the Element lib on your ipad to your macbook. 
-   - [ ] a way to do it is to create 2 local repos and gracefully merge them. research this, or use
-   - [ ] or do it via bitbucket
+ - [x] Merge the Element lib on your ipad to your macbook. 
+   - [x] a way to do it is to create 2 local repos and gracefully merge them. research this, or use
+   - [x] ~~or do it via bitbucket~~
  - [ ] Research advance use of playground: [here](http://nshipster.com/xcplayground/) 
  - [x] Research swift framework: [here](http://ihunter.svbtle.com/how-to-import-framework-in-playground) 
- - [ ] ~~Upload the current Element code to BitBucket, and sync it with macbook, ipad, iphone and mac mini( this is important becuase you can then chip away at small problems while researching on your ipad}~~
+ - [x] ~~Upload the current Element code to BitBucket, and sync it with macbook, ipad, iphone and mac mini( this is important becuase you can then chip away at small problems while researching on your ipad}~~
  - [ ] We need gitSync to work with private repos, so that we can upload Element to bitbucket. so that it can be vcs'ed
- - [ ] Add the xcode libs to bitbucket priv repo?
- - [ ] other people must have writtem swift gotchas / guides, find them see awesome list for this
+ - [x] ~~Add the xcode libs to bitbucket priv repo?~~
+   - [ ] Setup a priv git account on the macmini, you found a tut for this!
+ - [x] ~~other people must have writtem swift gotchas / guides, find them see awesome list for this~~
+   - [x] apparently not, so write your own
  - [ ] how do you make stopPropagation working in swift?
  - [ ] how does the text elemnt work in swift is it as extensive as in other languages?
  - [ ] when coding obj-c impliment some of the commenting convention found [here](https://github.com/NYTimes/objective-c-style-guide) 
