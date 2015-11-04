@@ -1,8 +1,8 @@
+**Creating a better drawing for Quartz**
+In order to support GradientLine it was necessary to go all the way down to the core of CoreGraphics, namely Quartz. So currently implementing a routine to support GradientLine Directly. 
+
 **Drawing a gradient line in OSX/IOS isnt easy**   
 There are a couple of ways to do it:
-
-- [ ] Try to work with the UIGraphicsGetCurrentContext
-- [ ] Try to work with general drawing, get a basic understanding and make some utility classes
 
 1. CGContextReplacePathWithStrokedPath(context) (This seems to be the correct answere) // which creates a sort of outline og the stroke that you fill  
 [here](http://stackoverflow.com/questions/1303855/how-to-draw-a-gradient-line-fading-in-out-with-core-graphics-iphone) , [here](http://stackoverflow.com/questions/20632365/draw-gradient-along-a-curved-uibezierpath) and the best:  [here](http://stackoverflow.com/questions/22042717/gradient-for-the-curved-line-drawn-with-quartz-2d) 
