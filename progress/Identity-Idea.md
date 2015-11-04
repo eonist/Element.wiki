@@ -1,4 +1,5 @@
 ####~~Logo~~ Identity idea for Element (1.0)  
+<img width="483" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen%20Shot%202015-11-04%20at%2019.18.50.png">  
 
 **Idea:** Try purple backdrop with white shading.  
 **Idea:** A Cool graphical Marketing scheme could be this: The element object in 3d. sort of hatched out with a hammer like a rock, you see the contour of something polished inside. The tag line: Shape the application you want to build the way you want to build them. (Or something like this), great for a website etc.   
