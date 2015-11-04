@@ -11,8 +11,10 @@
    - [x] Draw a Rectangle with just a Stroke
    - [x] Draw a Rectangle with a gradient Fill
    - [ ] Create better gradient utility methods that mimics what you need. 
+     - [x] Research this: drawing should be a 4 step process: clear,fill/stroke,draw,stopFill
    - [ ] Make an universal draw method that is fill/stroke/gradientFill/gradientStroke aware
-     - [ ] Handle the clipping of gradientFill and gradientStroke in this draw method
+     - [x] Handle the clipping of gradientFill in this draw method
+     - [ ] Handle the clipping of gradientStroke in this draw method 
      - [ ] Make sure that you are able to continue to draw shapes in the same context afterwards
    - [ ] **Do a clipping test of two rects** (Listing2.7 Clippingacircle)
    - [ ] Do a Quartz text test. 
