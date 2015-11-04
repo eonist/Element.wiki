@@ -10,8 +10,11 @@
      - [ ] With different styles applied (Need endFill?)
    - [x] Draw a Rectangle with just a Stroke
    - [x] Draw a Rectangle with a gradient Fill
-   - [ ] Create better gradient utility methods that mimics what you need. 
+   - [ ] Create better drawing process for Quartz (mimics what you need)  
      - [x] Research this: drawing should be a 4 step process: clear,fill/stroke,draw,stopFill
+     - [ ] make sure this process can handle all the different drawing modes, none,stroke/fill,gradient ++
+     - [ ] implement the gradient stroke with this process
+     - [ ] Keep it basic, you can abstract in other utility classes later.
    - [ ] Make an universal draw method that is fill/stroke/gradientFill/gradientStroke aware
      - [x] Handle the clipping of gradientFill in this draw method
      - [ ] Handle the clipping of gradientStroke in this draw method 
