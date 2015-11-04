@@ -12,18 +12,20 @@
    - [x] Draw a Rectangle with a gradient Fill
    - [ ] **Create better drawing process for Quartz (mimics what you need)**  
      - [x] Research this: drawing should be a 4 step process: clear,fill/stroke,draw,stopFill
-     - [ ] make sure this process can handle all the different drawing modes, none,stroke/fill,gradient ++
-     - [ ] implement the gradient stroke with this process
+     - [ ] Add support for multiple gradients and locations
+     - [ ] Test if transparency works as expected with the gradients
+     - [x] make sure this process can handle all the different drawing modes, none,stroke/fill,gradient ++
+     - [x] implement the gradient stroke with this process
      - [ ] Keep it basic, you can abstract in other utility classes later.
    - [ ] Make an universal draw method that is fill/stroke/gradientFill/gradientStroke aware
      - [x] Handle the clipping of gradientFill in this draw method
-     - [ ] Handle the clipping of gradientStroke in this draw method 
+     - [x] Handle the clipping of gradientStroke in this draw method 
      - [ ] Make sure that you are able to continue to draw shapes in the same context afterwards
    - [ ] **Do a clipping test of two rects** (Listing2.7 Clippingacircle)
    - [ ] Do a Quartz text test. 
-   - [ ] Do a "outline stroke" test of a stroke
-   - [ ] Draw a Rectangle with a gradient Stroke
-   - [ ] Draw a Rectangle with a  gradient fill and gradient stroke 
+   - [ ] Do a "outline stroke" test of a stroke separate of the gradientStroke test
+   - [x] Draw a Rectangle with a gradient Stroke
+   - [x] Draw a Rectangle with a  gradient fill and gradient stroke 
    - [x] Transform a rectangle, scale, skew, rotate
    - [x] Transparency fill with a rectangle
    - [ ] Test drop shadow with a rectangle
