@@ -1,6 +1,8 @@
 **Creating a better drawing for Quartz**
 In order to support GradientLine it was necessary to go all the way down to the core of CoreGraphics, namely Quartz. So currently implementing a routine to support GradientLine Directly. 
 
+<img width="230" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen%20Shot%202015-11-04%20at%2016.27.03.png">
+
 **Drawing a gradient line in OSX/IOS isnt easy**   
 There are a couple of ways to do it:
 
