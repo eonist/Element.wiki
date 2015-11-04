@@ -1,6 +1,9 @@
 **Creating a better drawing for Quartz**  
 In order to support GradientLine it was necessary to go all the way down to the core of CoreGraphics, namely Quartz. So currently implementing a routine to support GradientLine Directly. 
 
+GradientStroke:  
+<img width="180" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen%20Shot%202015-11-04%20at%2017.31.46.png">
+
 GradientFill and ColorStroke:  
 <img width="130" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen%20Shot%202015-11-04%20at%2016.27.03.png">
 
