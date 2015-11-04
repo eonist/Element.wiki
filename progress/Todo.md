@@ -66,6 +66,7 @@
    - [x] Research drawing gradient, see the Orielly book
    - [x] Research drawing rounded rects see orielly book
    - [x] Research using draw dirty rect instead of filling layer with Color
+   - [x] Try to work with general drawing, get a basic understanding and make some utility classes
  - [ ] ~~Start adding selector class to the fold. and style based on state etc. Compare notes on this firstFunction~~
  - [ ] Move the current element code into the element project
    - [ ] Get the gradients while you are at it
