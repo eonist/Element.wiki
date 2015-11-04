@@ -13,7 +13,11 @@
    - [ ] **Create better drawing process for Quartz (mimics what you need)**  
      - [x] Research this: drawing should be a 4 step process: clear,fill/stroke,draw,stopFill
      - [ ] Add support for multiple gradients and locations
-     - [ ] Add support for Radial gradient
+     - [ ] Add a Gradient class for defining the gradient the gradientFill call will use
+     - [ ] Add support for Radial gradient for stroke and Fill
+       - [ ] Add support for setting gradient type in the gradient obj
+     - [ ] Add support for Start point and end point of gradientFill
+     - [ ] Implement matrix for the gradient (do this a bit later)
      - [x] Test if transparency works as expected with the gradients
      - [x] make sure this process can handle all the different drawing modes, none,stroke/fill,gradient ++
      - [x] implement the gradient stroke with this process
@@ -21,7 +25,7 @@
      - [x] Handle the clipping of gradientFill in this draw method
      - [x] Handle the clipping of gradientStroke in this draw method 
      - [ ] Make sure that you are able to continue to draw shapes in the same context afterwards
-   - [ ] **Do a clipping test of two rects** (Listing2.7 Clippingacircle)
+   - [ ] Do a clipping test of two rects (Listing2.7 Clippingacircle)
    - [ ] Do a Quartz text test. 
    - [ ] Do a "outline stroke" test of a stroke separate of the gradientStroke test
    - [x] Draw a Rectangle with a gradient Stroke
