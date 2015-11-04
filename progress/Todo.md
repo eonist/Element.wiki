@@ -10,7 +10,7 @@
      - [ ] With different styles applied (Need endFill?)
    - [x] Draw a Rectangle with just a Stroke
    - [x] Draw a Rectangle with a gradient Fill
-   - [ ] Create better drawing process for Quartz (mimics what you need)  
+   - [ ] **Create better drawing process for Quartz (mimics what you need)**  
      - [x] Research this: drawing should be a 4 step process: clear,fill/stroke,draw,stopFill
      - [ ] make sure this process can handle all the different drawing modes, none,stroke/fill,gradient ++
      - [ ] implement the gradient stroke with this process
@@ -62,7 +62,7 @@
        - [ ] Actually extend UInt with an nsColor method let red:NSColor = 0xFF00FF.nsColor
          - [ ] Also extend string this way: let blue:NSColor = "0x00FFFF".nsColor
            - [ ] also support let green = "#00FF00".nsColor and "FF0".nsColor, ""#0F0".nsColor you have code for this in the old Element lib
-   - [ ] Research how to draw perfect round rects, the current ones are off (check other books?)
+   - [x] Research how to draw perfect round rects, the current ones are off (check other books?)
    - [x] Research drawing gradient, see the Orielly book
    - [x] Research drawing rounded rects see orielly book
    - [x] Research using draw dirty rect instead of filling layer with Color
