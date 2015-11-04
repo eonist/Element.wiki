@@ -13,6 +13,7 @@
    - [ ] **Create better drawing process for Quartz (mimics what you need)**  
      - [x] Research this: drawing should be a 4 step process: clear,fill/stroke,draw,stopFill
      - [ ] Add support for multiple gradients and locations
+     - [ ] Add support for Radial gradient
      - [x] Test if transparency works as expected with the gradients
      - [x] make sure this process can handle all the different drawing modes, none,stroke/fill,gradient ++
      - [x] implement the gradient stroke with this process
