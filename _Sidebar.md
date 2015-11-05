@@ -9,7 +9,6 @@
 
 * [[Styling NSButton]]
 * [[Styling NSView]]
-* [[CSSStyleSelectorIdea]]
 * [[Data Structure research]]
 * [[Class Name research]]
 
