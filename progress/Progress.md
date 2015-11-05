@@ -4,6 +4,8 @@ In order to support GradientLine it was necessary to go all the way down to the 
 **Clickable Button with gradient and 2 states** (Video):  
 [![Vimeo video](https://i.vimeocdn.com/video/542693169_590x332.jpg)](https://vimeo.com/144772908)
 
+<a href="https://vimeo.com/144772908"><img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/bevel234234.png"></a> 
+
 **Cap and Joint style support:**  
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/bevel234234.png">
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/round12493024.png"> 
