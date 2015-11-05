@@ -1,6 +1,7 @@
 **Todo:**
 - [ ] **Active:**
  - [ ] Organize your swift research into .md docs
+   - [ ] Then create that indexer process for MDHelper
  - [ ] Drawing Tests: (Playground) (Quartz)
    - [x] Draw a rect with a blue color 
    - [x] Draw a circle with a red Color
@@ -16,9 +17,9 @@
      - [x] Add support for multiple gradients and locations
        - [x] Add an automatic interpolation method that creates cgfloats between 0-1 for the count of locations
      - [x] Add a Gradient class for defining the gradient the gradientFill call will use
-     - [ ] Add support for Radial gradient for stroke and Fill
+     - [x] Add support for Radial gradient for stroke and Fill
        - [x] Add support for setting gradient type in the gradient obj
-       - [ ] **implement radial gradient for fill and stroke**
+       - [x] **implement radial gradient for fill and stroke**
      - [ ] Implement matrix for the gradient (do this a bit later)
        - [x] ~~Add support for Start point and end point of gradientFill~~
        - [ ] Rotation var in gradient, do this later when you do matrix, if at all
