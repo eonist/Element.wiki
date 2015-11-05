@@ -4,7 +4,6 @@
 * [[Todo]]
 * [[Identity Idea]]
 * [[Feature ideas]]
-* [[CSSStyleSelectorIdea]]
 
 **Research**
 
