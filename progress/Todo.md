@@ -3,8 +3,8 @@
  - [ ] **Implement your current Graphics routine with the current Element routine**
    - [x] Clean up the Element class
    - [x] Move the current Quartz routine into the XCode Element project
-   - [ ] Try to make a gradient button with the new code
-     - [ ] Populate a new style with the needed gradient values
+   - [x] Try to make a gradient button with the new code
+     - [x] Populate a new style with the needed gradient values
    - [ ] Implement the offset classes
  - [ ] Organize your swift research into .md docs
    - [ ] Then create that indexer process for MDHelper for index trees and sidebar
