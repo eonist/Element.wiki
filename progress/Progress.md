@@ -1,6 +1,10 @@
 ## **Creating a better drawing routine for Quartz**
 In order to support GradientLine it was necessary to go all the way down to the core , namely Quartz which is part of CoreGraphics. So currently implementing a routine to support GradientLine Directly. 
 
+**Cap and Joint style support:**  
+<img width="140" alt="img" src="/bevel.png">  
+<img width="140" alt="img" src="round.png"> 
+ 
 **Radial gradient with Radial gradient line:**  
 <img width="140" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-05 at 08.50.10.png">  
 
