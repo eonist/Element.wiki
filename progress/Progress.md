@@ -1,10 +1,19 @@
-**Creating a better drawing routine for Quartz**  
-In order to support GradientLine it was necessary to go all the way down to the core of CoreGraphics, namely Quartz. So currently implementing a routine to support GradientLine Directly. 
+## **Creating a better drawing routine for Quartz**
+In order to support GradientLine it was necessary to go all the way down to the core , namely Quartz which is part of CoreGraphics. So currently implementing a routine to support GradientLine Directly. 
 
-Many shapes implemented in the same context:  
+**Radial gradient with Radial gradient line:**  
+<img width="140" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-05 at 08.50.10.png">  
+
+**Radial gradient:**   
+<img width="140" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen%20Shot%202015-11-05%20at%2008.07.28.png">
+
+**Multiple gradient stops** (with a custom automated stop creator):  
+<img width="120" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen%20Shot%202015-11-05%20at%2006.58.46.png">
+
+**Many shapes** implemented in the same context:  
 <img width="180" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen%20Shot%202015-11-04%20at%2018.19.32.png">
 
-And we have lift off the "mother of all unicorns" in Quartz GradientLine and GradientFill:  
+And we have lift off the "mother of all unicorns" in Quartz **GradientLine** and **GradientFill**:  
 <img width="120" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen%20Shot%202015-11-04%20at%2017.46.13.png">
 
 GradientStroke:  
@@ -13,7 +22,7 @@ GradientStroke:
 GradientFill and ColorStroke:  
 <img width="130" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen%20Shot%202015-11-04%20at%2016.27.03.png">
 
-**Drawing a gradient line in OSX/IOS isnt easy**   
+## **Drawing a gradient line in OSX/IOS isnt easy**  
 There are a couple of ways to do it:
 
 1. CGContextReplacePathWithStrokedPath(context) (This seems to be the correct answere) // which creates a sort of outline og the stroke that you fill  

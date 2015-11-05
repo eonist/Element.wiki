@@ -1,6 +1,6 @@
 **Progress**
 
-* [[Element Progress]]
+* [[Progress]]
 * [[Todo]]
 * [[Identity Idea]]
 * [[Feature ideas]]
@@ -16,6 +16,6 @@
 
 **Info**
 
-* [[How Element Works]]
-* [[Element Pros And Cons]]
+* [[How It Works]]
+* [[Pros And Cons]]
 * [[Competition]]
