@@ -1,7 +1,7 @@
 ## **Creating a better drawing routine for Quartz**
 In order to support GradientLine it was necessary to go all the way down to the core , namely Quartz which is part of CoreGraphics. So currently implementing a routine to support GradientLine Directly. 
 
-**Clickable Button with gradient and 2 states** (Video):  
+**Clickable Button with gradient and 2 states**  (Video):  
 <a href="https://vimeo.com/144772908"><img width="345" alt="Vimeo video" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-05 at 18.32.21.png"></a> 
 
 **Cap and Joint style support:**  
@@ -20,7 +20,7 @@ In order to support GradientLine it was necessary to go all the way down to the 
 **Many shapes** implemented in the same context:  
 <img width="180" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen%20Shot%202015-11-04%20at%2018.19.32.png">
 
-And we have lift off the "mother of all unicorns" in Quartz **GradientLine** and **GradientFill**:  
+**GradientLine** and **GradientFill**:  
 <img width="120" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen%20Shot%202015-11-04%20at%2017.46.13.png">
 
 GradientStroke:  
