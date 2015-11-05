@@ -1,7 +1,8 @@
 **Todo:**
 - [ ] **Active:**
  - [ ] **Implement your current Graphics routine with the current Element routine**
-   - [ ] Move the current Quartz routine into the XCode Element project
+   - [ ] Clean up the Element class
+   - [x] Move the current Quartz routine into the XCode Element project
    - [ ] Try to make a gradient button with the new code
    - [ ] Implement the offset classes
  - [ ] Organize your swift research into .md docs
@@ -18,14 +19,14 @@
      - [x] With different styles applied (Need endFill?)
    - [x] Draw a Rectangle with just a Stroke
    - [x] Draw a Rectangle with a gradient Fill
-   - [ ] **Create better drawing process for Quartz (mimics what you need)**  
+   - [ ] Create better drawing process for Quartz (mimics what you need)  
      - [x] Research this: drawing should be a 4 step process: clear,fill/stroke,draw,stopFill
      - [x] Add support for multiple gradients and locations
        - [x] Add an automatic interpolation method that creates cgfloats between 0-1 for the count of locations
      - [x] Add a Gradient class for defining the gradient the gradientFill call will use
      - [x] Add support for Radial gradient for stroke and Fill
        - [x] Add support for setting gradient type in the gradient obj
-       - [x] **implement radial gradient for fill and stroke**
+       - [x] implement radial gradient for fill and stroke
      - [ ] Implement matrix for the gradient (do this a bit later)
        - [x] ~~Add support for Start point and end point of gradientFill~~
        - [ ] Rotation var in gradient, do this later when you do matrix, if at all
