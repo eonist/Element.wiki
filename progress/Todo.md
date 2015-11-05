@@ -8,7 +8,7 @@
    - [ ] Then create that indexer process for MDHelper for index trees and sidebar
      - [ ] Does sidebar support trees? or just 1 level list?
  - [ ] Drawing Tests: (Playground) (Quartz)
-   - [ ] Add CapStyle, etc to Graphics Line class
+   - [x] Add CapStyle, joint,miter, etc to Graphics Line class
    - [x] Draw a rect with a blue color 
    - [x] Draw a circle with a red Color
    - [x] Draw a RoundRect with a Green Color
