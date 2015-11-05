@@ -13,6 +13,7 @@
    - [ ] **Create better drawing process for Quartz (mimics what you need)**  
      - [x] Research this: drawing should be a 4 step process: clear,fill/stroke,draw,stopFill
      - [x] Add support for multiple gradients and locations
+       - [ ] Add an automatic interpolation method that creates cgfloats between 0-1 for the count of locations
      - [ ] Add a Gradient class for defining the gradient the gradientFill call will use
      - [ ] Add support for Radial gradient for stroke and Fill
        - [ ] Add support for setting gradient type in the gradient obj
