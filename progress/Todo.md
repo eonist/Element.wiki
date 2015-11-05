@@ -12,7 +12,7 @@
    - [x] Draw a Rectangle with a gradient Fill
    - [ ] **Create better drawing process for Quartz (mimics what you need)**  
      - [x] Research this: drawing should be a 4 step process: clear,fill/stroke,draw,stopFill
-     - [ ] Add support for multiple gradients and locations
+     - [x] Add support for multiple gradients and locations
      - [ ] Add a Gradient class for defining the gradient the gradientFill call will use
      - [ ] Add support for Radial gradient for stroke and Fill
        - [ ] Add support for setting gradient type in the gradient obj
