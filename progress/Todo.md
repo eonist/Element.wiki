@@ -1,9 +1,14 @@
 **Todo:**
 - [ ] **Active:**
+ - [ ] Implement your current Graphics routine with the current Element routine
+   - [ ] Move the current Quartz routine into the XCode Element project
+   - [ ] Try to make a gradient button with the new code
+   - [ ] Implement the offset classes
  - [ ] Organize your swift research into .md docs
    - [ ] Then create that indexer process for MDHelper for index trees and sidebar
      - [ ] Does sidebar support trees? or just 1 level list?
  - [ ] Drawing Tests: (Playground) (Quartz)
+   - [ ] Add CapStyle, etc to Graphics Line class
    - [x] Draw a rect with a blue color 
    - [x] Draw a circle with a red Color
    - [x] Draw a RoundRect with a Green Color
