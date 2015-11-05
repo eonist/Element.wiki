@@ -1,8 +1,8 @@
 ## **Creating a better drawing routine for Quartz**
 In order to support GradientLine it was necessary to go all the way down to the core , namely Quartz which is part of CoreGraphics. So currently implementing a routine to support GradientLine Directly. 
 
-Button with gradient (Video):  
-https://vimeo.com/144772908
+**Clickable Button with gradient and 2 states** (Video):  
+[![Vimeo video](https://i.vimeocdn.com/video/542693169_590x332.jpg)](https://vimeo.com/144772908)
 
 **Cap and Joint style support:**  
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/bevel234234.png">
