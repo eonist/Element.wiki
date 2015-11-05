@@ -1,6 +1,6 @@
 **Todo:**
 - [ ] **Active:**
- - [ ] Implement your current Graphics routine with the current Element routine
+ - [ ] **Implement your current Graphics routine with the current Element routine**
    - [ ] Move the current Quartz routine into the XCode Element project
    - [ ] Try to make a gradient button with the new code
    - [ ] Implement the offset classes
