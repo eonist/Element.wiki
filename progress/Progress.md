@@ -2,7 +2,7 @@
 In order to support GradientLine it was necessary to go all the way down to the core , namely Quartz which is part of CoreGraphics. So currently implementing a routine to support GradientLine Directly. 
 
 **Clickable Button with gradient and 2 states**  (Video):  
-<a href="https://vimeo.com/144772908"><img width="345" alt="Vimeo video" src="https://dl.dropboxusercontent.com/u/2559476/giphy23e23e.gif"></a> 
+<a href="https://vimeo.com/144772908"><img width="345" alt="Vimeo video" src="https://dl.dropboxusercontent.com/u/2559476/Element_gradient_button_demo2323.gif"></a> 
 
 **Cap and Joint style support:**  
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/bevel234234.png">
