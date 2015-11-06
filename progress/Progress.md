@@ -1,5 +1,5 @@
 ## **Parsing CSS elements**
-When a CSS string has resolved all its links and is free of comments parsing it into Style objects becomes less difficult. The basic setup is as follows:  
+When a CSS string has resolved all its links and is free of comments parsing it into Style objects becomes less difficult. The basic setup is as follows (uses a couple of RegExp matches with capturing groups to extract the values):  
 ```swift
 for style in CSS{
    for styleElement in style{
@@ -37,7 +37,7 @@ Swift doesn't do RegExp.exec so there is no way to implement a direct string rep
 **A second way** would be to offset the NSRanges given NSTextCheckingResult in the matches as you traverse over the string in the forward direction. 
 
 
-## **Creating a better drawing routine for Quartz**
+## **A better drawing routine for Quartz**
 In order to support GradientLine it was necessary to go all the way down to the core , namely Quartz which is part of CoreGraphics. So currently implementing a routine to support GradientLine Directly. 
 
 **Clickable Button with gradient and 2 states**  (Video):  
