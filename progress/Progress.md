@@ -1,7 +1,7 @@
 ## **Removing comments from CSS**
 This is actually really easy, just use the RegExp replace method in swift with this pattern:
 ```swift
-let pattern:String = "\/\\*.*?\\*\/";
+let pattern:String = "\\/\\*.*?\\*\\/";
 ```
 then this: 
 ```swift
