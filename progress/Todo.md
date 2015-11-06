@@ -1,7 +1,6 @@
 **Todo:**
 - [ ] **Active:**
  - [ ] Implement the css parser classes, so that you can more easily test other classes
- - [ ] Rename the progress.md files to blog.md
  - [ ] Implement the offset classes
  - [x] Implement your current Graphics routine with the current Element routine
    - [x] Clean up the Element class
