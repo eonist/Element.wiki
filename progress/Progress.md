@@ -1,3 +1,15 @@
+## **Parsing CSS elements**
+When a CSS string has resolved all its links and is free of comments parsing it into Style objects becomes less difficult. The basic setup is as follows:  
+```swift
+for style in CSS{
+   for styleElement in style{
+      for property in styleElement{
+         let propertyName
+         let propertyValue
+      }
+   }
+}
+```
 ## **Removing comments from CSS**
 This is actually really easy, just use the RegExp replace method in swift with this pattern:
 ```swift
