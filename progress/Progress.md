@@ -1,4 +1,11 @@
-##Swift doesnt do Named capturing groups in RegExp
+## **Sibling styles**
+CSS code like this:  
+```
+"Section[Button,CheckButton]{fill:red;}"
+```
+Becomes 2 styles: "Section Button" and "Section CheckButton"
+
+## **Swift doesnt do Named capturing groups in RegExp**
 But if you combine a swift enum with RegExp matches and add ($n ) to your capture groups you can simulate named capturing groups. 
 ```
 Example will come soon
