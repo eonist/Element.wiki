@@ -1,9 +1,15 @@
 ## **Sibling styles**
 CSS code like this:  
-```
+```swift
 "Section[Button,CheckButton]{fill:red;}"
 ```
 Becomes 2 styles: "Section Button" and "Section CheckButton"
+
+You can even do this:
+```swift
+"Section[RadioButton,CheckButton]Icon{fill:red;}"
+```
+Becomes 2 styles: "Section RadioButton Icon" and "Section CheckButton Icon"
 
 ## **Swift doesnt do Named capturing groups in RegExp**
 But if you combine a swift enum with RegExp matches and add ($n ) to your capture groups you can simulate named capturing groups. 
