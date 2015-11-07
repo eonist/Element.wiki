@@ -11,6 +11,13 @@ You can even do this:
 ```
 Becomes 2 styles: "Section RadioButton Icon" and "Section CheckButton Icon"
 
+you can also do this:
+
+```swift
+"[RadioButton,CheckButton]Icon{fill:red;}"
+```
+Becomes 2 styles: "RadioButton Icon" and "CheckButton Icon"
+
 ## **Swift doesnt do Named capturing groups in RegExp**
 But if you combine a swift enum with RegExp matches and add ($n ) to your capture groups you can simulate named capturing groups. 
 ```
