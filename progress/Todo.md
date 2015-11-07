@@ -1,10 +1,15 @@
 **Todo:**
 - [ ] **Active:**
- - [ ] Implement the css parser classes, so that you can more easily test other parts of element
-   - [ ] run tests in playground for most cases
+ - [ ] Implement the SelectorParser
+   - [ ] Run basic tests in playground
    - [ ] add to element src in main projects
    - [ ] run tests in main project
-   - [ ] add comments
+   - [x] add comments
+ - [ ] Implement the css parser classes, so that you can more easily test other parts of element
+   - [x] run tests in playground for most cases
+   - [ ] add to element src in main projects
+   - [ ] run tests in main project
+   - [x] add comments
  - [ ] Implement the offset classes
  - [x] Implement your current Graphics routine with the current Element routine
    - [x] Clean up the Element class
