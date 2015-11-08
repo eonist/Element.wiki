@@ -1,6 +1,6 @@
 **Todo:**
 - [ ] **Active:**
- - [ ] Implement Skin with element
+ - [ ] **Implement Skin with element**
    - [ ] Try to add more complex CSS Styles
  - [ ] Implement the StyleResolver.style()
    - [x] Implement query selectors
