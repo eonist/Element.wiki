@@ -1,5 +1,7 @@
 **Todo:**
 - [ ] **Active:**
+ - [ ] Implement the StyleResolver.style()
+   - [ ] Start testing with skins etc 
  - [ ] Implement the StylePropertyParser
    - [ ] run basic tests in playground 
    - [ ] add to main project
