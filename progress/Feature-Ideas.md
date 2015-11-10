@@ -2,6 +2,8 @@
 ```
 let css:String = "Element{fill:\(Colors.RED);fill-alpha:1.0;}"
 //or like this
+let css:String = "Element{fill:\(0xFF0000);fill-alpha:1.0;}"
+//or ike this
 let css:String = "Element{fill:16711680;fill-alpha:1.0;}"
 ```
 
