@@ -5,7 +5,8 @@
  - [ ] Implement Gradient fill and line with skin
  - [ ] Implement LineStyle with Skin
  - [ ] Implement RoundRect Decorator with Skin
- - [ ] Implement Full hex color support as UInt 
+ - [ ] Implement Full hex color support as UInt  (playground)
+   - [ ] Do more google research for previous made code
    - [ ] Support for 3 char hex colors (verify that there is support for this in the old code?)
  - [ ] Try to add more complex CSS Styles
  - [x] **Implement Skin with element**

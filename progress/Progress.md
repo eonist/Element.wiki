@@ -1,4 +1,5 @@
-## Creating Style Selectors 
+## **Creating Style Selectors** 
+*2015-11-7*  
 A Selector is a data container that contains element, classIds, ids and states. These values are derived from a Style name
 ```swift
 "Text#sectionText:down{fill:blue}"
