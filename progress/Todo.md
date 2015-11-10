@@ -1,16 +1,22 @@
 **Todo:**
 - [ ] **Active:**
- 
- - [ ] **Implement Skin with element**
-   - [ ] Try to add more complex CSS Styles
-   - [ ] Implement SkinResolver
+ - [ ] Implement the Line masking
+ - [ ] Implement the offset classes
+ - [ ] Implement Gradient fill and line with skin
+ - [ ] Implement LineStyle with Skin
+ - [ ] Implement RoundRect Decorator with Skin
+ - [ ] Implement Full hex color support as UInt 
+   - [ ] Support for 3 char hex colors (verify that there is support for this in the old code?)
+ - [ ] Try to add more complex CSS Styles
+ - [x] **Implement Skin with element**
+   - [x] Implement SkinResolver
  - [ ] Implement the StyleResolver.style()
    - [x] Implement query selectors
    - [ ] Weighted styles 
- - [ ] Implement the StylePropertyParser
-   - [ ] run basic tests in playground 
-   - [ ] add to main project
-   - [ ] run tests in main project
+ - [x] Implement the StylePropertyParser
+   - [x] run basic tests in playground 
+   - [x] add to main project
+   - [x] run tests in main project
  - [x] Implement the SelectorParser
    - [x] Run basic tests in playground
    - [x] add to element src in main projects
