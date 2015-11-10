@@ -10,7 +10,7 @@ ColorParser.nsColor("FF0000",1)//red nsColor
 ColorParser.nsColor(0xFF0000,1)//red nsColor
 ColorParser.nsColor(16711935,1)//red nsColor
 ```
-
+<img width="283" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-10 at 10.38.27.png">
 
 ## **Creating Style Selectors**  
 A Selector is a data container that contains element, classIds, ids and states. These values are derived from a Style name
