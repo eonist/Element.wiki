@@ -4,13 +4,13 @@
  - [ ] Implement the offset classes
  - [ ] Implement Gradient fill and line with skin
  - [ ] Implement LineStyle with Skin
- - [ ] Implement RoundRect Decorator with Skin
- - [ ] **Implement Full hex color support as UInt**
+ - [ ] **Implement RoundRect Decorator with Skin**
+ - [x] Implement Full hex color support as UInt
    - [x] run tests in playground
    - [x] Do more google research for previous made code
    - [x] Support for 3 char hex colors (verify that there is support for this in the old code?)
  - [ ] Try to add more complex CSS Styles
- - [x] **Implement Skin with element**
+ - [x] Implement Skin with element
    - [x] Implement SkinResolver
  - [ ] Implement the StyleResolver.style()
    - [x] Implement query selectors

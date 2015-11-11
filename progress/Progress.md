@@ -1,3 +1,13 @@
+## Corner-radius (Fillet)
+There are a couple of ways to add corner-radius to a rectangle:
+```CSS3
+corner-radius:10;
+corner-radius:10 20 10 20;/*tl,tr,bl,br*/
+corner-radius-top-left:10;
+corner-radius-top-right:20;
+corner-radius-bottom-left:10;
+corner-radius-bottom-right:20;
+```
 ## **Supporting 7 Hex color types**
 
 There are 7 hex color formats: ""#FF0000","0xFF0000", "FF0000", "F00", "red", 0x00FF00 , 16711935
