@@ -1,5 +1,6 @@
 **Todo:**
 - [ ] **Active:**
+ - [ ] Make Graphic.swift extend Decoratable (feels clearner)
  - [ ] Implement the Line masking
  - [ ] Implement the offset classes
  - [ ] Implement Gradient fill and line with skin
