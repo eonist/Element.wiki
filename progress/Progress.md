@@ -10,7 +10,7 @@
 
 **NOTE:** by using CGContextBeginTransparencyLayer and CGContextEndTransparencyLayer you avoid making a transparent hole that would extend through every graphic in the application context, which would be the case if you used CGContextClearRect without the TransparencyLayer procedure described above.
 
-**NOTE:** Most likely all graphics drawn in the CGContext across all views are drawn together not separate. This means that most likely there is no cost of extending NSView. So this may be a viable option if the clear procedure doesn't pan out. 
+**NOTE:** Most likely all graphics drawn in the CGContext across all views are drawn together, not separate. This means that most likely there is no cost of extending NSView. So this may be a viable option if the clear procedure doesn't pan out. 
 
 <img width="87" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-13 at 13.31.06.png">
 
