@@ -7,6 +7,7 @@ When you want to clear context you can do this by:
 5. what about calling graphView.setNeedsDisplay() from The Graphic?
 6. you may try to use CGContextBeginTransparencyLayer/CGContextBeginTransparencyLayerWithRect and CGContextEndTransparencyLayer
 
+- [ ] Research more around CGContext
 - [ ] Verify that all NSViews use the same Context
   - [ ] either by finding the id 
   - [ ] or try clipping in two different elements
