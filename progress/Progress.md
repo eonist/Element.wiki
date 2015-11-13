@@ -5,6 +5,8 @@ When you want to clear context you can do this by:
 3. Clipping?
 4. Go looking through books about this subject
 
+<img width="331" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-13 at 08.08.57.png">
+
 ## **Dynamic class types in Swift**
 Here is a pure swift implementation of dynamic class types. It does require the classes to extend the same protocol.
 ```
