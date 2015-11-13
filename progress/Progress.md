@@ -1,4 +1,11 @@
-## **A clear procedure for CGContext**
+## **An alternative "clear-procedure" by extending NSView**
+The problem with with using the TransparencyLayers to clear CGContext is that you need to know when to end the transparencyLayers. What if you wanted to move the graphic interactivly? once you end a TransparencyLayer it cant be cleared. So lets pursue another idea: The idea is to make a class named Shape which would extend FlippedView which extends NDView. The Shape class has a clear method that calls self.setNeedsDisplay(), which should call the drawRect method. You should try to figure out a way to only call drawRect once on init. Google it.
+
+Note: Element also extends NSView but you shouldnt refresh this to clear, because you want to be able to manipulate the graphics inside an Element instance without calling drawRect in Element. Element resolves its graphic every time it is refreshed through drawRect so this wouldnt work. Think how the slider works etc. 
+
+
+
+## **A "clear-procedure" for CGContext**
 1. Draw a red triangle
 2. CGContextBeginTransparencyLayer(context,nil)
 3. Draw a  blue circle
