@@ -6,10 +6,9 @@
 5. Draw a yellow square 
 6. CGContextEndTransparencyLayer(context)
 
-You will now have a red triangle and a yellow square in the view (the blue circle was removed)  
-**NOTE:** by using CGContextBeginTransparencyLayer and CGContextEndTransparencyLayer you avoid making a transparent hole in your view which would be the case if you used CGContextClearRect without the TransparencyLayer procedure.
+**Result:** You will now have a red triangle and a yellow square in the view (the blue circle was removed)  
 
-
+**NOTE:** by using CGContextBeginTransparencyLayer and CGContextEndTransparencyLayer you avoid making a transparent hole that would extend through every graphic in the application, which would be the case if you used CGContextClearRect without the TransparencyLayer procedure described above.
 
 <img width="87" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-13 at 13.31.06.png">
 
