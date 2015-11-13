@@ -4,6 +4,34 @@ When you want to clear context you can do this by:
 2. Redraw the NSView by calling setDisplay(), or some other method to call drawRect()
 3. Clipping?
 4. Go looking through books about this subject
+5. what about calling graphView.setNeedsDisplay() from The Graphic?
+6. you may try to use CGContextBeginTransparencyLayer/CGContextBeginTransparencyLayerWithRect and CGContextEndTransparencyLayer
+
+- [ ] Verify that all NSViews use the same Context
+  - [ ] either by finding the id 
+  - [ ] or try clipping in two different elements
+- [ ] Try the transparency Layers for grouping graphics and applying blend,shadow etc to them, this may work with the blend clearing technique you figured out but didnt work 100%
+
+```
+/* 
+   Begin a transparency layer in `context'. All subsequent drawing
+   operations until a corresponding `CGContextEndTransparencyLayer' are
+   composited into a fully transparent backdrop (which is treated as a
+   separate destination buffer from the context). After the transparency
+   layer is ended, the result is composited into the context using the
+   global alpha and shadow state of the context. This operation respects the
+   clipping region of the context. After a call to this function, all of the
+   parameters in the graphics state remain unchanged with the exception of
+   the following:
+     - The global alpha is set to 1.
+     - The shadow is turned off.
+     - The blend mode is set to `kCGBlendModeNormal'.
+   Ending the transparency layer restores these parameters to the values
+   they had before `CGContextBeginTransparencyLayer' was called.
+   Transparency layers may be nested. 
+   */
+
+```
 
 <img width="331" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-13 at 08.08.57.png">
 
