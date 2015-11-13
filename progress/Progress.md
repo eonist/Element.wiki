@@ -1,3 +1,18 @@
+## **A clear procedure for CGContext**
+1. Draw a red triangle
+2. The CGContextBeginTransparencyLayer(context,nil)
+3. Draw a  blue circle
+4. CGContextClearRect(context,bounds)//will now only clear graphics made after the CGContextBeginTransparencyLayer call was made
+5. Draw a yellow square 
+6. CGContextEndTransparencyLayer(context)
+
+You will now have a red triangle and a yellow square in the view (the blue circle was removed)  
+**NOTE:** by using CGContextBeginTransparencyLayer and CGContextEndTransparencyLayer you avoid making a transparent hole in your view which would be the case if you used CGContextClearRect without the TransparencyLayer procedure.
+
+
+
+<img width="87" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-13 at 13.31.06.png">
+
 ## **Clearing Context**
 When you want to clear context you can do this by:  
 **1.** CGContextClearRect(context,NSRect(0,0,100,100)) this option will make a black hole in your context that sees through everything. So it has limited use.  
