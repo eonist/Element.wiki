@@ -1,9 +1,9 @@
 **Todo:**
 - [ ] **Active:**
- - [ ] Make Graphic.swift extend Decoratable (feels cleaner)
+ - [x] Make Graphic.swift extend Decoratable (feels cleaner)
  - [ ] If you cant clear CGContext then you need to have a class that extends NSView
    - [ ] So that you can call needsDisplay or drawRect as a clear call
-   - [ ] Try clearing again with a transparent window, and see if the black box appears again
+   - [x] Try clearing again with a transparent window, and see if the black box appears again
  - [ ] Implement the Line masking
  - [ ] Implement the offset classes
  - [ ] Implement Gradient fill and line with skin
