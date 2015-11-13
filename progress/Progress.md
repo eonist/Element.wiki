@@ -7,11 +7,11 @@ When you want to clear context you can do this by:
 5. what about calling graphView.setNeedsDisplay() from The Graphic?
 6. you may try to use CGContextBeginTransparencyLayer/CGContextBeginTransparencyLayerWithRect and CGContextEndTransparencyLayer
 
-- [ ] Research more around CGContext
+- [ ] Research more around CGContext (google,stackoverflow)
 - [ ] Verify that all NSViews use the same Context
   - [ ] either by finding the id 
-  - [ ] or try clipping in two different elements
-- [ ] Try the transparency Layers for grouping graphics and applying blend,shadow etc to them, this may work with the blend clearing technique you figured out but didnt work 100%
+  - [ ] or try clipping in two different elements (use playground)
+- [ ] Try the transparency Layers for grouping graphics and applying blend,shadow etc to them, this may work with the blend clearing technique you figured out but didnt work 100% (use playground)
 
 ```
 /* 
