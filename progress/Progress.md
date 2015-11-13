@@ -1,6 +1,6 @@
 ## **A clear procedure for CGContext**
 1. Draw a red triangle
-2. The CGContextBeginTransparencyLayer(context,nil)
+2. CGContextBeginTransparencyLayer(context,nil)
 3. Draw a  blue circle
 4. CGContextClearRect(context,bounds)//will now only clear graphics made after the CGContextBeginTransparencyLayer call was made
 5. Draw a yellow square 
@@ -8,7 +8,9 @@
 
 **Result:** You will now have a red triangle and a yellow square in the view (the blue circle was removed)  
 
-**NOTE:** by using CGContextBeginTransparencyLayer and CGContextEndTransparencyLayer you avoid making a transparent hole that would extend through every graphic in the application, which would be the case if you used CGContextClearRect without the TransparencyLayer procedure described above.
+**NOTE:** by using CGContextBeginTransparencyLayer and CGContextEndTransparencyLayer you avoid making a transparent hole that would extend through every graphic in the application context, which would be the case if you used CGContextClearRect without the TransparencyLayer procedure described above.
+
+**NOTE:** Most likely all graphics drawn in the CGContext across all views are drawn together not separate. This means that most likely there is no cost of extending NSView. So this may be a viable option if the clear procedure doesn't pan out. 
 
 <img width="87" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-13 at 13.31.06.png">
 
