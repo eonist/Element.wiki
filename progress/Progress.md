@@ -1,3 +1,12 @@
+## Optionals in swift is the devil
+some variables cant be created in the init call, the must be created later in the procedure chain.  
+Delaying the creation can be done with Lazy Initialization:
+ 
+```swift
+lazy var graphics: Graphics = {return Graphics()}()
+```
+NOTE: this can also work with methods and classes with static class methods
+
 ## **Avoid clipping NSView**
 Add this code to a subClass of NSView:
 
