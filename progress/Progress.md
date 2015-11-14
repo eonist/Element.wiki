@@ -5,12 +5,17 @@ Here is a possible solution:
  - you build up your graphics directly to the context.
  - you dont draw inside the DrawRect call
  - you have a container class that hold the decorator structure. 
- - the container creates the decorator-structure inside its drawRect call
+ - the container creates the decorator-structure inside its drawRect call (So that the CGContext is connected to this) and can be refreshed from here. 
  - you refresh the graphics by calling needDisplay on this Container
+ - the decorator-pattern-structure base class does not need to be a view
  - you use transperancy-layer to clear graphic data you dont want to use. 
  - you start and end the transperancy-layer at the beginning and end of the decorator-structure
  - Each Decorator class has a clear method that calls CGContextClearRect() if you want to disregard previous drawn graphics in  
  
+ - [ ] Do a dummy test in playground with this Idea
+ - [ ] Test with an NSButton that is connected to a method that refreshes the procedure. 
+   - [ ] Try to also change a variable in the Decorator structure, like Color
+   
  If all this fails, then an idea is to use Protocol and Extension and just do Polymorphism that way. 
 
 ## **Using drawRect with CGContext**
