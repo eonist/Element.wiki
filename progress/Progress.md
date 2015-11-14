@@ -1,4 +1,4 @@
-## Decorator-pattern with NSView:
+## **Decorator-pattern with NSView:**
 Here is a possible solution:  
  
  - you use the decorator pattern
@@ -8,8 +8,10 @@ Here is a possible solution:
  - the container creates the decorator-structure inside its drawRect call
  - you refresh the graphics by calling needDisplay on this Container
  - you use transperancy-layer to clear graphic data you dont want to use. 
- - you start and end the transperancy-layer at the begining and start of the decorator-structure
- - 
+ - you start and end the transperancy-layer at the beginning and end of the decorator-structure
+ - Each Decorator class has a clear method that calls CGContextClearRect() if you want to disregard previous drawn graphics in  
+ 
+ If all this fails, then an idea is to use Protocol and Extension and just do Polymorphism that way. 
 
 ## **Using drawRect with CGContext**
 If you choose to work with context in the drawRect call, make sure you draw and fill in the call. Or else the CGContext gets confused which NSView it belongs to. If you draw and fill outside of the drawRect call the drawing actually happens on the parent NSView. This makes using the "decorator-design-pattern" impossible with NSView. Since you need to be inside the drawRect call if you want clear the view on every redraw.
