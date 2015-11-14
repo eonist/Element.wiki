@@ -1,4 +1,7 @@
-## An important distinction between drawRect() and needsDisplay:Bool
+## Using drawRect with CGContext
+If you choose to work with context in the drawRect call, make sure you draw and fill in the call. Or else the CGContext gets confused which NSView it belongs to. If you draw and fill outside of the drawRect call the drawing actually happens on the parent NSView.
+
+## **An important distinction between drawRect() and needsDisplay:Bool**
 Both are connected to drawing things in the CGContext of an NSView.  
 
 **needsDisplay:Bool:** When you set/call needsDisplay to true, it is not a direct call but rather a request for osx to clear the CGContext and then call drawRect() 
