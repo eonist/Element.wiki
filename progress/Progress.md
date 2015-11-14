@@ -7,7 +7,7 @@ Both are connected to drawing things in the CGContext of an NSView.
 
 **NOTE:** why is apple making this process so complicated? I assume its because apple wants the actual drawing to happen when and how they want it to. 
 
-**NOTE:** Also setting needsDisplay more than once doesnt result in many calls to drawRect(). Draw rect is only called once
+**NOTE:** Also setting needsDisplay more than once doesnt result in many calls to drawRect(). Draw rect is only called once. unless you call this variable from a user interaction at which point drawRect() is called. (Verify this threory)
 
 
 ## **Trying to avoid optional variables**
