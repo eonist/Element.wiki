@@ -5,7 +5,7 @@ Both are connected to drawing things in the CGContext of an NSView.
 
 **drawRect()** If you call drawRect() directly and you have your drawing code inside this method. then the drawing will be added on top of whatever is in CGContext at the moment. 
 
-**NOTE:** why is apple making this process so complicated? I assume its because apple wants the actual drawing to happen when they want it to. 
+**NOTE:** why is apple making this process so complicated? I assume its because apple wants the actual drawing to happen when and how they want it to. 
 
 
 ## **Trying to avoid optional variables**
