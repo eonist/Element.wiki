@@ -12,7 +12,7 @@ Here is a possible solution:
  - you start and end the transperancy-layer at the beginning and end of the decorator-structure
  - Each Decorator class has a clear method that calls CGContextClearRect() if you want to disregard previous drawn graphics in  
  
- - [ ] Do a dummy test in playground with this Idea
+ - [ ] Do a dummy test in a fresh ViewClass in XCode. Dont use previous code. 
  - [ ] Test with an NSButton that is connected to a method that refreshes the procedure. 
    - [ ] Try to also change a variable in the Decorator structure, like Color
    
