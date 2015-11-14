@@ -16,7 +16,7 @@ Here is a possible solution:
  - [ ] Test with an NSButton that is connected to a method that refreshes the procedure. 
    - [ ] Try to also change a variable in the Decorator structure, like Color
    
- If all this fails, then an idea is to use Protocol and Extension and just do Polymorphism that way. 
+ If all this fails, then an idea is to use Protocol and Extension and just do Polymorphism that way. it will be alot of interfaces to cover all combinations, but you may figure something out.
 
 ## **Using drawRect with CGContext**
 If you choose to work with context in the drawRect call, make sure you draw and fill in the call. Or else the CGContext gets confused which NSView it belongs to. If you draw and fill outside of the drawRect call the drawing actually happens on the parent NSView. This makes using the "decorator-design-pattern" impossible with NSView. Since you need to be inside the drawRect call if you want clear the view on every redraw.
