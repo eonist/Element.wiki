@@ -13,8 +13,8 @@ Here is a possible solution:
  - Each Decorator class has a clear method that calls CGContextClearRect() if you want to disregard previous drawn graphics in  
  
  - [x] Do a dummy test in a fresh ViewClass in XCode. Dont use previous code. 
- - [ ] Test with an NSButton that is connected to a method that refreshes the procedure. 
-   - [ ] Try to also change a variable in the Decorator structure, like Color
+ - [x] Test resizing the window this will refresh the procedure. 
+   - [x] Try to also change a variable in the Decorator structure, like Color, use randomColor to see the effect
    
  If all this fails, then an idea is to use Protocol and Extension and just do Polymorphism that way. it will be alot of interfaces to cover all combinations, but you may figure something out.
  
