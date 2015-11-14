@@ -1,5 +1,18 @@
-## Using drawRect with CGContext
-If you choose to work with context in the drawRect call, make sure you draw and fill in the call. Or else the CGContext gets confused which NSView it belongs to. If you draw and fill outside of the drawRect call the drawing actually happens on the parent NSView.
+## Decorator-pattern with NSView:
+Here is a possible solution:  
+ 
+ - you use the decorator pattern
+ - you build up your graphics directly to the context.
+ - you dont draw inside the DrawRect call
+ - you have a container class that hold the decorator structure. 
+ - the container creates the decorator-structure inside its drawRect call
+ - you refresh the graphics by calling needDisplay on this Container
+ - you use transperancy-layer to clear graphic data you dont want to use. 
+ - you start and end the transperancy-layer at the begining and start of the decorator-structure
+ - 
+
+## **Using drawRect with CGContext**
+If you choose to work with context in the drawRect call, make sure you draw and fill in the call. Or else the CGContext gets confused which NSView it belongs to. If you draw and fill outside of the drawRect call the drawing actually happens on the parent NSView. This makes using the "decorator-design-pattern" impossible with NSView. Since you need to be inside the drawRect call if you want clear the view on every redraw.
 
 ## **An important distinction between drawRect() and needsDisplay:Bool**
 Both are connected to drawing things in the CGContext of an NSView.  
