@@ -3,7 +3,9 @@ The problem with with using the TransparencyLayers to clear CGContext is that yo
 
 **Note:** Element also extends NSView but you shouldn't refresh this to clear, because you want to be able to manipulate the graphics inside an Element instance without calling drawRect in Element. Element resolves its graphic every time it is refreshed through drawRect so this wouldn't work. Think how the slider works etc. 
 
+676
 
+<img width="338" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-14 at 06.09.05.png">
 
 ## **A "clear-procedure" for CGContext**
 1. Draw a red triangle
