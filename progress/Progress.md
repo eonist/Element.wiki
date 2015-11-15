@@ -9,6 +9,7 @@ The class structure:
 - AbstractGraphicDecorator
 - GraphicDecorator
 
+<img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-15 at 06.25.44.png">
 
 ## **Decorator-pattern with NSView:**
 Here is a possible solution:  
