@@ -1,3 +1,15 @@
+## Performant Graphics Decorator
+The class structure:  
+- Graphic
+- RoundRectGraphic
+- RectGraphic
+- CircleGraphic
+- GradientGraphic
+- IGraphic
+- AbstractGraphicDecorator
+- GraphicDecorator
+
+
 ## **Decorator-pattern with NSView:**
 Here is a possible solution:  
  
