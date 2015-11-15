@@ -1,14 +1,15 @@
 **Todo:**
 - [ ] **Active:**
  - [x] Make Graphic.swift extend Decoratable (feels cleaner)
- - [ ] If you cant clear CGContext then you need to have a class that extends NSView
-   - [ ] So that you can call needsDisplay or drawRect as a clear call
+ - [ ] ~~If you cant clear CGContext then you need to have a class that extends NSView~~
+   - [ ] ~~So that you can call needsDisplay or drawRect as a clear call~~
    - [x] Try clearing again with a transparent window, and see if the black box appears again
  - [ ] Implement the Line masking
  - [ ] Implement the offset classes
- - [ ] Implement Gradient fill and line with skin
+ - [ ] **Implement Gradient fill and line with skin**
+   - [ ] Support gradient through the CSS parser
  - [ ] Implement LineStyle with Skin
- - [ ] **Implement RoundRect Decorator with Skin**
+ - [x] Implement RoundRect Decorator with Skin
  - [x] Implement Full hex color support as UInt
    - [x] run tests in playground
    - [x] Do more google research for previous made code
