@@ -1,3 +1,7 @@
+## **GradientGraphic**
+
+<img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-16 at 14.46.01.png">
+
 ## **Pure swift implementation of comparing types**
 ```swift
 protocol Decoratable{}
@@ -28,15 +32,22 @@ instance = classType.init("abc")
 ```
 
 ## **Performant Graphics Decorator**
-The class structure:  
-- Graphic
-- RoundRectGraphic
-- RectGraphic
-- CircleGraphic
-- GradientGraphic
-- IGraphic
-- AbstractGraphicDecorator
-- GraphicDecorator
+The class structure: 
+ 
+**Protocols:**  
+- IBaseGraphic
+- IGraphicDecoratable
+
+**Decoratorators support classes:**  
+- AbstractGraphicDecoratable:IGraphicDecoratable
+- GraphicDecoratable:IGraphicDecoratable
+
+**Decoratorators:**  
+- BaseGraphic:AbstractGraphicDecoratable
+- RoundRectGraphic:GraphicDecoratable
+- RectGraphic:GraphicDecoratable
+- CircleGraphic:GraphicDecoratable
+- GradientGraphic:GraphicDecoratable
 
 <img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-15 at 06.25.44.png">
 
