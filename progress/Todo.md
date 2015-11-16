@@ -6,8 +6,11 @@
    - [x] Try clearing again with a transparent window, and see if the black box appears again
  - [ ] Implement the Line masking
  - [ ] Implement the offset classes
- - [ ] **Implement Gradient fill and line with skin**
-   - [ ] Support gradient through the CSS parser
+ - [ ] Investigate how to create circular ui designs in Element
+ - [ ] **Implement Gradient fill**
+   - [x] Support gradient through the CSS parser
+   - [ ] Support gradient Rotation
+     - [ ] Add support for rotation in the Graphic and Graphics class
  - [ ] Implement LineStyle with Skin
  - [x] Implement RoundRect Decorator with Skin
  - [x] Implement Full hex color support as UInt
