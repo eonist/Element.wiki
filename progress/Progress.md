@@ -1,3 +1,15 @@
+## **Pure swift implementation of comparing types**
+```swift
+protocol Decoratable{}
+class A:Decoratable{}
+class B:Decoratable{}
+let object:AnyObject = A()
+object.dynamicType is A.Type//true
+object.dynamicType is B.Type//false
+object.dynamicType is Decoratable.Type//true
+```
+
+
 ## **Pure swift implementation of dynamic class types**
 NOTE: It does require the classes to extend the same protocol.
 ```swift
