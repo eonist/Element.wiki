@@ -8,6 +8,7 @@ object.dynamicType is A.Type//true
 object.dynamicType is B.Type//false
 object.dynamicType is Decoratable.Type//true
 ```
+**NOTE:** Notice that it also works with protocols the object may or may not extend
 
 
 ## **Pure swift implementation of dynamic class types**
