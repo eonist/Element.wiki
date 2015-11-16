@@ -13,6 +13,7 @@ object.dynamicType is B.Type//false
 object.dynamicType is Decoratable.Type//true
 ```
 **NOTE:** Notice that it also works with protocols the object may or may not extend
+**CAUTION:** If an object is an optional it wont work unless you "unwrap" it with the "!" char
 
 
 ## **Pure swift implementation of dynamic class types**
