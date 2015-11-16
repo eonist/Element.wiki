@@ -1,5 +1,9 @@
 ## **GradientGraphic**
-
+This css code:
+```CSS
+"Element{fill:linear-gradient(top,red,blue);}"
+```
+Produces this graphic: (mind the incorrect rotation)
 <img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-16 at 14.46.01.png">
 
 ## **Pure swift implementation of comparing types**
