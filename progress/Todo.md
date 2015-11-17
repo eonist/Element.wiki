@@ -4,13 +4,15 @@
  - [ ] ~~If you cant clear CGContext then you need to have a class that extends NSView~~
    - [ ] ~~So that you can call needsDisplay or drawRect as a clear call~~
    - [x] Try clearing again with a transparent window, and see if the black box appears again
- - [ ] Implement the Line masking
- - [ ] Implement the offset classes
- - [ ] Investigate how to create circular ui designs in Element
- - [ ] **Implement Gradient fill**
+ - [ ] **Implement the Line masking**
+ - [ ] **Implement the offset classes**
+ - [ ] **Investigate how to create circular ui designs in Element**
+ - [ ] Implement GradientLine with GradientDecorator
+ - [ ] **Implement line drawing with GraphicDecoratable**
+ - [x] Implement Gradient fill
    - [x] Support gradient through the CSS parser
-   - [ ] Support gradient Rotation
-     - [ ] Add support for rotation in the Graphic and Graphics class
+   - [x] Support gradient Rotation
+     - [x] Add support for rotation in the Graphic and Graphics class
  - [ ] Implement LineStyle with Skin
  - [x] Implement RoundRect Decorator with Skin
  - [x] Implement Full hex color support as UInt
