@@ -1,3 +1,8 @@
+## **Gradient with rotation**
+GradientGraphic now supports gradient rotation, albeit its not matrix transformation. It works by finding the distance from the center of the paths bounding-box to one of its corners. It works for now, matrix transformation support in the gradient is already coded but is on hold until its needed.
+
+<img width="339" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-17 at 12.20.06.png">
+
 ## **GradientGraphic**
 This css code:
 ```CSS
