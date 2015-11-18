@@ -6,7 +6,7 @@
    - [x] Try clearing again with a transparent window, and see if the black box appears again
  - [ ] **Implement the Line masking**
  - [ ] **Implement the offset classes**
- - [ ] **Investigate how to create circular ui designs in Element**
+ - [x] Investigate how to create circular ui designs in Element (by RoundRect or SVG asset)
  - [ ] Implement GradientLine with GradientDecorator
  - [ ] **Implement line drawing with GraphicDecoratable**
  - [x] Implement Gradient fill
