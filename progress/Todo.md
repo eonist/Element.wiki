@@ -7,11 +7,13 @@
    - [ ] ~~So that you can call needsDisplay or drawRect as a clear call~~
    - [x] Try clearing again with a transparent window, and see if the black box appears again
  - [ ] Implement the Line masking
+   - [ ] Test multiple clipping in playground, think gradientLine with masking
+   - [ ] what is masking in quartz and how does it differ from clipping?
  - [x] Implement the offset classes
    - [x] try to implement the fillet classes with alignment, maybe they work better
  - [x] Investigate how to create circular ui designs in Element (by RoundRect or SVG asset)
  - [x] Implement GradientLine with GradientDecorator
-   - [ ] Test combination of color and gradient etc
+   - [x] Test combination of color and gradient etc
  - [ ] Drop shadow research
  - [ ] Implement drop shadow support
  - [x] Implement line drawing with GraphicDecoratable
