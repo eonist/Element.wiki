@@ -5,6 +5,7 @@
  - [ ] **Start research Text in quartz** 
    - [ ] Start with the Quartz books and add notes in the quartz research paper
    - [ ] cross research with the new Text classes, anything of need?
+   - [ ] look at your textskin class, what is needed?
  - [x] Make Graphic.swift extend Decoratable (feels cleaner)
  - [ ] ~~If you cant clear CGContext then you need to have a class that extends NSView~~
    - [ ] ~~So that you can call needsDisplay or drawRect as a clear call~~
