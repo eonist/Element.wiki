@@ -1,6 +1,6 @@
 **Todo:**
 - [ ] **Active:**
- - [ ] Recreate the TestGraphicFactory test from the old code. 
+ - [ ] **Recreate the TestGraphicFactory test from the old code.**
  - [x] Make Graphic.swift extend Decoratable (feels cleaner)
  - [ ] ~~If you cant clear CGContext then you need to have a class that extends NSView~~
    - [ ] ~~So that you can call needsDisplay or drawRect as a clear call~~
