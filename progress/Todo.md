@@ -1,6 +1,7 @@
 **Todo:**
 - [ ] **Active:**
  - [ ] Start testing Button.css etc
+ - [ ] Search for the grid class and you may find the new testfactory code
  - [ ] **Start research Text in quartz** 
    - [ ] Start with the Quartz books and add notes in the quartz research paper
    - [ ] cross research with the new Text classes, anything of need?
