@@ -1,6 +1,7 @@
 **Todo:**
 - [ ] **Active:**
  - [ ] **Recreate the TestGraphicFactory test from the old code.**
+ - [ ] Start testing Button.css etc
  - [x] Make Graphic.swift extend Decoratable (feels cleaner)
  - [ ] ~~If you cant clear CGContext then you need to have a class that extends NSView~~
    - [ ] ~~So that you can call needsDisplay or drawRect as a clear call~~
@@ -11,7 +12,6 @@
  - [x] Investigate how to create circular ui designs in Element (by RoundRect or SVG asset)
  - [x] Implement GradientLine with GradientDecorator
    - [ ] Test combination of color and gradient etc
- - [ ] Start testing Button.css etc
  - [ ] Drop shadow research
  - [ ] Implement drop shadow support
  - [x] Implement line drawing with GraphicDecoratable
