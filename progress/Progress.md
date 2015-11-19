@@ -1,3 +1,7 @@
+## GradientDecorator with support for GradientLine
+The line-offset classes aren't working correctly yet. 
+<img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-19 at 08.46.05.png">
+
 ## **Gradient with rotation**
 GradientGraphic now supports gradient rotation, albeit its not matrix transformation. It works by finding the distance from the center of the paths bounding-box to one of its corners. It works for now, matrix transformation support in the gradient is already coded but is on hold until its needed.
 

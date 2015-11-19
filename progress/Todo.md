@@ -9,7 +9,7 @@
  - [x] Implement the offset classes
    - [x] try to implement the fillet classes with alignment, maybe they work better
  - [x] Investigate how to create circular ui designs in Element (by RoundRect or SVG asset)
- - [ ] **Implement GradientLine with GradientDecorator**
+ - [x] Implement GradientLine with GradientDecorator
    - [ ] Test combination of color and gradient etc
  - [ ] Start testing Button.css etc
  - [ ] Drop shadow research
