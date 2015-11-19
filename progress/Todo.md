@@ -1,11 +1,16 @@
 **Todo:**
 - [ ] **Active:**
- - [ ] **Recreate the TestGraphicFactory test from the old code.**
  - [ ] Start testing Button.css etc
+ - [ ] **Start research Text in quartz** 
+   - [ ] Start with the Quartz books and add notes in the quartz research paper
+   - [ ] cross research with the new Text classes, anything of need?
  - [x] Make Graphic.swift extend Decoratable (feels cleaner)
  - [ ] ~~If you cant clear CGContext then you need to have a class that extends NSView~~
    - [ ] ~~So that you can call needsDisplay or drawRect as a clear call~~
    - [x] Try clearing again with a transparent window, and see if the black box appears again
+ - [ ] Recreate the TestGraphicFactory test from the old code.
+   - [ ] Fire up the old project and see if everything works as expected there
+   - [ ] Compare new code vs old code. Any diff?
  - [ ] Implement the Line masking
    - [ ] Test multiple clipping in playground, think gradientLine with masking
    - [ ] what is masking in quartz and how does it differ from clipping?
@@ -14,8 +19,8 @@
  - [x] Investigate how to create circular ui designs in Element (by RoundRect or SVG asset)
  - [x] Implement GradientLine with GradientDecorator
    - [x] Test combination of color and gradient etc
- - [ ] Drop shadow research
  - [ ] Implement drop shadow support
+   - [ ] Drop shadow research, add notes to Quartz research paper
  - [x] Implement line drawing with GraphicDecoratable
  - [x] Implement Gradient fill
    - [x] Support gradient through the CSS parser
