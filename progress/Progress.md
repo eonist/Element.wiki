@@ -1,5 +1,5 @@
-## GradientDecorator with support for GradientLine
-The line-offset classes aren't working correctly yet. 
+## Element now has GradientLine
+The line-offset classes aren't working correctly yet. The bug will be evened out with some more work on the other features. 
 <img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-19 at 08.46.05.png">
 
 ## **Gradient with rotation**
