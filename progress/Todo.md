@@ -1,5 +1,6 @@
 **Todo:**
 - [ ] **Active:**
+ - [ ] Create A method extension in your regexp class that enables associative naming groups RegExp.match("abc 123","(\\w{3})(\\d)",[letters,"numbers"]) and then returns a Dictionary and also for matches, that does the same thing but returns an array with dictionaries 
  - [ ] Start testing Button.css etc
  - [ ] Search for the grid class and you may find the new testfactory code
  - [ ] **Start research Text in quartz** 
