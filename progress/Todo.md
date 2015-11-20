@@ -3,10 +3,15 @@
  - [ ] Start testing Button.css etc
  - [ ] Search for the grid class and you may find the new testfactory code
  - [ ] **Start research Text in quartz** 
-   - [ ] Start with the Quartz books and add notes in the quartz research paper, check videos, check all books. 
-   - [ ] make overview of what to learn
-   - [ ] cross research with the new Text classes, anything of need?
-   - [ ] look at your textskin class, what is needed?
+   - [x] Start with the Quartz books and add notes in the quartz research paper, check videos, check all books. 
+   - [x] make overview of what to learn
+   - [x] cross research with the new Text classes, anything of need?
+   - [x] look at your textSkin class, what is needed?
+   - [ ] add the textFormat class
+   - [ ] add code to cssPropParser
+   - [ ] add code to stylePropParser
+   - [ ] add TextSkin, ITextSkin
+   - [ ] run tests
  - [x] Make Graphic.swift extend Decoratable (feels cleaner)
  - [ ] ~~If you cant clear CGContext then you need to have a class that extends NSView~~
    - [ ] ~~So that you can call needsDisplay or drawRect as a clear call~~
