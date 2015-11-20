@@ -3,7 +3,8 @@
  - [ ] Start testing Button.css etc
  - [ ] Search for the grid class and you may find the new testfactory code
  - [ ] **Start research Text in quartz** 
-   - [ ] Start with the Quartz books and add notes in the quartz research paper, check videos, check all books. make overview of what to learn
+   - [ ] Start with the Quartz books and add notes in the quartz research paper, check videos, check all books. 
+   - [ ] make overview of what to learn
    - [ ] cross research with the new Text classes, anything of need?
    - [ ] look at your textskin class, what is needed?
  - [x] Make Graphic.swift extend Decoratable (feels cleaner)
