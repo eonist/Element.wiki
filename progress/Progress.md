@@ -1,3 +1,7 @@
+## **Text Element**
+Supports basic css for now. color, size,font, background, align etc
+<img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-21 at 07.51.08.png">
+
 ## **Element now has GradientLine**
 The line-offset classes aren't working correctly yet. A unit test will sort it out.    
 
