@@ -10,7 +10,7 @@ override func resetCursorRects() {
 <img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-21 at 19.48.08.png">
 
 ## **Button mouse states** 
-(up,over,down)
+Current state support: up,over,down
 <img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/23d928ed94.gif">
 
 ## **Text Element**
