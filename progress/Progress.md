@@ -1,3 +1,13 @@
+## **Hand Cursor on hover**
+Drop this code into any subclass of NSView:
+```swift
+override func resetCursorRects() {
+   let cursor:NSCursor = NSCursor.pointingHandCursor()
+   addCursorRect(frame, cursor: cursor)
+   cursor.setOnMouseEntered(true)
+}
+```
+
 ## **Text Element**
 Supports basic css for now. color, size,font, background, align etc
 <img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-21 at 07.51.08.png">
