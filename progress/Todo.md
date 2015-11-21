@@ -2,7 +2,7 @@
 - [ ] **Active:**
  - [ ] Start testing Button.css etc
  - [ ] Search for the grid class and you may find the new testfactory code
- - [ ] **Start research Text in quartz** 
+ - [x] Start research Text in quartz 
    - [x] Start with the Quartz books and add notes in the quartz research paper, check videos, check all books. 
    - [x] make overview of what to learn
    - [x] cross research with the new Text classes, anything of need?
@@ -11,7 +11,7 @@
    - [x] add code to cssPropParser
    - [x] add code to stylePropParser
    - [x] add TextSkin, ITextSkin
-   - [ ] run tests
+   - [x] run test
  - [x] Make Graphic.swift extend Decoratable (feels cleaner)
  - [ ] Create A method extension in your regexp class that enables associative naming groups RegExp.match("abc 123","(\\w{3})(\\d)",[letters,"numbers"]) and then returns a Dictionary and also for matches, that does the same thing but returns an array with dictionaries 
  - [x] ~~If you cant clear CGContext then you need to have a class that extends NSView~~
