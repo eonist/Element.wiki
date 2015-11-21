@@ -6,8 +6,11 @@ override func resetCursorRects() {
    addCursorRect(frame, cursor: cursor)
    cursor.setOnMouseEntered(true)
 }
-<img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-21 at 19.48.08.png">
 ```
+<img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-21 at 19.48.08.png">
+
+## **Mouse states** (up,over,down)
+<img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/23d928ed94.gif">
 
 ## **Text Element**
 Supports basic css for now. color, size,font, background, align etc
