@@ -1,6 +1,5 @@
 **Todo:**
 - [ ] **Active:**
- - [ ] Create A method extension in your regexp class that enables associative naming groups RegExp.match("abc 123","(\\w{3})(\\d)",[letters,"numbers"]) and then returns a Dictionary and also for matches, that does the same thing but returns an array with dictionaries 
  - [ ] Start testing Button.css etc
  - [ ] Search for the grid class and you may find the new testfactory code
  - [ ] **Start research Text in quartz** 
@@ -8,14 +7,15 @@
    - [x] make overview of what to learn
    - [x] cross research with the new Text classes, anything of need?
    - [x] look at your textSkin class, what is needed?
-   - [ ] add the textFormat class
-   - [ ] add code to cssPropParser
-   - [ ] add code to stylePropParser
-   - [ ] add TextSkin, ITextSkin
+   - [x] add the textFormat class
+   - [x] add code to cssPropParser
+   - [x] add code to stylePropParser
+   - [x] add TextSkin, ITextSkin
    - [ ] run tests
  - [x] Make Graphic.swift extend Decoratable (feels cleaner)
- - [ ] ~~If you cant clear CGContext then you need to have a class that extends NSView~~
-   - [ ] ~~So that you can call needsDisplay or drawRect as a clear call~~
+ - [ ] Create A method extension in your regexp class that enables associative naming groups RegExp.match("abc 123","(\\w{3})(\\d)",[letters,"numbers"]) and then returns a Dictionary and also for matches, that does the same thing but returns an array with dictionaries 
+ - [x] ~~If you cant clear CGContext then you need to have a class that extends NSView~~
+   - [x] ~~So that you can call needsDisplay or drawRect as a clear call~~
    - [x] Try clearing again with a transparent window, and see if the black box appears again
  - [ ] Recreate the TestGraphicFactory test from the old code.
    - [ ] Fire up the old project and see if everything works as expected there
