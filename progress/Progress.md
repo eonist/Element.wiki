@@ -1,5 +1,6 @@
 ## **TextButton**
 Testing some states with some different styles:
+CSS:
 ```css
 TextButton{
    fill:red;
@@ -18,6 +19,12 @@ TextButton{
 }Text:down{
    color:white;
 }
+```
+Swift:
+```swift
+StyleManager.addStyle(css)
+let textButton = TextButton("Hello world",200,80)
+self.addSubview(textButton)
 ```
 <img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/23oifje2424.gif">
 
