@@ -1,5 +1,6 @@
 **Todo:**
 - [ ] **Active:**
+ - [ ] Add code convention .numbers to research project
  - [x] Create the TextButton class with Text as a child
    - [x] With changing text based on the state
      - [x] Make a gif video of this
