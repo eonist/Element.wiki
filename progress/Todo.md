@@ -1,11 +1,11 @@
 **Todo:**
 - [ ] **Active:**
- - [ ] Create the TextButton class with Text as a child
-   - [ ] With changing text based on the state
-     - [ ] Make a gif video of this
+ - [x] Create the TextButton class with Text as a child
+   - [x] With changing text based on the state
+     - [x] Make a gif video of this
  - [ ] Make a twitter account for ElementUI
- - [ ] Setup a delegation or event system for the new button class
- - [ ] Try to style a button as the original button Design
+ - [ ] **Setup a delegation or event system for the new button class**
+ - [ ] **Try to style a button as the original button Design**
    - [ ] Support for multi color gradient etc?
  - [ ] Drop-shadow support
  - [x] Start testing Button.css etc
