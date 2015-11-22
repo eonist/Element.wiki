@@ -1,3 +1,26 @@
+## **TextButton**
+Testing some states with some different styles:
+```css
+TextButton{
+   fill:red;
+}TextButton:over{
+   fill:yellow;
+}TextButton:down{
+   fill:green;
+}Text{
+   font:Lucida Grande;
+   selectable:false;
+   size:22px;
+   color:blue;
+   align:center;
+   backgroundColor:orange;
+   background:false;
+}Text:down{
+   color:white;
+}
+```
+<img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/23oifje2424.gif">
+
 ## **Hand Cursor on hover**
 Drop this code into any subclass of NSView, to enable the hand cursor:
 ```swift
