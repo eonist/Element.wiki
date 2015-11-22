@@ -3,6 +3,7 @@
  - [ ] Create the TextButton class with Text as a child
    - [ ] With changing text based on the state
      - [ ] Make a gif video of this
+ - [ ] Make a twitter account for ElementUI
  - [ ] Move project into the Element project
  - [ ] Setup a delegation or event system for the new button class
  - [x] Start testing Button.css etc
