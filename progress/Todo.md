@@ -1,10 +1,11 @@
 **Todo:**
 - [ ] **Active:**
- - [ ] Start testing Button.css etc
-   - [ ] figure out the hit state of an NSView, see old code
-   - [ ] try to get the state machine to work
-   - [ ] figure out the getClass stuff
-   - [ ] Create the TextButton class with Text as a child
+ - [ ] Create the TextButton class with Text as a child
+ - [ ] Move project into the Element project
+ - [x] Start testing Button.css etc
+   - [x] figure out the hit state of an NSView, see old code
+   - [x] try to get the state machine to work
+   - [x] figure out the getClass stuff
  - [ ] Search for the grid class and you may find the new testfactory code
  - [x] Start research Text in quartz 
    - [x] Start with the Quartz books and add notes in the quartz research paper, check videos, check all books. 
