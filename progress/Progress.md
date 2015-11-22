@@ -1,6 +1,7 @@
 ## **TextButton**
-Testing some states with some different styles:
-CSS:
+Testing some states with some different styles:  
+
+**CSS:**
 ```css
 TextButton{
    fill:red;
@@ -20,7 +21,7 @@ TextButton{
    color:white;
 }
 ```
-Swift:
+**Swift:**
 ```swift
 StyleManager.addStyle(css)
 let textButton = TextButton("Hello world",200,80)
