@@ -3,7 +3,7 @@
  - [x] Create the TextButton class with Text as a child
    - [x] With changing text based on the state
      - [x] Make a gif video of this
- - [ ] Make a twitter account for ElementUI
+ - [x] Make a twitter account for ElementUI
  - [ ] **Setup a delegation or event system for the new button class**
  - [ ] **Try to style a button as the original button Design**
    - [ ] Support for multi color gradient etc?
