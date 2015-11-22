@@ -6,6 +6,9 @@
  - [ ] Make a twitter account for ElementUI
  - [ ] Move project into the Element project
  - [ ] Setup a delegation or event system for the new button class
+ - [ ] Try to style a button as the original button Design
+   - [ ] Support for multi color gradient etc?
+ - [ ] Drop-shadow support
  - [x] Start testing Button.css etc
    - [x] figure out the hit state of an NSView, see old code
    - [x] try to get the state machine to work
