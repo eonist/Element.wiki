@@ -7,7 +7,6 @@
  - [x] Make a twitter account for ElementUI
  - [ ] Do more research into selectors,events,delegation practices in osx ui
    - [ ] Hit the books (Especialy that book about design patterns, Observer pattern in particular)
-   - [ ] 
  - [ ] Follow more people from ElementLib twitter account
  - [ ] **Setup a delegation or event system for the new button class**
    - [ ] Make an example where a button changes a text element based on interactions
