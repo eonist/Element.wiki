@@ -1,3 +1,6 @@
+## Handling events
+More about that here: [Link](https://github.com/eonist/Element/wiki/Events#delegation-vs-nsnotificationcenter-vs-custom-event-system)
+
 ## **Selectors in swift**
 ```swift
 class Button {
