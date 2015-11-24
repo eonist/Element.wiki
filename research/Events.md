@@ -1,7 +1,7 @@
 ## Delegation vs NsNotificationCenter vs Custom Event system
 
 **Delegation**
-There are two different delegation types: closure protocol basically the difference is that closures passes a method of a certion method signature to the delgate variable of the class you want to listen to. The protocol works the same way bu instead of passing a method signature you pass a instance referance that complies to a common protocol. Bubbeling functionality up in the parent hirarchy is cumbersome and riddled with pitfalls. You also need to setup every method in the protocol even if you only want to listen to one mehod. 
+There are two different delegation types: closure and protocol. basically the difference is that closures passes a method of a certion method signature to the delgate variable of the class you want to listen to. The protocol works the same way bu instead of passing a method signature you pass a instance referance that complies to a common protocol. Bubbeling functionality up in the parent hirarchy is cumbersome and riddled with pitfalls. You also need to setup every method in the protocol even if you only want to listen to one mehod. 
 
 **NSNotificationCenter**
 A one to many communication class. The problem here is if you need to send lots of events to lots of listeners, then the norification center becomes a bottle neck. Since every event needs to be checked against every listener. There may be some reallt fast caching system combined with a really fast database system keeping tabs of all the event listeners, but there are limits of how efficient you can make this. 
