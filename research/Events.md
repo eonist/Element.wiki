@@ -12,3 +12,6 @@ try these: https://github.com/craiggrummitt/ActionSwift3/tree/master/ActionSwift
 - look for drag and drop and the origin of the event 
 
 <img width="2144/2" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-22 at 16.04.19.png">
+
+
+NSNotificationCenter vs Delegation analysis: [here](http://www.andrewcbancroft.com/2015/02/05/nsnotificationcenter-vs-delegation-analysis/) 
