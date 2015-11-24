@@ -1,4 +1,4 @@
-Delegation vs NsNotificationCenter vs Custom Event system
+## Delegation vs NsNotificationCenter vs Custom Event system
 
 **Delegation**
 There are two different delegation types: closure protocol basically the difference is that closures passes a method of a certion method signature to the delgate variable of the class you want to listen to. The protocol works the same way bu instead of passing a method signature you pass a instance referance that complies to a common protocol. Bubbeling functionality up in the parent hirarchy is cumbersome and riddled with pitfalls. You also need to setup every method in the protocol even if you only want to listen to one mehod. 
