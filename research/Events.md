@@ -15,10 +15,8 @@ The system im thinking about would support events being handled one parent at th
 - [ ] more research
 
 
-- Awesome tutorial on events in swift: http://blog.scottlogic.com/2015/02/05/swift-events.html 
 
-- SterlingEvent system in the actionSwift project
-try these: https://github.com/craiggrummitt/ActionSwift3/tree/master/ActionSwift3/com/actionswift/events
+
 
 
 - Figure out how to use NSResponer with custom Events
@@ -42,5 +40,14 @@ NSNotificationCenter
 https://www.andrewcbancroft.com/2014/10/08/fundamentals-of-nsnotificationcenter-in-swift/
 
 
-Event system as extension:
+Event system as extension:  
 http://flexmonkey.blogspot.no/2015/07/event-dispatching-in-swift-with.html
+
+Awesome tutorial on events in swift:   
+http://blog.scottlogic.com/2015/02/05/swift-events.html 
+
+- SterlingEvent system in the actionSwift project
+try these: https://github.com/craiggrummitt/ActionSwift3/tree/master/ActionSwift3/com/actionswift/events
+
+- StephenHaney/Swift-Custom-Events (GitHub project)  
+https://github.com/StephenHaney/Swift-Custom-Events/blob/master/Events.swift
