@@ -9,6 +9,11 @@ A one to many communication class. The problem here is if you need to send lots 
 **Custom event system**
 The system im thinking about would support events being handled one parent at the time until it has reached its root parent, unless it was stopped at a parent level. Classes would need to comply to the IEventObserver in order to work with events. One could also setup an extension that could inject it self into classes that cant extend EventObserver. Like an imaginary SomeButoon class that would extend NSButton. We could then just setup an extension to SomeButton that would comply with IEventObserver. One could also set events to bubble or not bubble up the parent hirarchy. Stopping events from bubbeling would be done by a method in any parent listening to the event. The drawback of this system is that each class that wants to listen to an event needs to subclass or have an extension that complies to the IEventObserver protocol. And would need to have a call to a method setting up an addeventobserver method and also a removeeventobserver method. Every parent wouldnt need to comply to the IeventObserver protocol, one could just skip that parent and keep waliking up the hirarchy. But the first version would need each parent to comply to the protocol. To make things simple. 
 
+
+**Conclusion** (for now):   
+With NSNotificationCenter you can observe single class instance for events. That way you can narrow your observation scope significantly by setting the object to the class instance you want to observe and also a constant variable for the name to observe. Button.down for instance. For lists with many items you can delegate the mouseDown event to a single method and have that dispatch information about the event, rather than adding an observer for every item. 
+
+
 - [ ] Write pro con for each methods
 - [ ] Research kvo
 - [ ] Make a delgate with interface example and post on twitter and github
