@@ -7,47 +7,38 @@ There are two different delegation types: closure and protocol. basically the di
 A one to many communication class. The problem here is if you need to send lots of events to lots of listeners, then the norification center becomes a bottle neck. Since every event needs to be checked against every listener. There may be some reallt fast caching system combined with a really fast database system keeping tabs of all the event listeners, but there are limits of how efficient you can make this. 
 
 **Custom event system**
-The system im thinking about would support events being handled one parent at the time until it has reached its root parent, unless it was stopped at a parent level. Classes would need to comply to the IEventObserver in order to work with events. One could also setup an extension that could inject it self into classes that cant extend EventObserver. Like an imaginary SomeButoon class that would extend NSButton. We could then just setup an extension to SomeButton that would comply with IEventObserver. One could also set events to bubble or not bubble up the parent hirarchy. Stopping events from bubbeling would be done by a method in any parent listening to the event. The drawback of this system is that each class that wants to listen to an event needs to subclass or have an extension that complies to the IeventObserver protocol. And would need to have a call to a method setting up an addeventobserver method and also a removeeventobserver method. Every parent wouldnt need to comply to the IeventObserver protocol, one could just skip that parent and keep waliking up the hirarchy. But the first version would need each parent to comply to the protocol. To make things simple. 
+The system im thinking about would support events being handled one parent at the time until it has reached its root parent, unless it was stopped at a parent level. Classes would need to comply to the IEventObserver in order to work with events. One could also setup an extension that could inject it self into classes that cant extend EventObserver. Like an imaginary SomeButoon class that would extend NSButton. We could then just setup an extension to SomeButton that would comply with IEventObserver. One could also set events to bubble or not bubble up the parent hirarchy. Stopping events from bubbeling would be done by a method in any parent listening to the event. The drawback of this system is that each class that wants to listen to an event needs to subclass or have an extension that complies to the IEventObserver protocol. And would need to have a call to a method setting up an addeventobserver method and also a removeeventobserver method. Every parent wouldnt need to comply to the IeventObserver protocol, one could just skip that parent and keep waliking up the hirarchy. But the first version would need each parent to comply to the protocol. To make things simple. 
 
-- [ ] write pro con for each methods
-- [ ] research kvo
-- [ ] make a delgate with interface example and post on twitter and github
-- [ ] more research
-
-
-
-
-
+- [ ] Write pro con for each methods
+- [ ] Research kvo
+- [ ] Make a delgate with interface example and post on twitter and github
+- [ ] More research
 
 - Figure out how to use NSResponer with custom Events
 - Research GCD GrandCentralDispatch
-
 - Maybe make your own event system based on the need of the "Main project" and with the design of the observer pattern?
 
-
-- take a look at this [apple docs](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/EventOverview/HandlingMouseEvents/HandlingMouseEvents.html) 
+- [ ] take a look at this [apple docs](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/EventOverview/HandlingMouseEvents/HandlingMouseEvents.html) 
 - look for drag and drop and the origin of the event 
 
 <img width="2144/2" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-11-22 at 16.04.19.png">
 
 
-NSNotificationCenter vs Delegation analysis: [here](http://www.andrewcbancroft.com/2015/02/05/nsnotificationcenter-vs-delegation-analysis/) 
+**NSNotificationCenter vs Delegation** analysis: [here](http://www.andrewcbancroft.com/2015/02/05/nsnotificationcenter-vs-delegation-analysis/)   
+[here](http://blog.shinetech.com/2011/06/14/delegation-notification-and-observation/) 
 
-http://blog.shinetech.com/2011/06/14/delegation-notification-and-observation/
 
-
-NSNotificationCenter
+**NSNotificationCenter**  
 https://www.andrewcbancroft.com/2014/10/08/fundamentals-of-nsnotificationcenter-in-swift/
 
-
-Event system as extension:  
+**Event system as extension**:  
 http://flexmonkey.blogspot.no/2015/07/event-dispatching-in-swift-with.html
 
-Awesome tutorial on events in swift:   
+**scottlogic event system** in swift:   
 http://blog.scottlogic.com/2015/02/05/swift-events.html 
 
-- SterlingEvent system in the actionSwift project
+- **SterlingEvent system** in the actionSwift project
 try these: https://github.com/craiggrummitt/ActionSwift3/tree/master/ActionSwift3/com/actionswift/events
 
-- StephenHaney/Swift-Custom-Events (GitHub project)  
+- **StephenHaney/Swift-Custom-Events** (GitHub project)  
 https://github.com/StephenHaney/Swift-Custom-Events/blob/master/Events.swift
