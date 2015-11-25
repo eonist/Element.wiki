@@ -12,12 +12,9 @@ The system im thinking about would support events being handled one parent at th
 - [ ] Write pro con for each methods
 - [ ] Research kvo
 - [ ] Make a delgate with interface example and post on twitter and github
-- [ ] More research
-
-- Figure out how to use NSResponer with custom Events
-- Research GCD GrandCentralDispatch
-- Maybe make your own event system based on the need of the "Main project" and with the design of the observer pattern?
-
+- [ ] Figure out how to use NSResponer with custom Events
+- [ ] Research GCD GrandCentralDispatch
+- [ ] Maybe make your own event system based on the need of the "Main project" and with the design of the observer pattern?
 - [ ] take a look at this [apple docs](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/EventOverview/HandlingMouseEvents/HandlingMouseEvents.html) 
 - look for drag and drop and the origin of the event 
 
