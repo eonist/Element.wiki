@@ -1,13 +1,13 @@
 **Todo:**
 - [ ] **Active:**
- - [ ] Add code convention .numbers to research project
+ - [x] Add code convention .numbers to research project
  - [x] Create the TextButton class with Text as a child
    - [x] With changing text based on the state
      - [x] Make a gif video of this
  - [x] Make a twitter account for ElementUI
  - [ ] Do more research into selectors,events,delegation practices in osx ui
    - [ ] Hit the books (Especialy that book about design patterns, Observer pattern in particular)
-   - [ ] **take a look at how your main project routes events around, try to find a solution that mimics this**
+   - [x] **take a look at how your main project routes events around, try to find a solution that mimics this**
    - [ ] Setup a delegation or event system for the new button class
    - [ ] Make an example where a button changes a text element based on interactions
  - [ ] Follow more people from ElementLib twitter account
