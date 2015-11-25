@@ -34,3 +34,13 @@ try these: https://github.com/craiggrummitt/ActionSwift3/tree/master/ActionSwift
 
 
 NSNotificationCenter vs Delegation analysis: [here](http://www.andrewcbancroft.com/2015/02/05/nsnotificationcenter-vs-delegation-analysis/) 
+
+http://blog.shinetech.com/2011/06/14/delegation-notification-and-observation/
+
+
+NSNotificationCenter
+https://www.andrewcbancroft.com/2014/10/08/fundamentals-of-nsnotificationcenter-in-swift/
+
+
+Event system as extension:
+http://flexmonkey.blogspot.no/2015/07/event-dispatching-in-swift-with.html
