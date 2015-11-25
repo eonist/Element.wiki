@@ -4,20 +4,23 @@
 There are two different delegation types: closure and protocol. basically the difference is that closures passes a method of a certion method signature to the delgate variable of the class you want to listen to. The protocol works the same way bu instead of passing a method signature you pass a instance referance that complies to a common protocol. Bubbeling functionality up in the parent hirarchy is cumbersome and riddled with pitfalls. You also need to setup every method in the protocol even if you only want to listen to one mehod. 
 
 **NSNotificationCenter**
-A one to many communication class. The problem here is if you need to send lots of events to lots of listeners, then the norification center becomes a bottle neck. Since every event needs to be checked against every listener. There may be some reallt fast caching system combined with a really fast database system keeping tabs of all the event listeners, but there are limits of how efficient you can make this. 
+A one to many communication class. The problem here is if you need to send lots of events to lots of listeners, then the notification center becomes a bottle neck. Since every event needs to be checked against every listener. There may be some really fast caching system combined with a really fast database system keeping tabs of all the event listeners, but there are limits of how efficient you can make this. 
 
 **Custom event system**
-The system im thinking about would support events being handled one parent at the time until it has reached its root parent, unless it was stopped at a parent level. Classes would need to comply to the IEventObserver in order to work with events. One could also setup an extension that could inject it self into classes that cant extend EventObserver. Like an imaginary SomeButoon class that would extend NSButton. We could then just setup an extension to SomeButton that would comply with IEventObserver. One could also set events to bubble or not bubble up the parent hirarchy. Stopping events from bubbeling would be done by a method in any parent listening to the event. The drawback of this system is that each class that wants to listen to an event needs to subclass or have an extension that complies to the IEventObserver protocol. And would need to have a call to a method setting up an addeventobserver method and also a removeeventobserver method. Every parent wouldnt need to comply to the IeventObserver protocol, one could just skip that parent and keep waliking up the hirarchy. But the first version would need each parent to comply to the protocol. To make things simple. 
+The system I'm thinking about would support events being handled one parent at the time until it has reached its root parent, unless it was stopped at a parent level. Classes would need to comply to the IEventObserver in order to work with events. One could also setup an extension that could inject it self into classes that cant extend EventObserver. Like an imaginary SomeButoon class that would extend NSButton. We could then just setup an extension to SomeButton that would comply with IEventObserver. One could also set events to bubble or not bubble up the parent hierarchy. Stopping events from bubbling would be done by a method in any parent listening to the event. The drawback of this system is that each class that wants to listen to an event needs to subclass or have an extension that complies to the IEventObserver protocol. And would need to have a call to a method setting up an addEventObserver method and also a removeeventobserver method. Every parent wouldn't need to comply to the IEventObserver protocol, one could just skip that parent and keep walking up the hierarchy. But the first version would need each parent to comply to the protocol. To make things simple. 
 
 
 **Conclusion** (for now):   
 With NSNotificationCenter you can observe single class instance for events. That way you can narrow your observation scope significantly by setting the object to the class instance you want to observe and also a constant variable for the name to observe. Button.down for instance. For lists with many items you can delegate the mouseDown event to a single method and have that dispatch information about the event, rather than adding an observer for every item. 
 
+**The future:**  
+NSView's hitTest: Returns the farthest descendant of the receiver in the view hierarchy (including itself) that contains a specified point, or nil if that point lies completely outside the receiver. and -hitTest (NSView). Going up to your root view... Which means you could use mouseDown method for interaction handling in NSViews. And avoid having to dispatch notifications from the button. THen again you would need to implement releaseInside and releaseOutside code if you wanted the functionality of them. So better add event dispatching to the buttons as well. And actually remove calling super of mouseDown, to make things simpler (you may need theme in the future but then you just add them)
+
 
 - [ ] Write pro con for each methods
-- [ ] Research kvo
-- [ ] Make a delgate with interface example and post on twitter and github
-- [ ] Figure out how to use NSResponer with custom Events
+- [ ] Research KVO (Key-Value-Observation)
+- [ ] Make a delegate with interface example and post on twitter and github
+- [ ] Figure out how to use NSResponder with custom Events
 - [ ] Research GCD GrandCentralDispatch
 - [ ] Maybe make your own event system based on the need of the "Main project" and with the design of the observer pattern?
 - [ ] take a look at this [apple docs](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/EventOverview/HandlingMouseEvents/HandlingMouseEvents.html) 
