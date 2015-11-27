@@ -1,5 +1,5 @@
 ## **Drawing graphics**
-When you call needsDisplay = true, every NSView that has been added gets called from The first added to the last. The implications of this is that you shouldn't put heavy calculations within the drawRect closures. But rather setup variables that the graphics can read from.
+When you call needsDisplay = true, every NSView that has been added gets called from The first added to the last. The implications of this is that you shouldn't put heavy calculations within the drawRect closures. But rather setup cached variables that the graphics reads from.
 
 ## **Handling events**
 More about that here: [Link](https://github.com/eonist/Element/wiki/Events#delegation-vs-nsnotificationcenter-vs-custom-event-system)
