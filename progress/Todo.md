@@ -1,5 +1,6 @@
 **Todo:**
 - [ ] **Active:**
+ - [x] Read about NSView optimization!!!!!!
  - [ ] Test what happens when you call setNeedsDisplay, does all views update? and discuss what happens in a blog post
  - [x] Add code convention .numbers to research project
  - [x] Create the TextButton class with Text as a child
