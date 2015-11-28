@@ -7,6 +7,7 @@
 
 **Research**
 
+* [[NSView optimization]]
 * [[Styling NSButton]]
 * [[Styling NSView]]
 * [[Data Structure research]]
