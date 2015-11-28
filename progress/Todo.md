@@ -1,5 +1,6 @@
 **Todo:**
 - [ ] **Active:**
+ - [ ] test what happens if you set an if flag in the drawRect method, will the graphics be deleted?
  - [x] Read about NSView optimization!!!!!!
  - [ ] Test what happens when you call setNeedsDisplay, does all views update? and discuss what happens in a blog post
  - [x] Add code convention .numbers to research project
