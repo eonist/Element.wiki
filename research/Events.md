@@ -15,7 +15,7 @@ With NSNotificationCenter you can observe single class instance for events. That
 **Discussion:**  
 NSView's hitTest: Returns the farthest descendant of the receiver in the view hierarchy (including itself) that contains a specified point, or nil if that point lies completely outside the receiver. and -hitTest (NSView). Going up to your root view... Which means you could use mouseDown method for interaction handling in NSViews. And avoid having to dispatch notifications from the button. THen again you would need to implement releaseInside and releaseOutside code if you wanted the functionality of them. So better add event dispatching to the buttons as well. And actually remove calling super of mouseDown, to make things simpler (you may need theme in the future but then you just add them). Then again release inside and outside is just one shorthand if statement. So this could be done. then again a controller not implementing NSDelegator wouldn't be able to listen to the mouse events. unless it was complying with  NSDelegatable and it would also need to be added as a responder. (research this.) It would seem that just dispatching an event from BUtton would be the easiest option. If however in the future, you discover that it was to cpu heavy etc. you could revert to a Delegator style approach. and only use notification as a way to communicate less frequent communication
 
-
+- [ ] Test if you can repackage NSEvents in the mouseDown method and add userInfo to it, this may enable event inspection, origin etc. 
 - [ ] Write pro con for each methods
 - [ ] Research KVO (Key-Value-Observation)
 - [ ] Make a delegate with interface example and post on twitter and github
