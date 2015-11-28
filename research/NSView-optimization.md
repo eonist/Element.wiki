@@ -32,3 +32,20 @@ The addCursorRect:cursor: method allows you to register a rectangle using the vi
 
 **Notifications in NSView**
 Beyond resizing its subviews, by default an NSView instance broadcasts notifications to interested observers any time its bounds or frame rectangles change. The notification names are NSViewFrameDidChangeNotification and NSViewBoundsDidChangeNotification, respectively.
+
+
+**Converting Coordinates in the View Hierarchy**
+
+**Convert to the receiver from the specified view**
+convertPoint:fromView:
+convertPoint:toView:
+convertRect:fromView:
+
+**Convert from the receiver to the specified view**
+convertRect:toView:
+convertSize:fromView:
+convertSize:toView:
+
+
+**do layout in the layout method or utilize viewWillDraw**
+You should probably do layout in the layout method or utilize viewWillDraw, that's the location to add and remove subviews, mark areas as being dirty and whatnot.
