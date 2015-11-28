@@ -49,3 +49,12 @@ convertSize:toView:
 
 **do layout in the layout method or utilize viewWillDraw**
 You should probably do layout in the layout method or utilize viewWillDraw, that's the location to add and remove subviews, mark areas as being dirty and whatnot.
+
+
+**disable clipping can make things faster**
+By default, wantsDefaultClipping says yes, meaning your view is going to clip to whatever bounce it is actually drawing to.
+Now, if you can strain all your drawing to get Rects being drawn, you can override -wantsDefaultClipping and say no and we won't do that clipping for you and it might be faster for drawing.
+
+
+**Great discussion on optimizing quartz and core animation:**
+http://asciiwwdc.com/2013/sessions/215
