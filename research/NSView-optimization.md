@@ -27,3 +27,5 @@ Although tracking rectangles are created and used by views, they are actually ma
 
 **The area the cursor will change**
 The addCursorRect:cursor: method allows you to register a rectangle using the view's coordinate system and specify the cursor that should be displayed while the mouse is over that rectangle. 
+
+- [ ] Try to remove an NSView from a view, will the drawRect be called?
