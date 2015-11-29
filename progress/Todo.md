@@ -1,5 +1,8 @@
 **Todo:**
 - [ ] **Active:**
+ - [ ] implement margin-top etc
+ - [ ] Implement dropshadow
+ - [ ] Test nsevent with userinfo
  - [ ] test what happens if you set an if flag in the drawRect method, will the graphics be deleted?
   - [ ] what happens if you set frame origin and frame size etc, does drawrect get called?, 
     - [ ] if it does then you can probably just do all alignment via path translation
