@@ -1,9 +1,9 @@
 ## **Protocol support for inout**
 
-When you cast a class to a protocol you end up with an immutable reference, which cant be used in inout function parameters. So you can: 
-1. Use Method overloading (which can duplicate your code and make it congenitally harder to read, even if you refactor)
-2. Not use inout (this is what you should do)
-3. Or you can do this:
+When you cast a class to a protocol you end up with an immutable reference, which cant be used in inout function parameters. So you can:   
+1. Use Method overloading (which can duplicate your code and make it congenitally harder to read, even if you refactor)  
+2. Not use inout (this is what you should do)  
+3. Or you can do this:  
 
 ```swift
 protocol IPositional{
