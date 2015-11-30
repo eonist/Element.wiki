@@ -25,7 +25,7 @@ var a = A()
 test(&a.positional)
 a.position//(10.0, 10.0)
 ```
-
+Conclusion:   
 The benefit of doing it this way: Is that you can now have one "inout method" for all classes that implements IPositional 
 But I recommend going with option 2. (Not using inout)
 
