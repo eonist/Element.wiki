@@ -1,3 +1,31 @@
+## **Protocol support for inout**
+
+When you cast a class to a protocol you end up with an immutable reference, which cant be used in inout function parameters. So you can: 
+1. Use Method overloading (which can duplicate your code and make it congenitally harder to read, even if you refactor)
+2. Not use inout (this is what you should do)
+3. Or you can do this:
+
+```swift
+protocol IPositional{
+    func setPosition(position:CGPoint)
+}
+extension IPositional{
+    var positional:IPositional {get{return self as IPositional}set{}}
+}
+class A:IPositional{
+    var position:CGPoint = CGPoint()
+    func setPosition(position:CGPoint){
+        self.position = position
+    }
+}
+func test(inout positional:IPositional){
+    positional.setPosition(CGPointMake(10,10))
+}
+var a = A()
+test(&a.positional)
+a.position//(10.0, 10.0)
+```
+
 ## **Drawing graphics**
 When you call needsDisplay = true, every NSView that has been added gets called from The first added to the last. The implications of this is that you shouldn't put heavy calculations within the drawRect closures. But rather setup cached variables that the graphics reads from. Also from apples docs: "Although Cocoa windows can manage a relatively large number of views (around one hundred) without suffering noticeable performance problems"
 
