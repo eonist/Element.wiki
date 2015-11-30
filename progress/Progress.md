@@ -29,6 +29,8 @@ Conclusion:
 The benefit of doing it this way: Is that you can now have one "inout method" for all classes that implements IPositional 
 But I recommend going with option 2. (Not using inout)
 
+[link](http://www.dagbladet.no/2015/11/30/tema/pluss/okonomi/boligkjop/bolig/42154636/) 
+
 ## **Drawing graphics**
 When you call needsDisplay = true, every NSView that has been added gets called from The first added to the last. The implications of this is that you shouldn't put heavy calculations within the drawRect closures. But rather setup cached variables that the graphics reads from. Also from apples docs: "Although Cocoa windows can manage a relatively large number of views (around one hundred) without suffering noticeable performance problems"
 
