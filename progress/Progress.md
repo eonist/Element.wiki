@@ -26,6 +26,9 @@ test(&a.positional)
 a.position//(10.0, 10.0)
 ```
 
+The benefit of doing it this way: Is that you can now have one "inout method" for all classes that implements IPositional 
+But I recommend going with option 2. (Not using inout)
+
 ## **Drawing graphics**
 When you call needsDisplay = true, every NSView that has been added gets called from The first added to the last. The implications of this is that you shouldn't put heavy calculations within the drawRect closures. But rather setup cached variables that the graphics reads from. Also from apples docs: "Although Cocoa windows can manage a relatively large number of views (around one hundred) without suffering noticeable performance problems"
 
