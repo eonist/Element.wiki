@@ -1,4 +1,4 @@
-## **Extending an existing**
+## **Extending an existing classes**
 
 This is a great way to add functionality to existing classes and new classes by having a common extension to a common protocol. 
 
