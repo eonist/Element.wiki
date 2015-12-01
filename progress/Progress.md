@@ -1,3 +1,25 @@
+## **Extending an existing**
+
+This is a great way to add functionality to existing classes and new classes by having a common extension to a common protocol. 
+
+```swift
+protocol IButton{
+    //func someMethod()
+}
+extension NSButton:IButton{
+    public override func drawRect(dirtyRect: NSRect) {
+        someMethod()
+    }
+    
+}
+extension IButton{
+    func someMethod() {
+        Swift.print("works")
+    }
+}
+let btn = NSButton(frame: NSRect(x: 10, y: 10, width: 100, height: 100))//output: works
+```
+
 ## **Protocol support for inout**
 
 When you cast a class to a protocol you end up with an immutable reference, which cant be used in inout function parameters. So you can:   
