@@ -1,5 +1,6 @@
 **Todo:**
 - [ ] **Active:**
+ - [ ] Make SizeableGraphic Extend SizeableDecorator, so that you dont have to type check when getting size
  - [x] implement margin-top etc
  - | ] margin support for TextSkin
  - [ ] Implement dropshadow
