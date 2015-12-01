@@ -1,3 +1,8 @@
+## **TextButton with margin support**
+The text in the TextButton now supports margin
+
+<img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/button_vid02844.gif">
+
 ## **Protocols and variable naming**
 The solution to the problem bellow is to name your variables differently than your implicit setter:
 protocol IPositional{
