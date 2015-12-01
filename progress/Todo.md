@@ -1,6 +1,7 @@
 **Todo:**
 - [ ] **Active:**
- - [ ] implement margin-top etc
+ - [x] implement margin-top etc
+ - | ] margin support for TextSkin
  - [ ] Implement dropshadow
  - [ ] Test nsevent with userinfo
  - [ ] test what happens if you set an if flag in the drawRect method, will the graphics be deleted?
