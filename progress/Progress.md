@@ -1,7 +1,7 @@
-## **Extending an existing classes**
+## **A great alternative to subclassing**
 
-This is a great way to add functionality to existing classes and new classes by having a common extension to a common protocol. 
-
+This is a great way to add functionality to existing classes and new classes by having a common extension to a common protocol.  
+Adding a protocol to NSButton: 
 ```swift
 protocol IButton{
     //func someMethod()
