@@ -2,14 +2,16 @@
 - [ ] **Active:**
  - [x] Make SizeableGraphic Extend SizeableDecorator, so that you dont have to type check when getting size
  - [x] implement margin-top etc
- - | ] margin support for TextSkin
- - [ ] Implement dropshadow
+ - |x] margin support for TextSkin
+ - [ ] RadioBullet
+ - [ ] CheckButton
+ - [ ] **Implement dropshadow**
  - [ ] Test nsevent with userinfo
  - [ ] test what happens if you set an if flag in the drawRect method, will the graphics be deleted?
   - [ ] what happens if you set frame origin and frame size etc, does drawrect get called?, 
     - [ ] if it does then you can probably just do all alignment via path translation
  - [x] Read about NSView optimization!!!!!!
- - [ ] Test what happens when you call setNeedsDisplay, does all views update? and discuss what happens in a blog post
+ - [x] Test what happens when you call setNeedsDisplay, does all views update? and discuss what happens in a blog post
  - [x] Add code convention .numbers to research project
  - [x] Create the TextButton class with Text as a child
    - [x] With changing text based on the state
@@ -20,9 +22,8 @@
    - [x] take a look at how your main project routes events around, try to find a solution that mimics this
    - [x] Setup a ~~delegation~~ or event system for the new button class
    - [x] Make an example where a button changes a text element based on interactions
- - [ ] **Try to style a button as the original button Design**
-   - [ ] Support for multi color gradient etc?
- - [ ] Drop-shadow support
+ - [x] Try to style a button as the original button Design
+   - [x] Support for multi color gradient etc?
  - [x] Start testing Button.css etc
    - [x] figure out the hit state of an NSView, see old code
    - [x] try to get the state machine to work
