@@ -10,7 +10,6 @@ extension NSButton:IButton{
     public override func drawRect(dirtyRect: NSRect) {
         someMethod()
     }
-    
 }
 extension IButton{
     func someMethod() {
