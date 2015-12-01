@@ -1,6 +1,8 @@
-## **TextButton with margin support**
-The text in the TextButton now supports margin
-
+## **TextButton with margin**
+The text in the TextButton now supports margin (Its also possible to use percentage and EMS for dynamic vertical centering that follows the size of the font and the element height)  
+```css
+TextButton Text{margin-top:4px;}/*This will align the text to the vertical center*/
+```
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/button_vid02844.gif">
 
 ## **Protocols and variable naming**
