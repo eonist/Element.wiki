@@ -18,6 +18,13 @@ extension IButton{
     }
 }
 let btn = NSButton(frame: NSRect(x: 10, y: 10, width: 100, height: 100))//output: works
+/*Ways to call the new method:*/
+btn.someMethod()//output: works
+(btn as IButton).someMethod()//output: works
+func test(button:IButton){
+    button.someMethod()
+}
+test(btn)//output: works
 ```
 
 ## **Protocol support for inout**
