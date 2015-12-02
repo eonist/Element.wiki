@@ -5,7 +5,11 @@
  - [x] implement margin-top etc
  - |x] margin support for TextSkin
  - [x] SelectButton
- - [ ] try to make the tabbar example
+ - [ ] **SVG Asset** 
+   - [ ] Loading of .svg file
+   - [ ] SVG asset skin
+   - [ ] SVG drawing lib
+ - [ ] **try to make the tabbar example**
  - [ ] RadioButton
    - [x] RadioBullet
  - [ ] CheckButton
