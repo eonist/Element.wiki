@@ -1,4 +1,8 @@
-## Implicit setter and NSObject
+## **SelectButton with SelectGroup**
+SelectGroup with NSNotification that targets only the instance and its listener. 
+<img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/39349f3hf9344.gif">
+
+## **Implicit setter and NSObject**
 
 When you subclass NSObject you cant use explicit and implicit setters at the same time because the compiler is reserving the setSomeValue method name.
 
