@@ -1,5 +1,6 @@
 ## **SelectButton with SelectGroup**
-SelectGroup with NSNotification that targets only the instance and its listener. 
+SelectGroup with NSNotification that targets only the instance and its listener. Add an observer to the selectGroup instance for a simplified many to one observing. Perfect for Lists, TabBars or other UI multiples.
+
 <img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/39349f3hf9344.gif">
 
 ## **Implicit setter and NSObject**
