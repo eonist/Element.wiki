@@ -1,9 +1,9 @@
 ## **Style specificity:**
 The specificity engine supports 4 kinds of selectors: 
-1. Element type selector: "Button"
-2. ID selector: "#id" 
-3. class selectors: ".class-id"
-4. State selector: ":state"
+1. Element type selector: "Button". 
+2. ID selector: "#id"  
+3. class selectors: ".class-id"  
+4. State selector: ":state"  
 
 ```swift
 func styleTesting(){
