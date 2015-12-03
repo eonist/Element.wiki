@@ -1,4 +1,5 @@
 ## **Style specificity:**
+The specificity engine supports 4 kinds of specificity entities: Element #id :state .class-id
 <img width="412" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-03 at 19.15.15.png">
 ```swift
 func styleTesting(){
