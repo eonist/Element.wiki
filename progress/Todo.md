@@ -5,6 +5,7 @@
  - [x] implement margin-top etc
  - |X] margin support for TextSkin
  - [x] SelectButton
+ - [ ] Make StyleResolver support CSS id and the cascade scheme
  - [ ] **SVG Asset** 
    - [ ] Loading of .svg file
    - [ ] SVG asset skin
