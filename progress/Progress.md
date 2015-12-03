@@ -11,7 +11,6 @@ print([A(2),A(6),A(-4)])//Output: 2,6,-4
 ```
 
 ## **Equatable Protocol**
-
 ```swift
 protocol IA:Equatable{
     var someVariable:String{get set}
