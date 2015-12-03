@@ -3,7 +3,7 @@
  - [ ] Investigate userInfo when posting notification (can it be populated with booleans, mouse position, instance references etc?)
  - [x] Make SizeableGraphic Extend SizeableDecorator, so that you dont have to type check when getting size
  - [x] implement margin-top etc
- - |x] margin support for TextSkin
+ - |X] margin support for TextSkin
  - [x] SelectButton
  - [ ] **SVG Asset** 
    - [ ] Loading of .svg file
