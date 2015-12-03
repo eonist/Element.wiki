@@ -1,3 +1,43 @@
+## **Equatable Protocol**
+
+```swift
+protocol IA:Equatable{
+    var someVariable:String{get set}
+}
+class A:IA{
+    var someVariable:String
+    init(_ someVariable:String){
+        self.someVariable = someVariable
+    }
+}
+func == <T : IA>(lhs: T, rhs: T) -> Bool {
+    return lhs.someVariable == rhs.someVariable
+}
+
+let a1 = A("test")
+let a2 = A("test")
+
+a1 == a2//true
+```
+
+
+## **Equatable class:**
+```swift
+class A:Equatable{
+    var someVariable:String
+    init(_ someVariable:String){
+        self.someVariable = someVariable
+    }
+}
+func == (lhs: A, rhs: A) -> Bool {
+    return lhs.someVariable == rhs.someVariable
+}
+
+let a1 = A("test")
+let a2 = A("test")
+
+a1 == a2//true
+```
 ## **SelectButton with SelectGroup**
 SelectGroup with NSNotification that targets only the instance and its listener. Add an observer to the selectGroup instance for a simplified many to one observing. Perfect for Lists, TabBars or other UI multiples.
 ```css
