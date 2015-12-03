@@ -1,5 +1,5 @@
 ## **Style specificity:**
-The specificity engine supports 4 kinds of selectors:   
+The specificity engine supports 4 kinds of selector types:   
 1. Element type selector: "Button"  
 2. ID selector: "#id"  
 3. class selectors: ".class-id"  
