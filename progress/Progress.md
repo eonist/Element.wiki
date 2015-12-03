@@ -1,11 +1,10 @@
 ## **Style specificity:**
-The specificity engine supports 4 kinds of specificity entities aka selectors: 
+The specificity engine supports 4 kinds of selectors: 
 1. Element type selector: "Button"
 2. ID selector: "#id" 
 3. class selectors: ".class-id"
 4. State selector: ":state"
 
-<img width="412" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-03 at 19.15.15.png">
 ```swift
 func styleTesting(){
    var css = ""
@@ -20,7 +19,7 @@ func styleTesting(){
    self.addSubview(Element(150,150,150,150,nil,"fourth"))
 }
 ```
-
+<img width="412" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-03 at 19.15.15.png">
 
 ## **Printable Class**
 ```swift
