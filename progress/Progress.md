@@ -1,3 +1,14 @@
+## **Overlapping Views in OSX**
+
+Research indicates that to solve the overlapping View problem in OSX one needs to look into:   
+
+1. CALayers [link](http://stackoverflow.com/questions/466297/is-there-a-proper-way-to-handle-overlapping-nsview-siblings/34096780#34096780) 
+2. Setting "WantsLayer = true" and overriding wantsUpdateLayer:Bool = false (the problem here is that the view gets clipped) more research needed
+
+
+
+
+
 ## **Casting Array<Any> to Array<String>**
 
 ```swift
