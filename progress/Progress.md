@@ -1,5 +1,8 @@
 ## **Inset/Inner Dropshadow in quartz**
-This is gold and the solution, inspired by PaintCode: [inset shadow in quartz tutorial](http://blog.helftone.com/demystifying-inner-shadows-in-quartz/) 
+This is gold and the solution, inspired by PaintCode: [inset shadow in quartz tutorial](http://blog.helftone.com/demystifying-inner-shadows-in-quartz/)   
+
+This is a long discussion into inner shadows in quartz, the appoche is a little different: http://stackoverflow.com/questions/4431292/inner-shadow-effect-on-uiview-layer
+
 - [ ] Complete your "wide-net-research" into "inner/inset shadow" in quartz
 - [ ] take a look at your quartz research paper again, you have some shadow stuff there
 - [ ] investigate if you can make the shadow stuff a .filter of your graphic or graphics class, so that adding shadow becomes trivial.
