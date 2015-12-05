@@ -10,6 +10,9 @@ Research indicates that to solve the overlapping sibling View problem in OSX one
 If you setup the root NSView with "self.wantsLayer = true" the subsequent children siblings will not overlap on redraw, how ever now the  override var wantsDefaultClipping:Bool{return false}, which takes care of not clipping the view, doesnt work anymore. 
 - [ ] Research wantsDefaultClipping and wantsLayer or wantsDefaultClipping and using CALayer
 
+**NOTE:**
+A problem has surfaced while working with overlapping siblings, the mouseOver event fires in areas that are covered by another element above it. This is undesired behavior.
+
 **Discussion 1:**
 So either keep using NSView and figure out the clipping problem, or figure out how to use CALayer with zero clipping. 
 
