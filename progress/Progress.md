@@ -19,6 +19,9 @@ So either keep using NSView and figure out the clipping problem, or figure out h
 **Discussion 2:**
 Maybe clipping isn't that important after all, think this through.
 
+**Discussion 3:**
+It seems if you use CALayer you can set the "layer!.masksToBounds = false" and if you set the frame to an arbitrary size say 100px x 100px. this will cause the layer to be drawn with out clipping to the frame. Note that the root NSView will have to be set at a frame size that has space enough for its children. The problem left is to then sort out how to deal with mouse over,out,down, up its hit target etc. 
+
 ## **Casting Array<Any> to Array<String>**
 
 ```swift
