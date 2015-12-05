@@ -1,5 +1,5 @@
 ## **Overlapping Views in OSX**
-Research indicates that to solve the overlapping View problem in OSX one needs to look into:   
+Research indicates that to solve the overlapping sibling View problem in OSX one needs to look into:   
 
 1. CALayers (overriding the drawInContext seems to be the equivalent to drawRect) (drawLayer:inContext: could also be tested) (also look into CAShapeLayer) [link](http://stackoverflow.com/questions/466297/is-there-a-proper-way-to-handle-overlapping-nsview-siblings/34096780#34096780) 
 2. Setting "WantsLayer = true" and overriding wantsUpdateLayer:Bool = false (the problem here is that the view gets clipped) more research needed
@@ -14,7 +14,7 @@ If you setup the root NSView with "self.wantsLayer = true" the subsequent childr
 So either keep using NSView and figure out the clipping problem, or figure out how to use CALayer with zero clipping. 
 
 **Discussion 2:**
-Maybe clipping isnt that important after all, think this through.
+Maybe clipping isn't that important after all, think this through.
 
 ## **Casting Array<Any> to Array<String>**
 
