@@ -6,6 +6,16 @@ Research indicates that to solve the overlapping View problem in OSX one needs t
 
 **NOTE:** The ordering of views works out great when you initiate an app, but as soon as you start updating individual views with new graphics, the sibling views will not overlap in the order it was initiated, but rather pop to the front if it has been updated. 
 
+**NOTE:**
+If you setup the root NSView with "self.wantsLayer = true" the subsequent children siblings will not overlap on redraw, how ever now the  override var wantsDefaultClipping:Bool{return false}, which takes care of not clipping the view, doesnt work anymore. 
+- [ ] Research wantsDefaultClipping and wantsLayer or wantsDefaultClipping and using CALayer
+
+**Discussion 1:**
+So either keep using NSView and figure out the clipping problem, or figure out how to use CALayer with zero clipping. 
+
+**Discussion 2:**
+Maybe clipping isnt that important after all, think this through.
+
 ## **Casting Array<Any> to Array<String>**
 
 ```swift
