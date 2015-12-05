@@ -1,3 +1,9 @@
+## Dropshadow 
+This is gold, inspired from PaintCode: [inset shadow in quartz tutorial](http://blog.helftone.com/demystifying-inner-shadows-in-quartz/) 
+- [ ] Complete your "wide-net-research" into "inner/inset shadow" 
+- [ ] take a look at your quartz research paper again, you have some shadow stuff there
+- [ ] investigate if you can make the shadow stuff a .filter of your graphic or graphics class, so that adding shadow becomes trivial.
+
 ## **Overlapping Views in OSX**
 Research indicates that to solve the overlapping sibling View problem in OSX one needs to look into:   
 
