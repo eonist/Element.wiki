@@ -25,7 +25,7 @@ It seems if you use CALayer you can set the "layer!.masksToBounds = false" and i
 **Solution:**
 The overlapping mouseover problem can be solved by not passing on the mouseover event (think next NSResponder)
 
-NOTE:
+**NOTE:**
 If the children are clipped by their own frame, this poses a problem if you want to add a dropshadow to them. As dropshadows usually are outside the bounds of a child view frame. 
 
 ## **Casting Array<Any> to Array<String>**
