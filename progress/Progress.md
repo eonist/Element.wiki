@@ -1,4 +1,6 @@
 ## **Inset/Inner Dropshadow in quartz**
+
+Lets first define what the dropshadow css code should look like:  
 This is gold and the solution, inspired by PaintCode: [inset shadow in quartz tutorial](http://blog.helftone.com/demystifying-inner-shadows-in-quartz/)   
 
 This is a long discussion into inner shadows in quartz, the approach is a little different:   http://stackoverflow.com/questions/4431292/inner-shadow-effect-on-uiview-layer
