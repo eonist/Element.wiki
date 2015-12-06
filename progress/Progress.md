@@ -1,5 +1,12 @@
 ## **Inset/Inner Drop-shadow in quartz**
-
+- [ ] test with gradient first
+- [ ] test multiple shapes with shadow
+- [ ] investigate of you can achive the same egfect with adding insetshadow through a stroked line, blend mode isnt the best way maybe
+1. add shadow as a filter
+2. In the graphics class detect present of .filter != nil 
+3. Then similar to how you implimented gradient line, attach the begin and end of dropshadow
+4. You may need to sandwich everything inbetween tranceprancy layers, see example of this in the quartz book
+5. Refactor the code and make it sensible for future readers, this implimentation shoulfnt be too complex, you may need to add blendmode this way aswell. 
 <img width="243" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-06 at 07.51.59.png">
 
 Lets first define what the drop-shadow css code should look like:  
