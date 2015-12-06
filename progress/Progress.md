@@ -8,6 +8,8 @@ http://stackoverflow.com/questions/8170678/ios-core-graphics-draw-only-shadows-o
 
 the problem with gradient and shadow, discussion here:  
 http://stackoverflow.com/questions/2577622/how-to-draw-a-drop-shadow-and-gradient-with-quartz2d
+And  
+http://stackoverflow.com/questions/3160220/draw-a-rounded-uiview-with-gradient-and-drop-shadow
 
 - [ ] Complete your "wide-net-research" into "inner/inset shadow" in quartz
 - [ ] take a look at your quartz research paper again, you have some shadow stuff there
