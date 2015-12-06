@@ -6,6 +6,52 @@ This is a long discussion into inner shadows in quartz, the appoche is a little 
 - [ ] Complete your "wide-net-research" into "inner/inset shadow" in quartz
 - [ ] take a look at your quartz research paper again, you have some shadow stuff there
 - [ ] investigate if you can make the shadow stuff a .filter of your graphic or graphics class, so that adding shadow becomes trivial.
+- [ ] make sure the inner shadow works with a gradient drawing aswell, not just solid colors
+
+Example exported from PaintCode:
+```swift
+//// General Declarations
+let context = NSGraphicsContext.currentContext()!.CGContext
+
+
+//// Shadow Declarations
+let shadow = NSShadow()
+shadow.shadowColor = NSColor.blackColor()
+shadow.shadowOffset = NSMakeSize(0.1, 0.1)
+shadow.shadowBlurRadius = 10
+
+//// Rectangle Drawing
+let rectanglePath = NSBezierPath(rect: NSMakeRect(91, 38, 55, 56))
+NSColor.grayColor().setFill()
+rectanglePath.fill()
+
+////// Rectangle Inner Shadow
+NSGraphicsContext.saveGraphicsState()
+NSRectClip(rectanglePath.bounds)
+CGContextSetShadowWithColor(context, CGSizeZero, 0, nil)
+
+CGContextSetAlpha(context, shadow.shadowColor!.alphaComponent)
+CGContextBeginTransparencyLayer(context, nil)
+let rectangleOpaqueShadow = NSShadow()
+rectangleOpaqueShadow.shadowColor = shadow.shadowColor!.colorWithAlphaComponent(1)
+rectangleOpaqueShadow.shadowOffset = shadow.shadowOffset
+rectangleOpaqueShadow.shadowBlurRadius = shadow.shadowBlurRadius
+rectangleOpaqueShadow.set()
+
+CGContextSetBlendMode(context, kCGBlendModeSourceOut)
+CGContextBeginTransparencyLayer(context, nil)
+
+rectangleOpaqueShadow.shadowColor!.setFill()
+rectanglePath.fill()
+
+CGContextEndTransparencyLayer(context)
+CGContextEndTransparencyLayer(context)
+NSGraphicsContext.restoreGraphicsState()
+
+```
+
+NOTE:
+Imporving performance when using shadow: You can improve performance by using rasterization (which creates a cached bitmap of a CALayer). layer.shouldRasterize = YES; layer.rasterizationScale = [UIScreen mainScreen].scale;
 
 ## **Overlapping Views in OSX**
 Research indicates that to solve the overlapping sibling View problem in OSX one needs to look into:   
