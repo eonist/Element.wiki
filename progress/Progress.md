@@ -28,7 +28,7 @@ var inner:Bool = true/*if this is true the inner shadow scheme is employed to th
 - the problem with gradient and shadow, discussion here: [here](http://stackoverflow.com/questions/2577622/how-to-draw-a-drop-shadow-and-gradient-with-quartz2d) And [here](http://stackoverflow.com/questions/3160220/draw-a-rounded-uiview-with-gradient-and-drop-shadow) 
 
 - [x] Complete your "wide-net-research" into "inner/inset shadow" in quartz
-- [s] take a look at your quartz research paper again, you have some shadow stuff there
+- [x] take a look at your quartz research paper again, you have some shadow stuff there
 - [ ] investigate if you can make the shadow stuff a .filter of your graphic or graphics class, so that adding shadow becomes trivial.
 - [ ] make sure the inner shadow works with a gradient drawing as well, not just solid colors
 
