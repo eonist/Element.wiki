@@ -50,6 +50,19 @@ NSGraphicsContext.restoreGraphicsState()
 
 ```
 
+An example that adds outer shadow to the entire layer (with customshadow path)
+```swift
+UIColor *color = [UIColor grayColor];
+CGColorRef gray = color.CGColor;
+self.layer.shadowColor = gray;
+self.layer.shadowOffset = CGSizeMake(0, 0);
+self.layer.shadowRadius = 2;
+self.layer.shadowOpacity = 1;
+self.layer.borderColor = red;
+self.layer.shadowPath = [UIBezierPath bezierPathWithRect:self.bounds].CGPath;
+self.layer.masksToBounds = NO;
+```
+
 NOTE:
 Imporving performance when using shadow: You can improve performance by using rasterization (which creates a cached bitmap of a CALayer). layer.shouldRasterize = YES; layer.rasterizationScale = [UIScreen mainScreen].scale;
 
