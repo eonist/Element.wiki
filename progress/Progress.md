@@ -20,7 +20,7 @@ var quality:CGFloat = 2/*this could be implemented in the future and would work 
 var inner:Bool = true/*if this is true the inner shadow scheme is employed to the cgcontext*/
 ```
 
-This is gold and the solution, inset shadow in quartz tutorial, inspired by PaintCode: [here](http://blog.helftone.com/demystifying-inner-shadows-in-quartz/)   
+Inset shadow in quartz tutorial, (from PaintCode): [here](http://blog.helftone.com/demystifying-inner-shadows-in-quartz/)   
 
 This is a long discussion into inner shadows in quartz, the approach is a little different: [here](http://stackoverflow.com/questions/4431292/inner-shadow-effect-on-uiview-layer) 
 
@@ -28,10 +28,10 @@ This is a long discussion into inner shadows in quartz, the approach is a little
 
 the problem with gradient and shadow, discussion here: [here](http://stackoverflow.com/questions/2577622/how-to-draw-a-drop-shadow-and-gradient-with-quartz2d) And [here](http://stackoverflow.com/questions/3160220/draw-a-rounded-uiview-with-gradient-and-drop-shadow) 
 
-- [ ] Complete your "wide-net-research" into "inner/inset shadow" in quartz
-- [ ] take a look at your quartz research paper again, you have some shadow stuff there
+- [x] Complete your "wide-net-research" into "inner/inset shadow" in quartz
+- [s] take a look at your quartz research paper again, you have some shadow stuff there
 - [ ] investigate if you can make the shadow stuff a .filter of your graphic or graphics class, so that adding shadow becomes trivial.
-- [ ] make sure the inner shadow works with a gradient drawing aswell, not just solid colors
+- [ ] make sure the inner shadow works with a gradient drawing as well, not just solid colors
 
 **Example exported from PaintCode:**
 ```swift
@@ -120,6 +120,9 @@ The overlapping mouseover problem can be solved by not passing on the mouseover 
 
 **NOTE:**
 If the children are clipped by their own frame, this poses a problem if you want to add a dropshadow to them. As dropshadows usually are outside the bounds of a child view frame. 
+
+**NOTE:**
+Note that if you want to draw shadowed **text**  that is both stroked and filled, you may need to use transparency layers to achieve the effect you most likely will want. See “Drawing with Transparency Layers (Pan- ther)” (page 522) for a discussion of transparency layers and shadows.
 
 ## **Casting Array<Any> to Array<String>**
 
