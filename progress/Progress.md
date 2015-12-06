@@ -10,35 +10,30 @@ InsetShadow{
 In swift this is then translated to:  
 ```swift
 var distance:CGFloat = 0/*the distance a shadow casts itself*/
-var angle:CGFloat = 0/*angle is used instead of as I think its more intuitiv than figuring out inverse y values etc*/
+var angle:CGFloat = 0/*angle is used instead of as I think its more intuitive than figuring out inverse y values etc*/
 var color:UInt = 0x000000/*the color of the shadow*/
 var alpha:CGFloat = 0.4/*the opacity of the shadow*/
 var blurX:CGFloat = 4/*the max value of blurX and BlurY will be used as a single blur value*/
 var blurY:CGFloat = 4/*Same as blurY*/
-var strength:CGFloat = 1/*This could be implimented in the future by adding many drop shadows on top of eachother*/
+var strength:CGFloat = 1/*This could be implemented in the future by adding many drop shadows on top of eachother*/
 var quality:CGFloat = 2/*this could be implemented in the future and would work by 2x size resized to 1x etc*/
 var inner:Bool = true/*if this is true the inner shadow scheme is employed to the cgcontext*/
 ```
 
-This is gold and the solution, inspired by PaintCode:  
-[inset shadow in quartz tutorial](http://blog.helftone.com/demystifying-inner-shadows-in-quartz/)   
+This is gold and the solution, inset shadow in quartz tutorial, inspired by PaintCode: [here](http://blog.helftone.com/demystifying-inner-shadows-in-quartz/)   
 
-This is a long discussion into inner shadows in quartz, the approach is a little different:   [here](http://stackoverflow.com/questions/4431292/inner-shadow-effect-on-uiview-layer) 
+This is a long discussion into inner shadows in quartz, the approach is a little different: [here](http://stackoverflow.com/questions/4431292/inner-shadow-effect-on-uiview-layer) 
 
-2 shadows in one path:  
-[here](http://stackoverflow.com/questions/8170678/ios-core-graphics-draw-only-shadows-of-a-cgpath) 
+2 shadows in one path: [here](http://stackoverflow.com/questions/8170678/ios-core-graphics-draw-only-shadows-of-a-cgpath) 
 
-the problem with gradient and shadow, discussion here:  
-[here](http://stackoverflow.com/questions/2577622/how-to-draw-a-drop-shadow-and-gradient-with-quartz2d)   
-And  
-[here](http://stackoverflow.com/questions/3160220/draw-a-rounded-uiview-with-gradient-and-drop-shadow) 
+the problem with gradient and shadow, discussion here: [here](http://stackoverflow.com/questions/2577622/how-to-draw-a-drop-shadow-and-gradient-with-quartz2d) And [here](http://stackoverflow.com/questions/3160220/draw-a-rounded-uiview-with-gradient-and-drop-shadow) 
 
 - [ ] Complete your "wide-net-research" into "inner/inset shadow" in quartz
 - [ ] take a look at your quartz research paper again, you have some shadow stuff there
 - [ ] investigate if you can make the shadow stuff a .filter of your graphic or graphics class, so that adding shadow becomes trivial.
 - [ ] make sure the inner shadow works with a gradient drawing aswell, not just solid colors
 
-Example exported from PaintCode:
+**Example exported from PaintCode:**
 ```swift
 //// General Declarations
 let context = NSGraphicsContext.currentContext()!.CGContext
@@ -80,7 +75,7 @@ NSGraphicsContext.restoreGraphicsState()
 
 ```
 
-An example that adds outer shadow to the entire layer (with customshadow path)
+**An example that adds outer shadow to the entire layer** (with customshadow path)
 ```swift
 UIColor *color = [UIColor grayColor];
 CGColorRef gray = color.CGColor;
@@ -93,8 +88,8 @@ self.layer.shadowPath = [UIBezierPath bezierPathWithRect:self.bounds].CGPath;
 self.layer.masksToBounds = NO;
 ```
 
-NOTE:
-Imporving performance when using shadow: You can improve performance by using rasterization (which creates a cached bitmap of a CALayer). layer.shouldRasterize = YES; layer.rasterizationScale = [UIScreen mainScreen].scale;
+**NOTE:**
+Improving performance when using shadow: You can improve performance by using rasterization (which creates a cached bitmap of a CALayer). layer.shouldRasterize = YES; layer.rasterizationScale = [UIScreen mainScreen].scale;
 
 ## **Overlapping Views in OSX**
 Research indicates that to solve the overlapping sibling View problem in OSX one needs to look into:   
