@@ -12,7 +12,7 @@ InsetShadow{
 In swift this is then translated to:  
 ```swift
 var distance:CGFloat = 0/*the distance a shadow casts itself*/
-var angle:CGFloat = 0/*angle is used instead of as I think its more intuitive than figuring out inverse y values etc*/
+var angle:CGFloat = 0/*angle in degrees (-360 to 360) is used instead of as I think its more intuitive than figuring out inverse y values etc*/
 var color:UInt = 0x000000/*the color of the shadow*/
 var alpha:CGFloat = 0.4/*the opacity of the shadow*/
 var blurX:CGFloat = 4/*the max value of blurX and BlurY will be used as a single blur value*/
