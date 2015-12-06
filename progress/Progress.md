@@ -1,7 +1,13 @@
 ## **Inset/Inner Dropshadow in quartz**
 This is gold and the solution, inspired by PaintCode: [inset shadow in quartz tutorial](http://blog.helftone.com/demystifying-inner-shadows-in-quartz/)   
 
-This is a long discussion into inner shadows in quartz, the appoche is a little different: http://stackoverflow.com/questions/4431292/inner-shadow-effect-on-uiview-layer
+This is a long discussion into inner shadows in quartz, the approach is a little different:   http://stackoverflow.com/questions/4431292/inner-shadow-effect-on-uiview-layer
+
+2 shadows in one path:  
+http://stackoverflow.com/questions/8170678/ios-core-graphics-draw-only-shadows-of-a-cgpath
+
+the problem with gradient and shadow, discussion here:  
+http://stackoverflow.com/questions/2577622/how-to-draw-a-drop-shadow-and-gradient-with-quartz2d
 
 - [ ] Complete your "wide-net-research" into "inner/inset shadow" in quartz
 - [ ] take a look at your quartz research paper again, you have some shadow stuff there
