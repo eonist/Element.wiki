@@ -6,6 +6,9 @@
 - Neon UI framework: [here](https://github.com/mamaral/Neon)   
 - TWUI by twitter : [here](https://github.com/twitter/twui)   
 - Chameleon by IconFactory: [here](http://chameleonproject.org)   
-- Snapkit w/masonry and Fuse should be mentioned
+- Snapkit w/masonry 
 - Paint code app (doesnt have line gradient! so its not a good solution for design)
 - pluralsight - Qt Quick Fundamentals (check it out, great for inspiration)
+
+**Honarable mentions:**
+- fusetools (ios,android)
