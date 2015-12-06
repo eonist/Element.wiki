@@ -20,13 +20,10 @@ var quality:CGFloat = 2/*this could be implemented in the future and would work 
 var inner:Bool = true/*if this is true the inner shadow scheme is employed to the cgcontext*/
 ```
 
-Inset shadow in quartz tutorial, (from PaintCode): [here](http://blog.helftone.com/demystifying-inner-shadows-in-quartz/)   
-
-This is a long discussion into inner shadows in quartz, the approach is a little different: [here](http://stackoverflow.com/questions/4431292/inner-shadow-effect-on-uiview-layer) 
-
-2 shadows in one path: [here](http://stackoverflow.com/questions/8170678/ios-core-graphics-draw-only-shadows-of-a-cgpath) 
-
-the problem with gradient and shadow, discussion here: [here](http://stackoverflow.com/questions/2577622/how-to-draw-a-drop-shadow-and-gradient-with-quartz2d) And [here](http://stackoverflow.com/questions/3160220/draw-a-rounded-uiview-with-gradient-and-drop-shadow) 
+- Inset shadow in quartz tutorial, (from PaintCode): [here](http://blog.helftone.com/demystifying-inner-shadows-in-quartz/)   
+- This is a long discussion into inner shadows in quartz, the approach is a little different: [here](http://stackoverflow.com/questions/4431292/inner-shadow-effect-on-uiview-layer) 
+- 2 shadows in one path: [here](http://stackoverflow.com/questions/8170678/ios-core-graphics-draw-only-shadows-of-a-cgpath) 
+- the problem with gradient and shadow, discussion here: [here](http://stackoverflow.com/questions/2577622/how-to-draw-a-drop-shadow-and-gradient-with-quartz2d) And [here](http://stackoverflow.com/questions/3160220/draw-a-rounded-uiview-with-gradient-and-drop-shadow) 
 
 - [x] Complete your "wide-net-research" into "inner/inset shadow" in quartz
 - [s] take a look at your quartz research paper again, you have some shadow stuff there
