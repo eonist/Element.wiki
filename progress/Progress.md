@@ -90,6 +90,10 @@ self.layer.masksToBounds = NO;
 **NOTE:**
 Improving performance when using shadow: You can improve performance by using rasterization (which creates a cached bitmap of a CALayer). layer.shouldRasterize = YES; layer.rasterizationScale = [UIScreen mainScreen].scale;
 
+**NOTE:**
+Note that if you want to draw shadowed **text**  that is both stroked and filled, you may need to use transparency layers to achieve the effect you most likely will want. See “Drawing with Transparency Layers (Pan- ther)” (page 522) for a discussion of transparency layers and shadows.
+
+
 ## **Overlapping Views in OSX**
 Research indicates that to solve the overlapping sibling View problem in OSX one needs to look into:   
 
@@ -119,9 +123,6 @@ The overlapping mouseover problem can be solved by not passing on the mouseover 
 
 **NOTE:**
 If the children are clipped by their own frame, this poses a problem if you want to add a dropshadow to them. As dropshadows usually are outside the bounds of a child view frame. 
-
-**NOTE:**
-Note that if you want to draw shadowed **text**  that is both stroked and filled, you may need to use transparency layers to achieve the effect you most likely will want. See “Drawing with Transparency Layers (Pan- ther)” (page 522) for a discussion of transparency layers and shadows.
 
 ## **Casting Array<Any> to Array<String>**
 
