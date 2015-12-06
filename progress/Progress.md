@@ -1,6 +1,6 @@
 ## **Inset/Inner Drop-shadow in quartz**
 
-<img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-06 at 07.51.59.png">
+<img width="243" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-06 at 07.51.59.png">
 
 Lets first define what the drop-shadow css code should look like:  
 
