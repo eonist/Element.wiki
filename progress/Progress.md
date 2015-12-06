@@ -1,7 +1,27 @@
-## **Inset/Inner Dropshadow in quartz**
+## **Inset/Inner Drop-shadow in quartz**
 
-Lets first define what the dropshadow css code should look like:  
-This is gold and the solution, inspired by PaintCode: [inset shadow in quartz tutorial](http://blog.helftone.com/demystifying-inner-shadows-in-quartz/)   
+Lets first define what the drop-shadow css code should look like:  
+
+```css
+InsetShadow{
+	drop-shadow:drop-shadow(0px 0 #000000 0.4 4 4 1 2 true);/*Used for TabBar*/
+}
+```
+In swift this is then translated to:  
+```swift
+var distance:CGFloat = 0/*the distance a shadow casts itself*/
+var angle:CGFloat = 0/*angle is used instead of as I think its more intuitiv than figuring out inverse y values etc*/
+var color:UInt = 0x000000/*the color of the shadow*/
+var alpha:CGFloat = 0.4/*the opacity of the shadow*/
+var blurX:CGFloat = 4/*the max value of blurX and BlurY will be used as a single blur value*/
+var blurY:CGFloat = 4/*Same as blurY*/
+var strength:CGFloat = 1/*This could be implimented in the future by adding many drop shadows on top of eachother*/
+var quality:CGFloat = 2/*this could be implemented in the future and would work by 2x size resized to 1x etc*/
+var inner:Bool = true/*if this is true the inner shadow scheme is employed to the cgcontext*/
+```
+
+This is gold and the solution, inspired by PaintCode:  
+[inset shadow in quartz tutorial](http://blog.helftone.com/demystifying-inner-shadows-in-quartz/)   
 
 This is a long discussion into inner shadows in quartz, the approach is a little different:   http://stackoverflow.com/questions/4431292/inner-shadow-effect-on-uiview-layer
 
