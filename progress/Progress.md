@@ -14,6 +14,14 @@ print(ciColor.alpha)//1.0 /*or use nsColor.alphaComponent*/
 
 <img width="243" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-06 at 07.51.59.png">
 
+
+- [x] Complete your "wide-net-research" into "inner/inset shadow" in quartz
+- [x] take a look at your quartz research paper again, you have some shadow stuff there
+- [ ] investigate if you can make the shadow stuff a .filter of your graphic or graphics class, so that adding shadow becomes trivial.
+- [ ] make sure the inner shadow works with a gradient drawing as well, not just solid colors
+- [ ] Investigate the idea that using stroke instead of the current blend scheme, one can achieve the same result.
+
+
 Lets first define what the drop-shadow css code should look like:  
 
 ```css
@@ -39,16 +47,10 @@ var inner:Bool = true/*if this is true the inner shadow scheme is employed to th
 - 2 shadows in one path: [here](http://stackoverflow.com/questions/8170678/ios-core-graphics-draw-only-shadows-of-a-cgpath)
 - the problem with gradient and shadow, discussion here: [here](http://stackoverflow.com/questions/2577622/how-to-draw-a-drop-shadow-and-gradient-with-quartz2d) And [here](http://stackoverflow.com/questions/3160220/draw-a-rounded-uiview-with-gradient-and-drop-shadow) 
 
-- [x] Complete your "wide-net-research" into "inner/inset shadow" in quartz
-- [x] take a look at your quartz research paper again, you have some shadow stuff there
-- [ ] investigate if you can make the shadow stuff a .filter of your graphic or graphics class, so that adding shadow becomes trivial.
-- [ ] make sure the inner shadow works with a gradient drawing as well, not just solid colors
-- [ ] Investigate the idea that using stroke instead of the current blend scheme, one can achive the same result.
 **Example exported from PaintCode:**
 ```swift
 //// General Declarations
 let context = NSGraphicsContext.currentContext()!.CGContext
-
 
 //// Shadow Declarations
 let shadow = NSShadow()
