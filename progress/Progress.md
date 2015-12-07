@@ -85,7 +85,8 @@ print(ciColor.alpha)//1.0 /*or use nsColor.alphaComponent*/
 5. addPathToContext
 6. stroke
 
-NOTE: the common denominator of the shadowmodes above is the addPathToContext and its subsequent call to fill and stroke. 
+**NOTE:**  
+The common denominator of the different shadow-modes above is the addPathToContext and its subsequent call to fill and stroke. To support shadow, what you do is that you seperate the stroke related cases from the main switch method in draw() and the fill related cases. Add an if clause that calles the Utiliterian shadow methods that will handle the applying of the shadow. Then you refactor down to the simplest and most intutive worflow. Simple and elegant.
 
 Example of shape with color fill and color stroke with inset shadow applied to the shape as a whole:
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-07 at 18.04.32.png">
