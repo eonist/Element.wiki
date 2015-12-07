@@ -1,4 +1,34 @@
-## Extracting RGBA values from NSColor:
+## NSBezierPath vs CGPath
+
+Seems simpler than its CGPath brethren, however I currently have the impression that CGPath has more support in quartz. For instance the case of gradient line uses heavly CGPath and at the current time of writing its unsure if Gradient Stroke can even be done with NSBezier. Keep it in mind though.
+
+Example of the NSBezierPath simplicity:
+```swift
+//// Color Declarations
+let color = NSColor(calibratedRed: 0, green: 1, blue: 0.478, alpha: 1)
+
+//// Shadow Declarations
+let shadow = NSShadow()
+shadow.shadowColor = NSColor.blackColor()
+shadow.shadowOffset = NSMakeSize(3.1, -3.1)
+shadow.shadowBlurRadius = 5
+
+//// Rectangle Drawing
+let rectanglePath = NSBezierPath(rect: NSMakeRect(81, 35, 51, 54))
+NSGraphicsContext.saveGraphicsState()
+shadow.set()
+color.setFill()
+rectanglePath.fill()
+NSGraphicsContext.restoreGraphicsState()
+
+NSColor.redColor().setStroke()
+rectanglePath.lineWidth = 6
+rectanglePath.stroke()
+
+```
+
+
+## **Extracting RGBA values from NSColor:**
 
 ```swift
 let nsColor:NSColor = NSColor.redColor()
@@ -25,7 +55,10 @@ print(ciColor.alpha)//1.0 /*or use nsColor.alphaComponent*/
   - [ ] Make a simple test where you stroke a path and add a shadow to it, take it from there and do the clipping and adding of a filled shape etc later, then make a process out of it similar to the one you have now
 - [x] make support for many shapes (trenasperancy layer i presume)
 - [x] Do a test where you both stroke and fill a shape and then add an inset dropshadow ot that result
-  - [ ] The stroke needs to be applied after the inset dropshadow was applied, or else the dropshadow will over-shadow the stroke, so to speak. the implication of this is that one can not use the strokeFill call, but needs to sandwich the dropshadow inbetween a call to fill and then again a call to stroke. This is consistent with how quartz probably does this anyway so no optimization is lost. 
+  - [ ] The stroke needs to be applied after the inset dropshadow was applied, or else the dropshadow will over-shadow the stroke, so to speak. the implication of this is that one can not use the strokeFill call, but needs to sandwich the dropshadow in between a call to fill and then again a call to stroke. This is consistent with how quartz probably does this anyway so no optimization is lost. 
+- [ ] Write a action diagram of how inset-shadow vs shadow vs no shadow should sandwich the fill and stroke
+Example of shape with color fill and color stroke with inset shadow applied to the shape as a whole:
+<img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-07 at 18.04.32.png">
 
 Example of many shapes using the same inset shadow scheme:
 <img width="262" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-07 at 15.36.53.png">
