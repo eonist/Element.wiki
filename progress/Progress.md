@@ -25,7 +25,7 @@ print(ciColor.alpha)//1.0 /*or use nsColor.alphaComponent*/
   - [ ] Make a simple test where you stroke a path and add a shadow to it, take it from there and do the clipping and adding of a filled shape etc later, then make a process out of it similar to the one you have now
 - [x] make support for many shapes (trenasperancy layer i presume)
 - [x] Do a test where you both stroke and fill a shape and then add an inset dropshadow ot that result
-  - [ ] The stroke needs to be applied after the inset dropshadow was applied, or else the dropshadow will over-shadow the stroke, so to speak.
+  - [ ] The stroke needs to be applied after the inset dropshadow was applied, or else the dropshadow will over-shadow the stroke, so to speak. the implication of this is that one can not use the strokeFill call, but needs to sandwich the dropshadow inbetween a call to fill and then again a call to stroke. This is consistent with how quartz probably does this anyway so no optimization is lost. 
 
 Example of many shapes using the same inset shadow scheme:
 <img width="262" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-07 at 15.36.53.png">
