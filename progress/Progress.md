@@ -1,6 +1,6 @@
 ## NSBezierPath vs CGPath
 
-Seems simpler than its CGPath brethren, however I currently have the impression that CGPath has more support in quartz. For instance the case of gradient line uses heavly CGPath and at the current time of writing its unsure if Gradient Stroke can even be done with NSBezier. Keep it in mind though.
+Seems simpler than its CGPath brethren, however I currently have the impression that CGPath has more support in quartz. For instance the case of gradient line uses heavly CGPath and at the current time of writing its unsure if Gradient Stroke can even be done with NSBezier. Keep it in mind though. One benefit of usingNSBezierCurve would be that it avoids adding the path to context multiple times when stroking and filling individually. Although quartx may do this anyway behind the scene. 
 
 Example of the NSBezierPath simplicity:
 ```swift
@@ -57,6 +57,35 @@ print(ciColor.alpha)//1.0 /*or use nsColor.alphaComponent*/
 - [x] Do a test where you both stroke and fill a shape and then add an inset dropshadow ot that result
   - [ ] The stroke needs to be applied after the inset dropshadow was applied, or else the dropshadow will over-shadow the stroke, so to speak. the implication of this is that one can not use the strokeFill call, but needs to sandwich the dropshadow in between a call to fill and then again a call to stroke. This is consistent with how quartz probably does this anyway so no optimization is lost. 
 - [ ] Write a action diagram of how inset-shadow vs shadow vs no shadow should sandwich the fill and stroke
+
+**Action diagram of the various shadow modes:**
+
+**No shadow** (we could do .FillStroke here but for consistency, and simplicty of the code structure we dont)
+1. addPathToContext
+2. fill
+3. addPathToContext
+4. stroke
+
+**Inset-shadow** (only the fill should receive the inset shadow)
+1. addPathToContext
+2. fill
+3. addPathToContext
+4. initClipping
+5. SetShadow
+6. SetBlendMode (makes the shadow look like an inset shadow)
+7. endClipping
+8. addPathToContext
+9. stroke (the stroke should be over the fill and the inset shadow applied to the fill)
+
+**Drop-shadow** (only the fill should cast the drop-shadow, the stroke should hover above the fill and not cast a shadow)
+1. addPathToContext
+2. SetShadow
+3. Fill
+4. endGraphicState (ends the dropshadow casting)
+5. addPathToContext
+6. stroke
+
+
 Example of shape with color fill and color stroke with inset shadow applied to the shape as a whole:
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-07 at 18.04.32.png">
 
