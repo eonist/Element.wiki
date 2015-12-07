@@ -21,7 +21,9 @@ print(ciColor.alpha)//1.0 /*or use nsColor.alphaComponent*/
 - [ ] make sure the inner shadow works with a gradient drawing as well, not just solid colors
 - [ ] Investigate the idea that using stroke instead of the current blend scheme, one can achieve the same result.
   - [ ] The idea being that you can just create the shadow on a stroked path with the color set to clear on the stroke, then clip the shadow to the path
-- [ ] make support for many shapes (trenasperancy layer i presume)
+- [x] make support for many shapes (trenasperancy layer i presume)
+
+<img width="262" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-07 at 15.36.53.png">
 
 Lets first define what the drop-shadow css code should look like:  
 
