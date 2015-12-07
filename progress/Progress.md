@@ -43,7 +43,7 @@ var inner:Bool = true/*if this is true the inner shadow scheme is employed to th
 - [x] take a look at your quartz research paper again, you have some shadow stuff there
 - [ ] investigate if you can make the shadow stuff a .filter of your graphic or graphics class, so that adding shadow becomes trivial.
 - [ ] make sure the inner shadow works with a gradient drawing as well, not just solid colors
-
+- [ ] Investigate the idea that using stroke instead of the current blend scheme, one can achive the same result.
 **Example exported from PaintCode:**
 ```swift
 //// General Declarations
