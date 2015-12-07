@@ -15,7 +15,6 @@
 * [[Data Structure research]]
 * [[Class Name research]]
 * [[Events]]
-* [[Software patents copyright.md]]
 
 **Info**
 
