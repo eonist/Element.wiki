@@ -24,7 +24,8 @@ print(ciColor.alpha)//1.0 /*or use nsColor.alphaComponent*/
   - [ ] This is important because you may want to add blend modes to the graphics as a whole. And then this will interfere with thatdefines
   - [ ] Make a simple test where you stroke a path and add a shadow to it, take it from there and do the clipping and adding of a filled shape etc later, then make a process out of it similar to the one you have now
 - [x] make support for many shapes (trenasperancy layer i presume)
-- [ ] Do a test where you both stroke and fill a shape and then add an inset dropshadow ot that result
+- [x] Do a test where you both stroke and fill a shape and then add an inset dropshadow ot that result
+  - [ ] The stroke needs to be applied after the inset dropshadow was applied, or else the dropshadow will over-shadow the stroke, so to speak.
 
 Example of many shapes using the same inset shadow scheme:
 <img width="262" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-07 at 15.36.53.png">
