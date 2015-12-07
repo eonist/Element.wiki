@@ -1,60 +1,5 @@
 ## **A research paper concerning software patents**
 
-Some books with algorithms try to patent their examples. find stackoverflow discussion on this, this often leads the devloper to obfucate the algo inorder to not get bothered by the auther etc. 
-
-
-These patents are typically characterized as business method patents, and today these types of broad patents are difficult, if not impossible to obtain. 
-Source: http://www.ipwatchdog.com/2015/09/26/software-patents-and-murphys-law-uncertainty-is-where-patentability-resides-2/id=62027/
-
-The aftermath after Bilski  v. Kappos  and Alice v. CLS Bank.:
-Once upon a time this was how many software and business method patents were written, many by attorneys and agents who did not specialize in software or computers. This type of vague patent description will not lead to a patent eligible invention after the Supreme Court’s decisions in  Bilski v. Kappos and Alice v. CLS Bank. 
-
-Alice v. CLS Bank.
-http://www.supremecourt.gov/opinions/13pdf/13-298_7lh8.pdf
-
-Bilski v. Kappos
-http://www.supremecourt.gov/opinions/09pdf/08-964.pdf
-
-
-
-- Since the Supreme Court decided Bilski, the machine-or-transformation test has become the de facto test for patent eligibility; a safe harbor. If you satisfy the machine-or-transformation test then you have a patentable invention.  Failure to satisfy the machine-or-transformation test and you may have a patentable invention, but there is not yet an example of a computer related process that failed the machine-or transformation test and was found to be patentable. Given this reality let’s focus on the machine-prong of the test, which asks whether the claimed process is tied to a particular machine or apparatus.
-
-http://www.ipwatchdog.com/2015/08/05/lifting-the-fog-on-software-patents-eliminate-that-meaningless-term/id=60312/
-
-
-**The hardware with software dilemma:**
-The only part of a Specification: A driverless car patent should be thought of as an auto industry patent, but not as a software patent even though the patent application might contain lots and lots of innovative software descriptions in the Specification. The famous Artificial Retina patent is a medical device patent that contains some standard (obvious) software to analyze video frames from a camera so that those images can be transferred to the brain. So although that software is mentioned in the Specification, that software was not the inventive part of invention and was not described in any detail in the disclosure of the Artificial Retina invention. If one examines Robotic inventions most, if not all recent robotic inventions, have a software component in the Specifications. But that is no reason to call a robotic patent a software patent.
-
-
-The author went on to add that federal trial courts have rejected software patents in nine cases and the U.S. Court of Appeals for the Federal Circuit rejected software patents in three others. The author then states that “Justice Clarence Thomas who wrote June’s high-court opinion, said that for a software patent to be valid, it must describe more than an old idea simply applied to a computer”.
-Over the years the patent office categorized patents into various classes and sub-classes. Currently the US Patent office classifies patents using the Cooperative Patent Classification (CPC) which was jointly developed by the European Patent Office and the USPTO. Software has never been classified in the 474 classes of patents and over 160,000 sub-classes. (sitation or source needed here) But software can be a very important part, or all, of a Specification in a patent application. Conversely, the software described in the patent application may be very obvious and not be the inventive part of the Specification. Let’s look at the two possibilities….
-
-- [ ] Write about why opensourcing your work is smart. So that in the future you have a timeline so that if someone in a few yeras gets a software patent then you can fight this patent by showing evidence that this piece of software was invented before and is now obviouse and cant be patented. 
-
-
-Tradmark doesnt protekt an idea in the same way that everyone has the right to write a horror novel about an abondened winter hotell. but noone can kopy stephen kings the shiing word for word. (link to monkies writing on a typewriter idea here)
-
-
-- Change is happening now. The 2008 ruling of the appeals court of the US Federal Circuit on the case in re Bilski narrowed the scope of what is patentable. Some experts even question if software patents are still valid at all in the US. ESP, under the direction of Ben Klemens, played a key role in this case. See our resources for lawyers page for details.
-
-
-
-
-
-- How can a complaintif sue a software if the software is invisible to the complaintif
-
-
-
-
-- Worse, he then suggests giving more resources to the patent office and giving it the additional power to hear patent infringement cases. The patent office has a financial interest in granting as many patents as possible, so increasing their resources would probably result in an increase in patents granted. Giving the patent office the competence to hear infringement cases would mean that disputed patents would be reviewed by the same biased organisation that granted them in the first place. This would be disastrous. (link needed?)
-
-
-https://en.m.wikipedia.org/wiki/Software_patent_debate
-
-EU court advisors: owning software ideas detrimental to progress
-There are no patents involved in the SAS Institute v. World Programing Ltd case, but there’s a very interesting statement from the European Court of Justice’s legal advisors, the Advocates-General:
-
-
 **Software is math**    
 A program is the transcription of an algorithm in a programming language, and being every (Turing-complete) programming language equivalent to Church's lambda calculus by virtue of the Church-Turing thesis, a program is thus the transcription of a mathematical function. Since math is not patentable, neither is software.[6
 
@@ -89,11 +34,65 @@ A patent must publicly disclose the invention. This could educate the public by 
 
 
 
-
 **The locked box problem.** 
-you cannot prove something you cannot see. 
+you cannot prove something you cannot see. Software is invisible. Only the business process is visible.
 
-apples ui trashcan victory:
+
+**The aftermath after Bilski  v. Kappos  and Alice v. CLS Bank.:**
+Once upon a time this was how many software and business method patents were written, many by attorneys and agents who did not specialize in software or computers. This type of vague patent description will not lead to a patent eligible invention after the Supreme Court’s decisions in  Bilski v. Kappos and Alice v. CLS Bank. 
+
+Alice v. CLS Bank.
+http://www.supremecourt.gov/opinions/13pdf/13-298_7lh8.pdf
+
+Bilski v. Kappos
+http://www.supremecourt.gov/opinions/09pdf/08-964.pdf
+
+
+- Since the Supreme Court decided Bilski, the machine-or-transformation test has become the de facto test for patent eligibility; a safe harbor. If you satisfy the machine-or-transformation test then you have a patentable invention.  Failure to satisfy the machine-or-transformation test and you may have a patentable invention, but there is not yet an example of a computer related process that failed the machine-or transformation test and was found to be patentable. Given this reality let’s focus on the machine-prong of the test, which asks whether the claimed process is tied to a particular machine or apparatus.
+
+http://www.ipwatchdog.com/2015/08/05/lifting-the-fog-on-software-patents-eliminate-that-meaningless-term/id=60312/
+
+These patents are typically characterized as business method patents, and today these types of broad patents are difficult, if not impossible to obtain. 
+Source: http://www.ipwatchdog.com/2015/09/26/software-patents-and-murphys-law-uncertainty-is-where-patentability-resides-2/id=62027/
+
+
+
+**The hardware with software dilemma:**
+The only part of a Specification: A driverless car patent should be thought of as an auto industry patent, but not as a software patent even though the patent application might contain lots and lots of innovative software descriptions in the Specification. The famous Artificial Retina patent is a medical device patent that contains some standard (obvious) software to analyze video frames from a camera so that those images can be transferred to the brain. So although that software is mentioned in the Specification, that software was not the inventive part of invention and was not described in any detail in the disclosure of the Artificial Retina invention. If one examines Robotic inventions most, if not all recent robotic inventions, have a software component in the Specifications. But that is no reason to call a robotic patent a software patent.
+
+**Software has never been classified in the 474 classes of patents and over 160,000 sub-classes.**
+The author went on to add that federal trial courts have rejected software patents in nine cases and the U.S. Court of Appeals for the Federal Circuit rejected software patents in three others. The author then states that “Justice Clarence Thomas who wrote June’s high-court opinion, said that for a software patent to be valid, it must describe more than an old idea simply applied to a computer”.
+Over the years the patent office categorized patents into various classes and sub-classes. Currently the US Patent office classifies patents using the Cooperative Patent Classification (CPC) which was jointly developed by the European Patent Office and the USPTO. Software has never been classified in the 474 classes of patents and over 160,000 sub-classes. (sitation or source needed here) But software can be a very important part, or all, of a Specification in a patent application. Conversely, the software described in the patent application may be very obvious and not be the inventive part of the Specification. Let’s look at the two possibilities….
+
+- [ ] Write about why opensourcing your work is smart. So that in the future you have a timeline so that if someone in a few yeras gets a software patent then you can fight this patent by showing evidence that this piece of software was invented before and is now obviouse and cant be patented. 
+
+
+Trademark doesn't protect an idea in the same way that everyone has the right to write a horror novel about an abandoned winter hotel. but no one can copy Stephen kings the shining word for word. (link to monkeys writing on a typewriter idea here)
+
+
+- Change is happening now. The 2008 ruling of the appeals court of the US Federal Circuit on the case in re Bilski narrowed the scope of what is patentable. Some experts even question if software patents are still valid at all in the US. ESP, under the direction of Ben Klemens, played a key role in this case. See our resources for lawyers page for details.
+
+
+
+
+
+- How can a complain-tif sue a software if the software is invisible to the complain-tif
+
+
+
+
+- Worse, he then suggests giving more resources to the patent office and giving it the additional power to hear patent infringement cases. The patent office has a financial interest in granting as many patents as possible, so increasing their resources would probably result in an increase in patents granted. Giving the patent office the competence to hear infringement cases would mean that disputed patents would be reviewed by the same biased organisation that granted them in the first place. This would be disastrous. (link needed?)
+
+
+https://en.m.wikipedia.org/wiki/Software_patent_debate
+
+EU court advisors: owning software ideas detrimental to progress
+There are no patents involved in the SAS Institute v. World Programing Ltd case, but there’s a very interesting statement from the European Court of Justice’s legal advisors, the Advocates-General:
+
+
+ 
+
+**apples ui trashcan victory:**
 http://stackoverflow.com/questions/248606/are-uis-copyrighted/248627#248627
 And https://en.wikipedia.org/wiki/Apple_Computer,_Inc._v._Microsoft_Corp.
 
@@ -141,3 +140,7 @@ http://www.unitary-patent.eu/content/presentation-about-unitary-patent
 - I believe this is why software patents have been so maligned, because when they simply talk of “accepting data, processing data, outputting data” the process steps lack the typical concrete explanation required in a patent applicatio
 
 - will require ingenuity or first-of-its-kind development.
+
+
+
+- [ ] Some books with algorithms try to patent their examples. find stackoverflow discussion on this, this often leads the devloper to obfucate the algo inorder to not get bothered by the auther etc. 

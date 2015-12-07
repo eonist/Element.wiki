@@ -1,12 +1,17 @@
+## Extracting RGBA values from NSColor:
+
+```swift
+let nsColor:NSColor = NSColor.redColor()
+let ciColor:CIColor = CIColor(color: nsColor)!
+print(ciColor.red)//1.0
+print(ciColor.green)//0.0
+print(ciColor.blue)//0.0
+print(ciColor.alpha)//1.0 /*or use nsColor.alphaComponent*/
+```
+
+
 ## **Inset/Inner Drop-shadow in quartz**
-- [ ] test with gradient first
-- [ ] test multiple shapes with shadow
-- [ ] investigate of you can achive the same egfect with adding insetshadow through a stroked line, blend mode isnt the best way maybe
-1. add shadow as a filter
-2. In the graphics class detect present of .filter != nil 
-3. Then similar to how you implimented gradient line, attach the begin and end of dropshadow
-4. You may need to sandwich everything inbetween tranceprancy layers, see example of this in the quartz book
-5. Refactor the code and make it sensible for future readers, this implimentation shoulfnt be too complex, you may need to add blendmode this way aswell. 
+
 <img width="243" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-06 at 07.51.59.png">
 
 Lets first define what the drop-shadow css code should look like:  
@@ -97,10 +102,6 @@ self.layer.masksToBounds = NO;
 **NOTE:**
 Improving performance when using shadow: You can improve performance by using rasterization (which creates a cached bitmap of a CALayer). layer.shouldRasterize = YES; layer.rasterizationScale = [UIScreen mainScreen].scale;
 
-**NOTE:**
-Note that if you want to draw shadowed **text**  that is both stroked and filled, you may need to use transparency layers to achieve the effect you most likely will want. See “Drawing with Transparency Layers (Pan- ther)” (page 522) for a discussion of transparency layers and shadows.
-
-
 ## **Overlapping Views in OSX**
 Research indicates that to solve the overlapping sibling View problem in OSX one needs to look into:   
 
@@ -130,6 +131,9 @@ The overlapping mouseover problem can be solved by not passing on the mouseover 
 
 **NOTE:**
 If the children are clipped by their own frame, this poses a problem if you want to add a dropshadow to them. As dropshadows usually are outside the bounds of a child view frame. 
+
+**NOTE:**
+Note that if you want to draw shadowed **text**  that is both stroked and filled, you may need to use transparency layers to achieve the effect you most likely will want. See “Drawing with Transparency Layers (Pan- ther)” (page 522) for a discussion of transparency layers and shadows.
 
 ## **Casting Array<Any> to Array<String>**
 
