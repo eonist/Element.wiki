@@ -51,7 +51,7 @@ print(ciColor.alpha)//1.0 /*or use nsColor.alphaComponent*/
 - [ ] make sure the inner shadow works with a gradient drawing as well, not just solid colors
 - [ ] Investigate the idea that using stroke instead of the current blend scheme, one can achieve the same result.
   - [ ] The idea being that you can just create the shadow on a stroked path with the color set to clear on the stroke, then clip the shadow to the path
-  - [ ] This is important because you may want to add blend modes to the graphics as a whole. And then this will interfere with thatdefines
+  - [ ] This is important because you may want to add blend modes to the graphics as a whole. And then this will interfere with that defines
   - [ ] Make a simple test where you stroke a path and add a shadow to it, take it from there and do the clipping and adding of a filled shape etc later, then make a process out of it similar to the one you have now
 - [x] make support for many shapes (trenasperancy layer i presume)
 - [x] Do a test where you both stroke and fill a shape and then add an inset dropshadow ot that result
@@ -60,7 +60,7 @@ print(ciColor.alpha)//1.0 /*or use nsColor.alphaComponent*/
 
 **Action diagram of the various shadow modes:**
 
-**No shadow** (we could do .FillStroke here but for consistency, and simplicty of the code structure we dont)
+**No shadow** (we could do .FillStroke here but for consistency, and simplicity of the code structure we dont)
 1. addPathToContext
 2. fill
 3. addPathToContext
@@ -85,6 +85,7 @@ print(ciColor.alpha)//1.0 /*or use nsColor.alphaComponent*/
 5. addPathToContext
 6. stroke
 
+NOTE: the common denominator of the shadowmodes above is the addPathToContext and its subsequent call to fill and stroke. 
 
 Example of shape with color fill and color stroke with inset shadow applied to the shape as a whole:
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-07 at 18.04.32.png">
