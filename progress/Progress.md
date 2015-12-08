@@ -260,7 +260,7 @@ func styleTesting(){
 <img width="412" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-03 at 19.15.15.png">
 
 ## **Printable Class**
-(Some call this a Describable class)  
+(Some define this a Describable class)  
 This is a great way to add context to "data container classes" as it is then easy to debug all the variables in the instance by Swift.print(instance) //prints whatver you assign in the description return clause  
 
 ```swift
@@ -273,6 +273,8 @@ class A:CustomStringConvertible{
 }
 print([A(2),A(6),A(-4)])//Output: 2,6,-4
 ```
+
+**NOTE:** You may also add this description variable to an extension for a cleaner code structure. Just remember to extend the CustomStringConvertible from the extension.
 
 ## **Equatable Protocol**
 ```swift
