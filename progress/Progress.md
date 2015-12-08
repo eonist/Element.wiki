@@ -252,6 +252,8 @@ func styleTesting(){
 <img width="412" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-03 at 19.15.15.png">
 
 ## **Printable Class**
+(Some call this a Describable class)  
+This is a great way to add context to "data container classes" as it is then easy to debug all the variables in the instance by Swift.print(instance) //prints whatver you assign in the description return clause
 ```swift
 class A:CustomStringConvertible{
     var someNumber:Int
