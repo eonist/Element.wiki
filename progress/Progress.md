@@ -487,6 +487,9 @@ cannot pass immutable value of type 'IPositional' as inout argument
 
 Then consider skipping Extension methods and stick to the implicit explicit getter and setter scheme described above. The reason you cant use extension method is because then you have to make the extension mutable etc. (This may be mitigated with the protocol :class suffix, research needed)
 
+**NOTE:**  
+I could be missing some key concept about protocol here, maybe there is some suffix that makes an protocol mutable after casting, but i havnt been able to find anything related to this on stackoverflow etc. (1-2 hours of research)
+
 ## **Drawing graphics**
 When you call needsDisplay = true, every NSView that has been added gets called from The first added to the last. The implications of this is that you shouldn't put heavy calculations within the drawRect closures. But rather setup cached variables that the graphics reads from. Also from apples docs: "Although Cocoa windows can manage a relatively large number of views (around one hundred) without suffering noticeable performance problems"
 
