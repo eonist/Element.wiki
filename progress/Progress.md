@@ -38,7 +38,15 @@ print(ciColor.green)//0.0
 print(ciColor.blue)//0.0
 print(ciColor.alpha)//1.0 /*or use nsColor.alphaComponent*/
 ```
-
+**And then we create a nifty rgba extension for nsColor**
+```swift
+/**
+ * EXAMPLE: NSColor.redColor().r//Outputs 1.0
+ */
+func rgba()->(r:CGFloat,g:CGFloat,b:CGFloat,a:CGFloat){     
+   let ciColor:CIColor = CIColor(color: self)!     return (ciColor.red,ciColor.green,ciColor.blue,ciColor.alpha)
+}
+```
 
 ## **Inset/Inner Drop-shadow in quartz**
 
