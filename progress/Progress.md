@@ -56,37 +56,39 @@ print(ciColor.alpha)//1.0 /*or use nsColor.alphaComponent*/
 - [x] make support for many shapes (trenasperancy layer i presume)
 - [x] Do a test where you both stroke and fill a shape and then add an inset dropshadow ot that result
   - [ ] The stroke needs to be applied after the inset dropshadow was applied, or else the dropshadow will over-shadow the stroke, so to speak. the implication of this is that one can not use the strokeFill call, but needs to sandwich the dropshadow in between a call to fill and then again a call to stroke. This is consistent with how quartz probably does this anyway so no optimization is lost. 
-- [ ] Write a action diagram of how inset-shadow vs shadow vs no shadow should sandwich the fill and stroke
-
+- [x] Write a action diagram of how inset-shadow vs shadow vs no shadow should sandwich the fill and stroke
+- [ ] Re-examine the code from the old element project and 
 **Action diagram of the various shadow modes:**
 
 **No shadow** (we could do .FillStroke here but for consistency, and simplicity of the code structure we dont)
-1. addPathToContext
-2. fill
-3. addPathToContext
-4. stroke
+1. addPathToContext  
+2. fill  
+3. addPathToContext  
+4. stroke  
 
 **Inset-shadow** (only the fill should receive the inset shadow)
-1. addPathToContext
-2. fill
-3. addPathToContext
-4. initClipping
-5. SetShadow
-6. SetBlendMode (makes the shadow look like an inset shadow)
-7. endClipping
-8. addPathToContext
-9. stroke (the stroke should be over the fill and the inset shadow applied to the fill)
+1. addPathToContext  
+2. fill  
+3. addPathToContext  
+4. initClipping  
+5. SetShadow  
+6. SetBlendMode (makes the shadow look like an inset shadow)  
+7. endClipping  
+8. addPathToContext  
+9. stroke (the stroke should be over the fill and the inset shadow applied to the fill)  
 
 **Drop-shadow** (only the fill should cast the drop-shadow, the stroke should hover above the fill and not cast a shadow)
-1. addPathToContext
-2. SetShadow
-3. Fill
-4. endGraphicState (ends the dropshadow casting)
-5. addPathToContext
-6. stroke
+1. addPathToContext  
+2. SetShadow  
+3. Fill  
+4. endGraphicState (ends the dropshadow casting)  
+5. addPathToContext  
+6. stroke  
 
 **NOTE:**  
-The common denominator of the different shadow-modes above is the addPathToContext and its subsequent call to fill and stroke. To support shadow, what you do is that you seperate the stroke related cases from the main switch method in draw() and the fill related cases. Add an if clause that calles the Utiliterian shadow methods that will handle the applying of the shadow. Then you refactor down to the simplest and most intutive worflow. Simple and elegant.
+The common denominator of the different shadow-modes above is the addPathToContext and its subsequent call to fill and stroke. To support shadow, what you do is that you seperate the stroke related cases from the main switch method in draw() and the fill related cases. Add an if clause that calles the Utiliterian shadow methods that will handle the applying of the shadow. Then you refactor down to the simplest and most intutive worflow. Simple and elegant. 
+
+
 
 Example of shape with color fill and color stroke with inset shadow applied to the shape as a whole:
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-07 at 18.04.32.png">
