@@ -123,6 +123,10 @@ var inner:Bool = true/*if this is true the inner shadow scheme is employed to th
 - 2 shadows in one path: [here](http://stackoverflow.com/questions/8170678/ios-core-graphics-draw-only-shadows-of-a-cgpath)
 - the problem with gradient and shadow, discussion here: [here](http://stackoverflow.com/questions/2577622/how-to-draw-a-drop-shadow-and-gradient-with-quartz2d) And [here](http://stackoverflow.com/questions/3160220/draw-a-rounded-uiview-with-gradient-and-drop-shadow) 
 
+Non-inset-shadow: (DropShadow, also called outer shadow)  
+<img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-08 at 05.35.28.png">
+
+
 **Example exported from PaintCode:**
 ```swift
 //// General Declarations
