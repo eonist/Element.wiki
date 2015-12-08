@@ -92,13 +92,13 @@ The common denominator of the different shadow-modes above is the addPathToConte
 
 
 
-Example of shape with color fill and color stroke with inset shadow applied to the shape as a whole:
+Example of shape with color fill and color stroke with inset shadow applied to the shape as a whole:  
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-07 at 18.04.32.png">
 
-Example of many shapes using the same inset shadow scheme:
+Example of many shapes using the same inset shadow scheme:  
 <img width="262" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-07 at 15.36.53.png">
 
-Lets first define what the drop-shadow css code should look like:  
+Lets first define what the drop-shadow css code should look like:   
 
 ```css
 InsetShadow{
