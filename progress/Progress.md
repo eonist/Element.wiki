@@ -434,7 +434,7 @@ test(btn)//output: works
 When you cast a class to a protocol you end up with an immutable reference, which cant be used in inout function parameters. So you can:   
 1. Use Method overloading (which can duplicate your code and make it congenitally harder to read, even if you refactor)  
 2. Not use inout (this is what you should do)  
-3. Or you can do this:  
+3. Or you can do this: (which is code smell deluxe and not recomended)  
 
 ```swift
 protocol IPositional{
@@ -456,11 +456,12 @@ var a = A()
 test(&a.positional)
 a.position//(10.0, 10.0)
 ```
-Conclusion:   
+**Conclusion:**   
 The benefit of doing it this way: Is that you can now have one "inout method" for all classes that implements IPositional 
 But I recommend going with option 2. (Not using inout) 
 
-NOTE: If you go with option 2 and you still need to change a variable in an instance, what you need to do is not use extension methods, if you use regular implicit setter methods you avoid needing to use inout: Quick example:
+**NOTE:**  
+If you go with option 2 and you still need to change a variable in an instance, what you need to do is not use extension methods, if you use regular implicit setter methods you avoid needing to use inout: Quick example:
 
 ```swift
 protocol IPositional{
@@ -479,6 +480,12 @@ var a:Any = A()/*we define a as Any to test the theory*/
 test(a as! IPositional)/*the argument now becomes its own copy and*/
 a.position//(10.0, 10.0)
 ```
+
+**NOTE:** 
+If you get this warning:  
+cannot pass immutable value of type 'IPositional' as inout argument
+
+Then consider skipping Extension methods and stick to the implicit explicit getter and setter scheme described above. The reason you cant use extension method is because then you have to make the extension mutable etc. (This may be mitigated with the protocol :class suffix, research needed)
 
 ## **Drawing graphics**
 When you call needsDisplay = true, every NSView that has been added gets called from The first added to the last. The implications of this is that you shouldn't put heavy calculations within the drawRect closures. But rather setup cached variables that the graphics reads from. Also from apples docs: "Although Cocoa windows can manage a relatively large number of views (around one hundred) without suffering noticeable performance problems"
