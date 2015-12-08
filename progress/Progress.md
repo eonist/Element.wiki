@@ -48,7 +48,7 @@ print(ciColor.alpha)//1.0 /*or use nsColor.alphaComponent*/
 - [x] Complete your "wide-net-research" into "inner/inset shadow" in quartz
 - [x] take a look at your quartz research paper again, you have some shadow stuff there
 - [ ] investigate if you can make the shadow stuff a .filter of your graphic or graphics class, so that adding shadow becomes trivial.
-  - [ ] Or simply .filters, where you could as many filter instances you wanted. Blend, DropShadow, Glow etc. 
+  - [ ] Or simply .filters, where you could as many filter instances you wanted. Blend, DropShadow, Glow,blur,reflection etc. 
   - [ ] For now just add .dropShadow to the Graphics class. 
 - [ ] make sure the inner shadow works with a gradient drawing as well, not just solid colors
 - [ ] Investigate the idea that using stroke instead of the current blend scheme, one can achieve the same result.
