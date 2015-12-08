@@ -353,6 +353,7 @@ TextButton Text{margin-top:4px;}/*This will align the text to the vertical cente
 
 ## **Protocols and variable naming**
 The solution to the problem bellow is to name your variables differently than your implicit setter:
+```swift
 protocol IPositional{
    var position:CGPoint
    setPosition(position:CGPoint)
@@ -364,6 +365,7 @@ class A{
       //this wont compile, because swift occupies the setPosition method call if your variable is in the for of: {get{} set{}}, it will work if your variable is a regular variable
    }
 }
+```
 
 Solution: rename your variable to var pos:CGPoint and the problem goes away.
 
