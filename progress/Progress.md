@@ -458,7 +458,27 @@ a.position//(10.0, 10.0)
 ```
 Conclusion:   
 The benefit of doing it this way: Is that you can now have one "inout method" for all classes that implements IPositional 
-But I recommend going with option 2. (Not using inout)
+But I recommend going with option 2. (Not using inout) 
+
+NOTE: If you go with option 2 and you still need to change a variable in an instance, what you need to do is not use extension methods, if you use regular implicit setter methods you avoid needing to use inout: Quick example:
+
+```swift
+protocol IPositional{
+    func setPosition(position:CGPoint)
+}
+class A:IPositional{
+    var position:CGPoint = CGPoint()
+    func setPosition(position:CGPoint){
+        self.position = position
+    }
+}
+func test(positional:IPositional){
+    positional.setPosition(CGPointMake(10,10))
+}
+var a:Any = A()/*we define a as Any to test the theory*/
+test(a as! IPositional)/*the argument now becomes its own copy and*/
+a.position//(10.0, 10.0)
+```
 
 ## **Drawing graphics**
 When you call needsDisplay = true, every NSView that has been added gets called from The first added to the last. The implications of this is that you shouldn't put heavy calculations within the drawRect closures. But rather setup cached variables that the graphics reads from. Also from apples docs: "Although Cocoa windows can manage a relatively large number of views (around one hundred) without suffering noticeable performance problems"
