@@ -39,11 +39,12 @@ print(ciColor.blue)//0.0
 print(ciColor.alpha)//1.0 /*or use nsColor.alphaComponent*/
 ```
 **Extension for nsColor:**  
-NSColor.redColor().r//Outputs 1.0
+NSColor.redColor().rgba.r//Outputs 1.0
 
 ```swift
-func rgba()->(r:CGFloat,g:CGFloat,b:CGFloat,a:CGFloat){     
-   let ciColor:CIColor = CIColor(color: self)!     return (ciColor.red,ciColor.green,ciColor.blue,ciColor.alpha)
+var rgba:(r:CGFloat,g:CGFloat,b:CGFloat,a:CGFloat){     
+   let ciColor:CIColor = CIColor(color: self)!     
+   return (ciColor.red,ciColor.green,ciColor.blue,ciColor.alpha)
 }
 ```
 
