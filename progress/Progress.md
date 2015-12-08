@@ -477,8 +477,8 @@ func test(positional:IPositional){
     positional.setPosition(CGPointMake(10,10))
 }
 var a:Any = A()/*we define a as Any to test the theory*/
-test(a as! IPositional)/*the argument now becomes its own copy and*/
-a.position//(10.0, 10.0)
+test(a as! IPositional)/*the argument now becomes a reference to the orgiginal instance, but it also becomes immutable unfortunatly*/
+a.position//(10.0, 10.0)/*not to worry, the implicit settermethod isnt defined by swift as mutable, even though it is. I guess indirectly, so the values are mutated on the orginal instance and all is well*/
 ```
 
 **NOTE:** 
