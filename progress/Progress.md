@@ -490,6 +490,9 @@ Then consider skipping Extension methods and stick to the implicit explicit gett
 **NOTE:**  
 I could be missing some key concept about protocol here, maybe there is some suffix that makes an protocol mutable after casting, but i havnt been able to find anything related to this on stackoverflow etc. (1-2 hours of research)
 
+**NOTE:**    
+Why is this concept so important? Because method overloading generates duplicate code, i like to reduce complexity and amount of code. Therefor i prefere Polymorphism, Yes one could do this with pure struct -> Extension -> extension subclassing. But Classes has benefits over the struct extension scheme, like: (cant recall atm, fill in this when you recall)
+
 ## **Drawing graphics**
 When you call needsDisplay = true, every NSView that has been added gets called from The first added to the last. The implications of this is that you shouldn't put heavy calculations within the drawRect closures. But rather setup cached variables that the graphics reads from. Also from apples docs: "Although Cocoa windows can manage a relatively large number of views (around one hundred) without suffering noticeable performance problems"
 
