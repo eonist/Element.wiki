@@ -253,7 +253,8 @@ func styleTesting(){
 
 ## **Printable Class**
 (Some call this a Describable class)  
-This is a great way to add context to "data container classes" as it is then easy to debug all the variables in the instance by Swift.print(instance) //prints whatver you assign in the description return clause
+This is a great way to add context to "data container classes" as it is then easy to debug all the variables in the instance by Swift.print(instance) //prints whatver you assign in the description return clause  
+
 ```swift
 class A:CustomStringConvertible{
     var someNumber:Int
