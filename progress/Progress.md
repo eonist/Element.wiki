@@ -49,10 +49,23 @@ var rgba:(r:CGFloat,g:CGFloat,b:CGFloat,a:CGFloat){
 ```
 
 ## **Inset/Inner Drop-shadow in quartz**
-
-
+**This css:**
+```css
+Element{
+   fill:red;
+   drop-shadow:drop-shadow(0px 0 #000000 0.4 14 14 1 2 true);
+}
+```
+**Combined with this tiny bit of pure swift code:**
+```swift
+StyleManager.addStyle(css)
+self.addSubview(Element(200,200,20,20))
+```
+**Produces this result:**  
 <img width="333" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-09 at 06.46.10.png">
 
+
+**This is an isolated quartz test:**  
 <img width="243" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-06 at 07.51.59.png">
 
 
