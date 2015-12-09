@@ -1,13 +1,12 @@
-Equality between protocols
+## **Equality between protocols**
+Drop this in playground and your on your way:
 ```swift
 protocol IPositional:class{}
-protocol ISizeable:class{}
 class A:IPositional{}
-class B:ISizeable{}
-class C:IPositional{}
+class B:IPositional{}
 let a:IPositional = A()
-let b:ISizeable = B()
-let c:IPositional = 
+let b:IPositional = B()
+let c:IPositional = a
 a === b //false
 a === c //true
 ```
