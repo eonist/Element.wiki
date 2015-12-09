@@ -50,6 +50,9 @@ var rgba:(r:CGFloat,g:CGFloat,b:CGFloat,a:CGFloat){
 
 ## **Inset/Inner Drop-shadow in quartz**
 
+
+<img width="333" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-09 at 06.46.10.png">
+
 <img width="243" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-06 at 07.51.59.png">
 
 
