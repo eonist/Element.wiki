@@ -1,4 +1,4 @@
-## NSBezierPath vs CGPath
+## **NSBezierPath vs CGPath**
 
 Seems simpler than its CGPath brethren, however I currently have the impression that CGPath has more support in quartz. For instance the case of gradient line uses heavly CGPath and at the current time of writing its unsure if Gradient Stroke can even be done with NSBezier. Keep it in mind though. One benefit of usingNSBezierCurve would be that it avoids adding the path to context multiple times when stroking and filling individually. Although quartx may do this anyway behind the scene. 
 
