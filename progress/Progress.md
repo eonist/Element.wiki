@@ -71,9 +71,9 @@ self.addSubview(Element(200,200,20,20))
 
 - [x] Complete your "wide-net-research" into "inner/inset shadow" in quartz
 - [x] take a look at your quartz research paper again, you have some shadow stuff there
-- [ ] investigate if you can make the shadow stuff a .filter of your graphic or graphics class, so that adding shadow becomes trivial.
+- [x] investigate if you can make the shadow stuff a .filter of your graphic or graphics class, so that adding shadow becomes trivial.
   - [ ] Or simply .filters, where you could as many filter instances you wanted. Blend, DropShadow, Glow,blur,reflection etc. 
-  - [ ] For now just add .dropShadow to the Graphics class. 
+  - [x] For now just add .dropShadow to the Graphics class. 
 - [ ] make sure the inner shadow works with a gradient drawing as well, not just solid colors
 - [ ] Investigate the idea that using stroke instead of the current blend scheme, one can achieve the same result.
   - [ ] The idea being that you can just create the shadow on a stroked path with the color set to clear on the stroke, then clip the shadow to the path
@@ -81,7 +81,7 @@ self.addSubview(Element(200,200,20,20))
   - [ ] Make a simple test where you stroke a path and add a shadow to it, take it from there and do the clipping and adding of a filled shape etc later, then make a process out of it similar to the one you have now
 - [x] make support for many shapes (trenasperancy layer i presume)
 - [x] Do a test where you both stroke and fill a shape and then add an inset dropshadow ot that result
-  - [ ] The stroke needs to be applied after the inset dropshadow was applied, or else the dropshadow will over-shadow the stroke, so to speak. the implication of this is that one can not use the strokeFill call, but needs to sandwich the dropshadow in between a call to fill and then again a call to stroke. This is consistent with how quartz probably does this anyway so no optimization is lost. 
+  - [x] The stroke needs to be applied after the inset dropshadow was applied, or else the dropshadow will over-shadow the stroke, so to speak. the implication of this is that one can not use the strokeFill call, but needs to sandwich the dropshadow in between a call to fill and then again a call to stroke. This is consistent with how quartz probably does this anyway so no optimization is lost. 
 - [x] Write a action diagram of how inset-shadow vs shadow vs no shadow should sandwich the fill and stroke
 - [x] Re-examine the code from the old element project and 
 **Action diagram of the various shadow modes:**
