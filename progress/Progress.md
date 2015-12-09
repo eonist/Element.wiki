@@ -1,3 +1,7 @@
+## **TabBar**
+
+<img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/3wfe32fewfw.gif">
+
 ## **Equality between protocols**
 Drop this in playground and your on your way:
 ```swift
