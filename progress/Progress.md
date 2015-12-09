@@ -1,6 +1,28 @@
 ## **TabBar**
+Introducing the TabBar made with Element:
 
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/3wfe32fewfw.gif">
+
+
+The pure swift code for this:
+```swift
+StyleManager.addStyle(styleCollection.styles)
+let btn1 = SelectTextButton("first",64,24,false,nil,"first")
+btn1.setPosition(CGPoint(10,20))
+self.addSubview(btn1)
+
+let btn2 = SelectTextButton("second",64,24,true,nil,"second")
+btn2.setPosition(CGPoint(74,20))
+self.addSubview(btn2)
+
+let btn3 = SelectTextButton("third",64,24,false,nil,"third")
+btn3.setPosition(CGPoint(138,20))
+self.addSubview(btn3)
+
+addSubview(SelectGroup([btn1,btn2,btn3],btn2));
+```
+
+
 
 ## **Equality between protocols**
 Drop this in playground and your on your way:
