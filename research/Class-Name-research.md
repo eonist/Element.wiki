@@ -23,7 +23,7 @@ let className = __FILE__.lastPathComponent.stringByDeletingPathExtension
 NSStringFromClass(YourClassName)
 ```
 
-Some greate stuff here related to Element style selctors (Specificity of  cascade ordering):
+Some great stuff here related to Element style selectors (Specificity of  cascade ordering):
 ```
 http://nshipster.com/swift-comparison-protocols/
 http://www.w3.org/TR/CSS2/cascade.html#cascading-order
