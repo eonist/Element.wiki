@@ -327,7 +327,7 @@ The overlapping mouseover problem can be solved by not passing on the mouseover 
 Note that if you want to draw shadowed **text**  that is both stroked and filled, you may need to use transparency layers to achieve the effect you most likely will want. See “Drawing with Transparency Layers (Pan- ther)” (page 522) for a discussion of transparency layers and shadows.
 
 **NOTE:**
-THE CALayer has a method named addObserver, which may enable observing of the layer, similar to NSView
+The CALayer has a method named addObserver, which may enable observing of the layer, similar to NSView
 
 ## **Casting Array<Any> to Array<String>**
 
