@@ -4,6 +4,9 @@
 Because the NSView has an unknown number of layers in its hierarchy, we cannot assume which layer is being clicked just by its location. Fortunately, CALayer has a -hitTest: method designed to solve
 this issue. When CGPoint is passed to the root CALayer, it returns the deepest CALayer that the point falls within. This enables you to quickly determine which CALayer has been clicked so that your app can act accordingly.
 
+**Discussion**  
+I think what they mean here is that you can travel up the parent view stack from the NSView point of view. Wait a minute. Doesnt this also mean that all interaction code needs to reside in the Root NSView?, unless you can override hittest etc. Hmmm
+
 **Handle mouse event (click) in CALayer sublayers**:  
 The GeekGameBoard sample app demonstrates this. Look in the BoardView class. [link](https://www.google.no/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiWwtu9qNHJAhWLthQKHb-iAR4QFgggMAA&url=https%3A%2F%2Fgithub.com%2Fcherifya%2FGeekGameBoard&usg=AFQjCNEJOeAdXbgvB2gu8JUvMLnCeGrQSw&bvm=bv.109395566,d.d24) 
 
