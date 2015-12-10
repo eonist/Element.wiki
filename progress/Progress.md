@@ -4,7 +4,7 @@ Introducing the TabBar made with Element:
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/3wfe32fewfw.gif">
 
 
-The pure swift code for this:
+The pure swift code:
 ```swift
 StyleManager.addStyle(css)
 let btn1 = SelectTextButton("first",64,24,false,nil,"first")
@@ -22,7 +22,7 @@ self.addSubview(btn3)
 addSubview(SelectGroup([btn1,btn2,btn3],btn2));/*We add the SelectGroup to the view, even though it isnt visible its needed for picking up Events etc*/
 ```
 
-**The css for this:**
+**The css:**
 
 ```css
 /*TextButton*/
