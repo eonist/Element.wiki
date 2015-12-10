@@ -4,6 +4,19 @@ Unlike the single NSView design, layer-backed views are subclasses of NSResponde
 - [ ] Layer-Backed Views  
 - [ ] and watch the vids  
 
+**Discussion:**
+When adding animation to your applications, the following guidelines will help you choose the appropriate technology:  
+
+- For the portions of your user interface that only require static, non-rotated, Aqua controls, use Cocoa views.  
+- For the portions of your user interface that require simple animation of a view or window's frame, consider using the animator proxy support provided by Cocoa views and windows.  
+- For the portions of your user interface that require the ability to display and interact with rotated Aqua controls, use layer-backed Cocoa views.  
+- If performance testing indicates that your custom view is processor or time intensive, consider using layer-backed Cocoa views. Remember that layer-backed views use more memory than non-layer-backed views.  
+- If your custom views requires extensive user events handling consider using layer-backed Cocoa views.  
+- For the portions of your user interface that have considerable graphics and animation requirements and does not rely on Aqua controls, consider using Core Animation layers directly. Using layers directly does require you to handle all user events (mouse and keyboard interaction) yourself by overriding the view that hosts the root layer.  
+- Core Animation layers, on the other hand, have the advantage of being computationally much lighter-weight than instances of Cocoa views. This allows you to create interfaces from smaller constituent parts when using Core Animation layers. This can also give Core Animation layers the edge when your application needs to display hierarchies consisting of thousands of layer objects.  
+
+
+
 **Layer Advantages**
 - Layers support several visual properties that are not exposed in layer-backed views. For example, corner radius and borders.  
 - Sublayers can reside outside of a layer’s bounds.  
