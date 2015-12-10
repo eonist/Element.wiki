@@ -4,8 +4,28 @@ Unlike the single NSView design, layer-backed views are subclasses of NSResponde
 - [ ] Layer-Backed Views  
 - [ ] and watch the vids  
 
+**Layer Advantages**
+- Layers support several visual properties that are not exposed in layer-backed views. For example, corner radius and borders.  
+- Sublayers can reside outside of a layer’s bounds.  
+- Layers support complex masking.  
+- Layers are computationally lightweight.  
+- Layers support complex transforms.  
+- Layout managers provide more flexible control over layer placement.  
 
+**Layer-Backed Views**
+- Layer-backed views participate in the responder chain.  
+- Layer-backed views receive user events.  
+- Layer-backed views support drag and drop.  
+- Layer-backed views support accessibility.  
+- Layer-backed views support all the standard Aqua controls and views.  
+- Layer-backed views support scrolling.  
+- Layer -backed views support text input.  
 
+**Common Capabilities**
+- Both layers and layer-backed views support a nested hierarchy model with parent-relative coordinate systems.  
+- Both layers and layer-backed views support cached contents that require no application interaction for damage redrawing.  
+- Both layers and layer-backed views support the full range of media types.  
+- Both layers and layer-backed views support overlapping of layers/views with other layers/views outside of the sublayer/subview.  
 
 **HitTesting:**
 Because the NSView has an unknown number of layers in its hierarchy, we cannot assume which layer is being clicked just by its location. Fortunately, CALayer has a -hitTest: method designed to solve
