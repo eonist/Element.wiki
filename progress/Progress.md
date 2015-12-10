@@ -4,6 +4,8 @@
 
 - [ ] also finish your current open research tabs on calayer
 
+ Core Animation has rich support for controlling the timing of animations through the CAMediaTiming protocol,
+
 ## **Contemplating a name change**
 Contemplating changing the name from Element to StyleKit, stylekit resonates better with what it is. People get it, even if they domt, they may be tempted to check it out on the notion of what their subconciouse think it is. It also feels better to add a lib to your project that is named the same as what it is. Element feels like its own thing, not something you add. And people are reluctant to adding things to their preciouse projects. StyleKit also workes well not only with apple products bit with andoid etc. Even if the suffix "kit" is usualy an established apple naming convention. Do chekck if something of significant is named StyleKit aswell. And spell check this paragraph!!
 
