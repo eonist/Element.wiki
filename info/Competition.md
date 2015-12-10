@@ -11,4 +11,4 @@
 - pluralsight - Qt Quick Fundamentals (check it out, great for inspiration)
 
 **Honarable mentions:**
-- fusetools (ios,android)
+- fusetools (ios,android) [here](http://fusetools.com) 
