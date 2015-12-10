@@ -40,6 +40,8 @@ When adding animation to your applications, the following guidelines will help y
 - Both layers and layer-backed views support the full range of media types.  
 - Both layers and layer-backed views support overlapping of layers/views with other layers/views outside of the sublayer/subview.  
 
+[apples own core anim overview](https://developer.apple.com/library/mac/documentation/GraphicsImaging/Conceptual/Animation_Overview/AnimationBasics/AnimationBasics.html#//apple_ref/doc/uid/TP40004952-CH7-SW3) 
+
 **HitTesting:**
 Because the NSView has an unknown number of layers in its hierarchy, we cannot assume which layer is being clicked just by its location. Fortunately, CALayer has a -hitTest: method designed to solve
 this issue. When CGPoint is passed to the root CALayer, it returns the deepest CALayer that the point falls within. This enables you to quickly determine which CALayer has been clicked so that your app can act accordingly.
