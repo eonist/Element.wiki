@@ -2,6 +2,7 @@
 **Handle mouse event (click) in CALayer sublayers**:  
 The GeekGameBoard sample app demonstrates this. Look in the BoardView class. [link](https://www.google.no/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwiWwtu9qNHJAhWLthQKHb-iAR4QFgggMAA&url=https%3A%2F%2Fgithub.com%2Fcherifya%2FGeekGameBoard&usg=AFQjCNEJOeAdXbgvB2gu8JUvMLnCeGrQSw&bvm=bv.109395566,d.d24) 
 
+**Apple CALayer class reference:** [link](https://developer.apple.com/library/ios/documentation/GraphicsImaging/Reference/CALayer_class/#//apple_ref/doc/uid/TP40004500-CH1-SW65) 
 
 ## **Animation in quartz**
 
