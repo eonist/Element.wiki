@@ -11,10 +11,11 @@
    - [ ] SVG asset skin
    - [ ] SVG drawing lib
  - [ ] **try to make the tabbar example**
+ - [x] SelectButton
  - [ ] RadioButton
    - [x] RadioBullet
  - [ ] CheckButton
- - [ ] **Implement DropShadow**
+ - [x] Implement DropShadow (outer and inner)
  - [ ] test what happens if you set an if flag in the drawRect method, will the graphics be deleted?
   - [ ] what happens if you set frame origin and frame size etc, does drawrect get called?, 
     - [ ] if it does then you can probably just do all alignment via path translation
