@@ -1,4 +1,7 @@
 ## **CALayer research:**
+**THIS IS KEY:**  
+Unlike the single NSView design, layer-backed views are subclasses of NSResponder. Therefore, it is possible to accept mouse and keyboard input at a much lower level.
+
 
 **HitTesting:**
 Because the NSView has an unknown number of layers in its hierarchy, we cannot assume which layer is being clicked just by its location. Fortunately, CALayer has a -hitTest: method designed to solve
