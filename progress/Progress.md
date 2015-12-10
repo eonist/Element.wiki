@@ -6,7 +6,7 @@ Introducing the TabBar made with Element:
 
 The pure swift code for this:
 ```swift
-StyleManager.addStyle(styleCollection.styles)
+StyleManager.addStyle(css)
 let btn1 = SelectTextButton("first",64,24,false,nil,"first")
 btn1.setPosition(CGPoint(10,20))
 self.addSubview(btn1)
