@@ -1,6 +1,10 @@
 ## **CALayer research:**
 **THIS IS KEY:**  
 Unlike the single NSView design, layer-backed views are subclasses of NSResponder. Therefore, it is possible to accept mouse and keyboard input at a much lower level.
+- [ ] Layer-Backed Views  
+- [ ] and watch the vids  
+
+
 
 
 **HitTesting:**
