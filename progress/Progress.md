@@ -162,7 +162,7 @@ self.addSubview(Element(200,200,20,20))
 - [x] investigate if you can make the shadow stuff a .filter of your graphic or graphics class, so that adding shadow becomes trivial.
   - [ ] Or simply .filters, where you could as many filter instances you wanted. Blend, DropShadow, Glow,blur,reflection etc. 
   - [x] For now just add .dropShadow to the Graphics class. 
-- [ ] make sure the inner shadow works with a gradient drawing as well, not just solid colors
+- [x] make sure the inner shadow works with a gradient drawing as well, not just solid colors
 - [ ] Investigate the idea that using stroke instead of the current blend scheme, one can achieve the same result.
   - [ ] The idea being that you can just create the shadow on a stroked path with the color set to clear on the stroke, then clip the shadow to the path
   - [ ] This is important because you may want to add blend modes to the graphics as a whole. And then this will interfere with that defines
