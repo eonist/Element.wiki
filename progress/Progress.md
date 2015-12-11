@@ -1,6 +1,7 @@
 ## **CALayer research:**
 
-Layerbacked views does not refresh sublayers if the parent gets the display = true call
+- Layer-backed views does not refresh sublayers if the parent gets the display = true call
+- Layer hosted views: 
 
 **Idea 1**
 To solve the layer-backed view problem with clipping things drawn in CGContext by the frame, one could create an automatic padding and repositioning of the frame if needed. Say if you add -12px y.shadow, then offset the frame by -12px in the y dir. This is definitely not a great solution, but its there. Now investigate further.
