@@ -1,4 +1,8 @@
 ## **CALayer research:**
+
+**An idea**
+TO solve the layerbacked view problem with clipping things drawn in CGContext by the frame, one could create an automatic padding and repositioning of the frame if needed. Say if you add -12px y.shadow, then offset the frame by -12px in the y dir. This is definitly not a great solution, but its there. Now investigate further.
+
 **THIS IS KEY:**  
 Unlike the single NSView design, layer-backed views are subclasses of NSResponder. Therefore, it is possible to accept mouse and keyboard input at a much lower level.
 - [ ] Layer-Backed Views  
