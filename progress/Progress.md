@@ -2,8 +2,12 @@
 
 Layerbacked views does not refresh sublayers if the parent gets the display = true call
 
-**An idea**
+**Idea 1**
 To solve the layer-backed view problem with clipping things drawn in CGContext by the frame, one could create an automatic padding and repositioning of the frame if needed. Say if you add -12px y.shadow, then offset the frame by -12px in the y dir. This is definitely not a great solution, but its there. Now investigate further.
+
+**Idea 2**
+Another solution would be to offset the frame only when dealing with the stroke. I.e outside, center strokes. and use layer properties for the outer shadow and regular CGContext drawing for the inner shadow. Which ,ay not complicate things that much since offseting a frame is more intune with how things were done in the old Element code. 
+- [ ] Keep digging though. cast a wiiiidddeee research net on this one and keep writing things down that you find that may be usefull in the future
 
 **THIS IS KEY:**  
 Unlike the single NSView design, layer-backed views are subclasses of NSResponder. Therefore, it is possible to accept mouse and keyboard input at a much lower level.
