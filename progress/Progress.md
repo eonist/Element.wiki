@@ -9,11 +9,22 @@ So what if you do as the original Element code and have the stroke in a separate
 
 ```swift
 // This is the code to make an NSView a layer HOSTING view
- 
+ /*
+ The view simply serves as a host for the layer
+The layer can be manipulated, sublayers can be added, etc. (more flexibility in terms of Core Animation, but less flexibility when it comes to operating as a standard NSView)
+You cannot draw into the view itself, all drawing has to be handled by the view's layer (and its sublayers)
+ */
 [view setLayer:[CALayer layer]];
 [view setWantsLayer:YES];
  
 // This is the code to make an NSView a layer BACKED view
+/*
+In a layer-backed view...
+
+The contents of the view are just cached onto a backing CALayer
+Enables you to use some of the Core Animation goodness with the NSView with no changes to the actual drawing code
+You cannot manipulate the layer directly, it is owned entirely by the view itself
+*/
  
 [view setWantsLayer:YES];
 ```
