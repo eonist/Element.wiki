@@ -3,7 +3,7 @@
 **NOTE:**
 It seems apple struggles with clipping of layer-backed views them selfs. Namely with focus rings. So in lion they introduced the methods: focusRingMaskBounds, drawfocusRingMask, noteFocusRingMaskeChanged to mitigate this problem. Which seems convoluted to me, instead they could just fix the problem in the first place, Since dropshadow isn't effected 
 
-**Best Solution so far**
+**Best Solution so far**  
 So what if you do as the original Element code and have the stroke in a separate view of the fill view, then you align the stroke view according to your positing rules. And since outer dropshow can be applied to the layer it self nothing else needs to be offset. the drawback is that dropshadow gets separated into two places and the extra bit of overhead concerning the extra view for the line. All in all it may not pose that big of an issue. Do more research though but this seems to be a good solution to keep the boat going forward. This approach also lends it self to easily be interchanged with the "correct" solution. (one could also maybe add the outer shadow it self as layer, which is something quartz probably does anyway behind the scene, given how the frame plays such an important role in displaying things correctly)
 
 - [ ] search for focus ring layer clip problem
@@ -11,6 +11,8 @@ So what if you do as the original Element code and have the stroke in a separate
 - [ ] look at that icon xcode tutorial that that guy who makes stream2me made. it may have clues to CALAyer tricks
 - [ ] test if you can have a custom path and then add the outer shadow to the layer of that path, does the shadow fit the path? or is there a method that sets the shadow path? 
 
+**NOTE:**  
+CAShapeLayer is great for animating between path states
 
 **Updating sublayers**
 Apperantly you have to set the layercontentredrawpolacy to ....onsetneedsdisplay in order for sublayers to update correctly when using a custom layer hirarchy. see video at 47:02 session 217 layer backed views from apple
