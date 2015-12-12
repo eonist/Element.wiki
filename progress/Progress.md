@@ -8,6 +8,9 @@ So what if you do as the original Element code and have the stroke in a separate
 
 search for focus ring layer clip problm
 
+**Updating sublayers**
+Apperantly you have to set the layercontentredrawpolacy to ....onsetneedsdisplay inorder for sublayers to update corectly when using a custom layer hirarchy. see video at 47:02 session 217 layer backed views from apple
+
 
 ```swift
 // This is the code to make an NSView a layer HOSTING view
