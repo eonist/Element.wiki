@@ -14,6 +14,9 @@ So what if you do as the original Element code and have the stroke in a separate
 **NOTE:**  
 CAShapeLayer is great for animating between path states
 
+**CAGradientLayer**   
+only supports linear gradients apperantly (confirm this) and does it work for osx? (confirm this)
+
 **Updating sublayers**
 Apperantly you have to set the layercontentredrawpolacy to ....onsetneedsdisplay in order for sublayers to update correctly when using a custom layer hirarchy. see video at 47:02 session 217 layer backed views from apple
 
