@@ -4,7 +4,10 @@
 It seems apple struggles with clipping of layer-backed views them selfs. Namely with focus rings. So in lion they introduced the methods: focusRingMaskBounds, drawfocusRingMask, noteFocusRingMaskeChanged to mitigate this problem. Which seems convoluted to me, instead they could just fix the problem in the first place, Since dropshadow isn't effected 
 
 **Best Solution so far**  
-So what if you do as the original Element code and have the stroke in a separate view of the fill view, then you align the stroke view according to your positing rules. And since outer dropshow can be applied to the layer it self nothing else needs to be offset. the drawback is that dropshadow gets separated into two places and the extra bit of overhead concerning the extra view for the line. All in all it may not pose that big of an issue. Do more research though but this seems to be a good solution to keep the boat going forward. This approach also lends it self to easily be interchanged with the "correct" solution. (one could also maybe add the outer shadow it self as layer, which is something quartz probably does anyway behind the scene, given how the frame plays such an important role in displaying things correctly) I really think this kind of composition is the way to go, its mentioned many places that composition is a good thing for optimization. So why not composite the stroke the fill and the shadow. ? you will need to test mouse behavior with this and also gestures i presume.
+So what if you do as the original Element code and have the stroke in a separate view of the fill view, then you align the stroke view according to your positing rules. And since outer dropshow can be applied to the layer it self nothing else needs to be offset. the drawback is that dropshadow gets separated into two places and the extra bit of overhead concerning the extra view for the line. All in all it may not pose that big of an issue. Do more research though but this seems to be a good solution to keep the boat going forward. This approach also lends it self to easily be interchanged with the "correct" solution. (one could also maybe add the outer shadow it self as layer, which is something quartz probably does anyway behind the scene, given how the frame plays such an important role in displaying things correctly) I really think this kind of composition is the way to go, its mentioned many places that composition is a good thing for optimization. So why not composite the stroke the fill and the shadow. ? you will need to test mouse behavior with this and also gestures i presume. when it comes to hit-testing it seems this can be done from any ca layer parent, and then you sort of return true or false from the sublayers if it was hit. this needs testing. 
+
+**A new solution**
+It seems by using CALayer you wont have access to NSTextViews spell checker etc. But the current way Element is implemented you acutaly use NSView, and overlapping is working, you only have a problem with the frame clipping. (check if sub layers are unclipped, because if they are then you may just offset the line and shadow etc as described in the best solution so far scenario)
 
 - [ ] search for focus ring layer clip problem
 - [ ] You might want to look at the code from DrawKit as well, since the problem of clipping may relate to struggles he had, see what he uses for hees views/layers
@@ -12,14 +15,22 @@ So what if you do as the original Element code and have the stroke in a separate
 - [ ] test if you can have a custom path and then add the outer shadow to the layer of that path, does the shadow fit the path? or is there a method that sets the shadow path? 
 - [ ] Make a simple test with CALayer with sublayers and a hit test that works among the layers. sending events up the hirearchy, and also blocking events midway etc
 
+**NOTE**
+Argument: One reason not to use Core Animation is the lack of any Accessibility support.
+Answere: It's true that a built-in view like NSTableView or NSTextView has accessibility support that a custom view built from CALayers does not, but it's mostly the same for a custom view whose entire contents is drawn directly into a graphics context. I think this is really more about implementing accessibility support in custom views in general.
+
+You can add accessibility support to Core Animation-based user interfaces, and there was actually an entire session about this exact topic at WWDC 2007. I don't remember offhand if there was one at WWDC 2008.
+
+
+
 **NOTE:**  
 CAShapeLayer is great for animating between path states
 
 **CAGradientLayer**   
-only supports linear gradients apperantly (confirm this) and does it work for osx? (confirm this)
+only supports linear gradients apparently (confirm this) and does it work for osx? (confirm this)
 
 **Updating sublayers**
-Apperantly you have to set the layercontentredrawpolacy to ....onsetneedsdisplay in order for sublayers to update correctly when using a custom layer hirarchy. see video at 47:02 session 217 layer backed views from apple
+Apparently you have to set the layercontentredrawpolacy to ....onsetneedsdisplay in order for sublayers to update correctly when using a custom layer hierarchy. see video at 47:02 session 217 layer backed views from apple
 
 **NOTE**
 A good thing about using CALayers is that its almost cross platform from OSX to IOS (source: "6 coreanimation.mov")
@@ -52,7 +63,7 @@ To solve the layer-backed view problem with clipping things drawn in CGContext b
 
 **Idea 2**
 Another solution would be to offset the frame only when dealing with the stroke. I.e outside, center strokes. and use layer properties for the outer shadow and regular CGContext drawing for the inner shadow. Which ,ay not complicate things that much since offseting a frame is more intune with how things were done in the old Element code. 
-- [ ] Keep digging though. cast a wiiiidddeee research net on this one and keep writing things down that you find that may be usefull in the future
+- [x] Keep digging though. cast a wiiiidddeee research net on this one and keep writing things down that you find that may be usefull in the future
 
 **THIS IS KEY:**  
 Unlike the single NSView design, layer-backed views are subclasses of NSResponder. Therefore, it is possible to accept mouse and keyboard input at a much lower level.
