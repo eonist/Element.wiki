@@ -1,7 +1,10 @@
 ## **CALayer interaction**
 
 **A possible solution:**
-All windows have views, all views have layers. So place a generic NSView in all windows. that has a NSTrackingArea that handles all the mouse events for all subViews and sublayers. The root NSView would call IInteractive methods: mouseDown,mouseUp,mouseEnter,mouseExited,mouseMove
+All windows have views, all views have layers. So place a generic NSView in all windows. The window we use could have this NSView placed inside it on init so we would just extend this window, call it "InteractiveWindow" The NSView named InteractiveView has a NSTrackingArea that handles all the mouse events for all subViews and sublayers. The root NSView would call IInteractive methods: mouseDown,mouseUp,mouseEnter,mouseExited,mouseMove. Why do we do it this way? Because this is the only way to support mouseEnter/mouseExit that respects other views that may cover it. If a view is partly covered, we only want the top-most view to receive the interaction. This is also the only way to support CALayers with interaction. 
+
+- [ ] DO a little more research/digging into covered up views and interactions. 
+- [ ] Test mouseDown on your current TempNSView demo
 
 A hit solution for CALayer: [link](http://stackoverflow.com/questions/1861961/pragmatic-way-of-handling-mouse-in-core-animation-layers) 
 
