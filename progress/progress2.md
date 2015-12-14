@@ -8,6 +8,9 @@ this issue. When CGPoint is passed to the root CALayer, it returns the deepest C
 
 ## **CALayer research:**
 
+**Conclusion**
+CALayers are great, but they dont have any interaction support, you have to do all interaction tasks in a root NSView.
+
 **NOTE:**
 It seems apple struggles with clipping of layer-backed views them selfs. Namely with focus rings. So in lion they introduced the methods: focusRingMaskBounds, drawfocusRingMask, noteFocusRingMaskeChanged to mitigate this problem. Which seems convoluted to me, instead they could just fix the problem in the first place, Since dropshadow isn't effected 
 
