@@ -1,5 +1,8 @@
 ## **CALayer interaction**
 
+**A possible solution:**
+All windows have views, all views have layers. So place a generic NSView in all windows. that has a NSTrackingArea that handles all the mouse events for all subViews and sublayers. The root NSView would call IInteractive methods: mouseDown,mouseUp,mouseEnter,mouseExited,mouseMove
+
 A hit solution for CALayer: [link](http://stackoverflow.com/questions/1861961/pragmatic-way-of-handling-mouse-in-core-animation-layers) 
 
 **HitTesting:**
@@ -12,11 +15,12 @@ this issue. When CGPoint is passed to the root CALayer, it returns the deepest C
 CALayers are great, but they dont have any interaction support, you have to do all interaction tasks in a root NSView. One option is to create and attach a custom nsView to all windows. And have this window setup a hitTest method on the views root layer, then you call a custom mouseDown method on the CALayer instance, The same for mouse enter exit up. mouseMove. The clipping of the frame when drawing CGContext is something we just got to live with and can be mitigated by compositing a stroke and a fill CALayer and the outer shadow can be done the layer it self. 
 
 - [x] Do a quick test with round corners and the CAlayer layer shadow, and can it have a path?
-- [ ] Test how to handle CALayer with a sublayer , how do you get the root layer to be the hitTester so to speak
+- [ ] **Test how to handle CALayer with a sublayer , how do you get the root layer to be the hitTester so to speak**
 - [x] Test if you can get the current NSView setup working concerning the overlapping mouseDown problem. Since this is solved with CALayer. 
-- [x] **Create 2 NSViews that overlap, add trackingarea to both, and have them overlap, which gets the mouse enter?**
+- [x] Create 2 NSViews that overlap, add trackingarea to both, and have them overlap, which gets the mouse enter?
 - [ ] Are you 100% sure that sibling nsviews cant overlap and have their cgcontext updated? since this may actually be a problem with mouse enter etc. Test this theory again to make sure. 
 - [ ] CALayer and text, does it work? Could we allow a special container class in Element to allow NSView with NSTextViews?
+- [ ] For maximum compatibility could we do the "do-all-NStracking-in-root-then-test-with-hittest-scheme" with NSViews for maximum compatibility?
 
 **Testing Overlapping NSView with NSTrackingArea:** (not working)  
 <img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/owirgo4i2.gif">
