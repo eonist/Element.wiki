@@ -1,3 +1,7 @@
+
+hit solution: [link](http://stackoverflow.com/questions/1861961/pragmatic-way-of-handling-mouse-in-core-animation-layers) 
+
+
 ## **CALayer research:**
 
 **NOTE:**
