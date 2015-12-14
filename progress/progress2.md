@@ -12,7 +12,7 @@ this issue. When CGPoint is passed to the root CALayer, it returns the deepest C
 CALayers are great, but they dont have any interaction support, you have to do all interaction tasks in a root NSView. One option is to create and attach a custom nsView to all windows. And have this window setup a hitTest method on the views root layer, then you call a custom mouseDown method on the CALayer instance, The same for mouse enter exit up. mouseMove. The clipping of the frame when drawing CGContext is something we just got to live with and can be mitigated by compositing a stroke and a fill CALayer and the outer shadow can be done the layer it self. 
 
 - [ ] Do a quick test with round corners and the calayer layer shadow, and can it have a path?
-- [ ] Test if you can get the current NSView setup working concering the overlapping mouseDown problem. Since this is solved with CALayer. 
+- [ ] Test if you can get the current NSView setup working concerning the overlapping mouseDown problem. Since this is solved with CALayer. 
 
 **NOTE:**
 It seems apple struggles with clipping of layer-backed views them selfs. Namely with focus rings. So in lion they introduced the methods: focusRingMaskBounds, drawfocusRingMask, noteFocusRingMaskeChanged to mitigate this problem. Which seems convoluted to me, instead they could just fix the problem in the first place, Since dropshadow isn't effected 
