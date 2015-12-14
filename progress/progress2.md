@@ -14,7 +14,8 @@ CALayers are great, but they dont have any interaction support, you have to do a
 - [x] Do a quick test with round corners and the CAlayer layer shadow, and can it have a path?
 - [ ] Test how to handle CALayer with a sublayer , how do you get the root layer to be the hitTester so to speak
 - [x] Test if you can get the current NSView setup working concerning the overlapping mouseDown problem. Since this is solved with CALayer. 
-- [ ] Create 2 NSViews that overlap, add trackingarea to both, and have them overlap, which gets the mouse enter?
+- [ ] **Create 2 NSViews that overlap, add trackingarea to both, and have them overlap, which gets the mouse enter?**
+- [ ] Are you 100% sure that sibling nsviews cant overlap and have their cgcontext updated? since this may actually be a problem with mouse enter etc. Test this theory again to make sure. 
 
 **NOTE**
 Overlapping NSTrackingArea's are not working, so it seems you have to do mouse-tracking in a topmost nsview anyway, so then the CALayer-scheme is the only way to go. 
