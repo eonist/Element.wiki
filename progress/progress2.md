@@ -1,7 +1,7 @@
 ## **CALayer interaction**
 
 
-A final solution for the mouseOver / mouseOut problem:  
+**Final solution** (for the mouseOver / mouseOut problem)  
 All you have to do is hitTest from view you are in. if this is true: 
 
 ```swift
