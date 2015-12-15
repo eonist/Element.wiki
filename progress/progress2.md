@@ -1,14 +1,21 @@
 ## **CALayer interaction**
 
 
+A final solution for the mouseOver / mouseOut problem:  
+All you have to do is hitTest from view you are in. if this is true: 
 
+```swift
+window.view.hitTest(window.mousePos) == self
+``` 
+
+What this code does is that it returns the view under the mouse position. NOw al you have to do is setup a few if and else clauses to verify that your mouse is of or on the view. It works after initial testing. Example coming soon. Now this only works for NSView. CALayer still needs the root NSView to do its mouse handling. So we will use NSView scheme in the continuation of the project. 
 
 **A possible solution:**
 All windows have views, all views have layers. So place a generic NSView in all windows. The window we use could have this NSView placed inside it on init so we would just extend this window, call it "InteractiveWindow" The NSView named InteractiveView has a NSTrackingArea that handles all the mouse events for all subViews and sublayers. The root NSView would call IInteractive methods: mouseDown,mouseUp,mouseEnter,mouseExited,mouseMove. Why do we do it this way? Because this is the only way to support mouseEnter/mouseExit that respects other views that may cover it. If a view is partly covered, we only want the top-most view to receive the interaction. This is also the only way to support CALayers with interaction. 
 
 - [ ] DO a little more research/digging into covered up views and interactions. 
 - [ ] Test mouseDown on your current TempNSView demo
-- [ ] What if we hittest from the window with the cur mouse pos. From the subview. refToWin.view.hittest(mousePos,nil), then assert if self == to the returned view?
+- [x] What if we hittest from the window with the cur mouse pos. From the subview. refToWin.view.hittest(mousePos,nil), then assert if self == to the returned view? (this was it!!!)
 
 A hit "sort-of" solution for CALayer: [link](http://stackoverflow.com/questions/1861961/pragmatic-way-of-handling-mouse-in-core-animation-layers) 
 
