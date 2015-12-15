@@ -9,7 +9,7 @@ window.view.hitTest(window.mousePos) == self
 
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/kldfjif329842899f932.gif">
 
-What this code does is that it returns the view under the mouse position. NOw al you have to do is setup a few if and else clauses to verify that your mouse is of or on the view. It works after initial testing. Example coming soon. Now this only works for NSView. CALayer still needs the root NSView to do its mouse handling. So we will use NSView scheme in the continuation of the project. 
+What this code does is that it returns the view under the mouse position. Now all you have to do is setup a few if and else clauses to verify that your mouse is of or on the view. It works after initial testing. Example coming soon. Now this only works for NSView. CALayer still needs the root NSView to do its mouse handling. So we will use NSView scheme in the continuation of the project. 
 
 ## **CALayer interaction**
 
