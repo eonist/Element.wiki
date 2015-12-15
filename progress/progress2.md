@@ -1,7 +1,6 @@
-## **CALayer interaction**
+## Overlapping tracking-areas: 
 
-
-**Final solution** (for the mouseOver / mouseOut problem)  
+**Solution** (for the mouseOver / mouseOut problem)  
 All you have to do is hitTest from view you are in. if this is true: 
 
 ```swift
@@ -11,6 +10,8 @@ window.view.hitTest(window.mousePos) == self
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/kldfjif329842899f932.gif">
 
 What this code does is that it returns the view under the mouse position. NOw al you have to do is setup a few if and else clauses to verify that your mouse is of or on the view. It works after initial testing. Example coming soon. Now this only works for NSView. CALayer still needs the root NSView to do its mouse handling. So we will use NSView scheme in the continuation of the project. 
+
+## **CALayer interaction**
 
 **A possible solution:**
 All windows have views, all views have layers. So place a generic NSView in all windows. The window we use could have this NSView placed inside it on init so we would just extend this window, call it "InteractiveWindow" The NSView named InteractiveView has a NSTrackingArea that handles all the mouse events for all subViews and sublayers. The root NSView would call IInteractive methods: mouseDown,mouseUp,mouseEnter,mouseExited,mouseMove. Why do we do it this way? Because this is the only way to support mouseEnter/mouseExit that respects other views that may cover it. If a view is partly covered, we only want the top-most view to receive the interaction. This is also the only way to support CALayers with interaction. 
@@ -178,4 +179,3 @@ Core Animation: Simplified Animation Techniques for Mac and iPhone Development
 
 ## **Contemplating a name change**
 Contemplating changing the name from Element to StyleKit, stylekit resonates better with what it is. People get it, even if they dont, they may be tempted to check it out on the notion of what their subconscious think it is. It also feels better to add a lib to your project that is named the same as what it is. Element feels like its own thing, not something you add. And people are reluctant to adding things to their precious projects. StyleKit also works well not only with apple products bit with android etc. Even if the suffix "kit" is usually an established apple naming convention. Do check if something of significant is named StyleKit as well. And spell check this paragraph!!
-
