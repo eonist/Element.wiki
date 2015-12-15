@@ -4,7 +4,7 @@
 All you have to do is hitTest from view you are in. if this is true: 
 
 ```swift
-window.view.hitTest(window.mousePos) === self
+window.view.hitTest(window.mousePos) === self/*Sudo code*/
 ``` 
 
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/kldfjif329842899f932.gif">
