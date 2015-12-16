@@ -1,5 +1,7 @@
 ## **NSView and CALayer**
-NSView's for interactivity and CALayers for displaying graphics. CALAyers doesnt have interactivity (this can be injected through a root NSView, but this seems hacky) So the best approach seems to combine both. This also solve the sibling overlapping problem, but poses a problem with clipping the frame. This can be mitigated by separating the stroking and filling. This will now be done in the BaseGraphic class.  
+NSView's for interactivity and CALayers for displaying graphics. CALAyers doesnt have interactivity (this can be injected through a root NSView, but this seems hacky) So the best approach seems to combine both. This also solve the sibling overlapping problem, but poses a problem with clipping the frame. This can be mitigated by separating the stroking and filling. This will now be done in the BaseGraphic class. 
+
+Examples will come. 
 
 ## **Overlapping tracking-areas:**
 
