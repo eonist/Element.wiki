@@ -16,6 +16,8 @@ window.view.hitTest(window.mousePos) === self/*Sudo code*/
 
 What this code does is that it returns the view under the mouse position. Now all you have to do is setup a few if and else clauses to verify that your mouse is of or on the view. It works after initial testing. Example coming soon. Now this only works for NSView. CALayer still needs the root NSView to do its mouse handling. So we will use NSView scheme in the continuation of the project. 
 
+[Gist](https://gist.github.com/eonist/537ae53b86d5fc332fd3)
+
 ## **CALayer interaction**
 
 **A possible solution:**
