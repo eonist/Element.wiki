@@ -329,6 +329,9 @@ self.layer.masksToBounds = NO;
 **NOTE:**
 Improving performance when using shadow: You can improve performance by using rasterization (which creates a cached bitmap of a CALayer). layer.shouldRasterize = YES; layer.rasterizationScale = [UIScreen mainScreen].scale;
 
+**LINK**
+This is an awesome description of how to make shadows from strokes w/ w/o transeprancy etc: [link](http://stackoverflow.com/questions/6709064/coregraphics-quartz-drawing-shadow-on-transparent-alpha-path) 
+
 ## **Casting Array<Any> to Array<String>**
 
 ```swift
