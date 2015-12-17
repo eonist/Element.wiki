@@ -1,22 +1,24 @@
 ## **Cross-roads**
 **"NSView & CALayer combo"**  
 **Pro:**  
-- Support for NSTextView
-- No need for a root view that extends an interactivity-manager
+- Support for NSTextView  
+- No need for a root view that extends an interactivity-manager,NSView children manage their own up,down,over,out,moved.  
 
 **Con:**  
 - You have to manually manage setting the frame of your "Visual" children (which sometimes you cant with moving objs etc)  
-- It will be trickier to implement animation
+- It will be trickier to implement animation  
 
 **"Root NSView w/ CALayer"**   
 **Pro:**  
 - You don't have to manually manage setting the frame of your "Visual" children (which sometimes you cant with moving objs etc)  
-- It will be easier to implement animation
+- It will be easier to implement animation  
+- Could be faster  
+- Easier to port to IOS (IOS uses CALayer)  
 
 **Con:**  
 - You will have to manage the interactivity from the root NSView. (passing down,up,over,moved etc down to the up-most visual child)  
 - You will have to manage the hit-area of the "visual" children by using the built in isPointWithin(rect/path/circle/ellipse/etc)  
-- Root NSView will need to extend a form of Interactivity manager.
+- Root NSView will need to extend a form of Interactivity manager.  
 - It will be harder to implement the full features NSTextView (this will need to be manually implemented in the root view etc etc)  
 
 ## **NSView and CALayer combo**
