@@ -22,6 +22,7 @@
 - You will have to manage the hit-area of the "visual" children by using the built in isPointWithin(rect/path/circle/ellipse/etc)  
 - Root NSView will need to extend a form of Interactivity manager.  
 - It will be harder to implement the full features NSTextView (this will need to be manually implemented in the root view etc etc)  
+- you have to use layer.addSubLayer(Element()) or implement an add(Element()) that would do the same. Its both slightly cognitively harder to grasp  
 
 **Todo:**  
 - [ ] test the CATextField with a few of the most important Text API calls
