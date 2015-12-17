@@ -25,6 +25,7 @@
 - you have to use layer.addSubLayer(Element()) or implement an add(Element()) that would do the same. Its both slightly cognitively harder to grasp  
 
 **Todo:**  
+Make sure you got layer hosred vs layer backed right. Tht both doesnt wotk w / o clipping
 - [ ] test the CATextField with a few of the most important Text API calls
 - [ ] create a test case for the "Root NSView w/ CALayer" scheme
   - [ ] Test the button interactivity cases. 
