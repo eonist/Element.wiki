@@ -1,3 +1,19 @@
+## **Cross-roads**
+**"NSView & CALayer combo"**  
+**Pro:**  
+
+**Con:**  
+- You have to manually manage setting the frame of your "Visual" children (which sometimes you cant with moving objs etc)  
+
+**"Root NSView w/ CALayer"**  
+**Pro:**  
+- You don't have to manually manage setting the frame of your "Visual" children (which sometimes you cant with moving objs etc)  
+
+**Con:**  
+- You will have to manage the interactivity from the root NSView. (passing down,up,over,moved etc down to the up-most visual child)  
+- You will have to manage the hit-area of the "visual" children by using the built in isPointWithin(rect/path/circle/ellipse/etc)  
+- Root NSView will need to extend a form of Interactivity manager.  
+
 ## **NSView and CALayer combo**
 NSView's for interactivity and CALayers for displaying graphics. CALAyers doesn't have interactivity (this can be injected through a root NSView, but this seems hacky) So the best approach seems to combine both. This also solve the sibling overlapping problem, but poses a problem with clipping the frame. This can be mitigated by separating the stroking and filling. This will now be done in the BaseGraphic class. 
 
