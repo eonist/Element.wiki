@@ -8,6 +8,7 @@
 **Con:**  
 - You have to manually manage setting the frame of your "Visual" children (which sometimes you cant with moving objs etc)  
 - It will be trickier to implement animation  
+- Tricker to implement drag and drop inside a window (drag and drop between windows is as easy/hard)  
 
 **"Root NSView w/ CALayer"**   
 **Pro:**  
@@ -21,6 +22,12 @@
 - You will have to manage the hit-area of the "visual" children by using the built in isPointWithin(rect/path/circle/ellipse/etc)  
 - Root NSView will need to extend a form of Interactivity manager.  
 - It will be harder to implement the full features NSTextView (this will need to be manually implemented in the root view etc etc)  
+
+Tasks:
+- [ ] test the CATextField with a few of the most important Text API calls
+- [ ] create a test case for the "Root NSView w/ CALayer" scheme
+  - [ ] Test 
+
 
 ## **NSView and CALayer combo**
 NSView's for interactivity and CALayers for displaying graphics. CALAyers doesn't have interactivity (this can be injected through a root NSView, but this seems hacky) So the best approach seems to combine both. This also solve the sibling overlapping problem, but poses a problem with clipping the frame. This can be mitigated by separating the stroking and filling. This will now be done in the BaseGraphic class. 
