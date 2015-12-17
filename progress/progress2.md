@@ -6,7 +6,7 @@
 - Cognitively easier to grasp the framework  
 
 **Con:**  
-- You have to manually manage setting the frame of your "Visual" children (which sometimes you cant with moving objs etc)  
+- You have to manually manage offsetting the frame of your "Visual" children (which sometimes you cant with moving objs etc)  , **what if a subchild has a stroke that extends beyond the frame of the NSView parent etc.** (trouble)  
 - It will be trickier to implement animation  
 - Tricker to implement drag and drop inside a window (drag and drop between windows is as easy/hard)  
 
