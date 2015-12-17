@@ -23,10 +23,14 @@
 - Root NSView will need to extend a form of Interactivity manager.  
 - It will be harder to implement the full features NSTextView (this will need to be manually implemented in the root view etc etc)  
 
-Tasks:
+**Todo:**  
 - [ ] test the CATextField with a few of the most important Text API calls
 - [ ] create a test case for the "Root NSView w/ CALayer" scheme
-  - [ ] Test 
+  - [ ] Test the button interactivity cases. 
+    - [ ] over,out,down,up,upinside,upoutside,moved
+    - [ ] take a look at how slider is implemented in the old Element project
+    - [ ] make an example where you add an event-listener to the window interactivity manager. 
+      - [ ] Can you get to the window from a CALayer?
 
 
 ## **NSView and CALayer combo**
