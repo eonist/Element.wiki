@@ -10,11 +10,11 @@ Why is using layer-backed views so important? Because you need NSLayer, and hand
 **Note:**  
 Remove the notion of center line-offset. as it is not used in the old Element concept  
 
-NOTE:
-You cant add a dropshadow on a layer-backed view and have it be visible outside of its frame. However this could be implemented either via the framework (offseting the frame etc) or manually by adding some margin or padding to achieve the same result. 
+**NOTE:**
+You cant add a dropshadow on a layer-backed view and have it be visible outside of its frame. However this could be implemented either via the framework (offseting the frame etc) or manually by adding some margin or padding to achieve the same result. The later would be preferred since it makes the framework easier to grasp. And the cost of manually being aware that you need to add some padding for the dropshadow to be visible, isn't that big of a deal. (same with the focus ring) Moving on!
 
-- [ ] Figure out how you archived dropshadow before. You need to be able to draw a dropshadow on layer-backed views without resorting to padding and margin etc. If this doesn't work, then we are back to the pure Core Animation approach again. 
 - [ ] **Start implementing the new border paradigm (that is closer to the original concept), test it with a basic element then make a button etc**
+- [x] Figure out how you archived dropshadow before. You need to be able to draw a dropshadow on layer-backed views without resorting to padding and margin etc. If this doesn't work, then we are back to the pure Core Animation approach again. 
 - [x] Make a project search in atom first to see if anything uses it. doubtfully
 - [x] Research if you can draw a shadow on a layer. (this could work great as a focus ring) (you cant)
 - [x] You could test if you can add a layer-backed view to a View that doesn't clip its frame. If this works it could enable you to have more freedom. (This didn't work, as soon as you add a layer-backed view, the entire hierarchy starts to adhere to clipping fo the frame)
