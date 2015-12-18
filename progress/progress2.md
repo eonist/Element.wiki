@@ -1,4 +1,4 @@
-## **Good news everyone**
+## **"Good news everyone"**
 Turns out that in the original concept of Element, the borders aren't drawn outside the frame of the Element. Its drawn inside, and then the fill is offset in order to support this. (the concept of outside border vs inside border still applies, inside means the side that is inside is also hidden) If you think about it, it actually makes more sense. since you want a button to be exactly 100x20. not 100x20 + or - border width + or - margins etc. If you want a button that is 100x20 w/ a 2px border you simply make the size: 96x16. this way everything fits snuggly inside a 100x20 block. And also if a border was drawn outside of the actual frame then you couldn't set a button at x:0 it would then be hidden outside of the window. 
 
 This is great news because it will allow for the framework to use an NSView hierarchy that is layer backed. Opposed to a layer-hosted approach. (Layer-hosted wouldn't let children add NSViews) 
@@ -20,7 +20,7 @@ You cant add a dropshadow on a layer-backed view and have it be visible outside 
 - [x] You could test if you can add a layer-backed view to a View that doesn't clip its frame. If this works it could enable you to have more freedom. (This didn't work, as soon as you add a layer-backed view, the entire hierarchy starts to adhere to clipping fo the frame)
 - [x] Also do more research into bound vs frame as this seems to be unclear at present time of writing. 
 
-Note: TWUI has a class that enables CaTextLayer to be edited and selected: https://github.com/twitter/twui/blob/49d3062006e0fb4d6e904dbcebfb4ffdfb629f21/lib/UIKit/TUITextEditor.m
+Note: TWUI has a class that enables CaTextLayer to be edited and selected: [link](https://github.com/twitter/twui/blob/49d3062006e0fb4d6e904dbcebfb4ffdfb629f21/lib/UIKit/TUITextEditor.m) 
 
 TWUI uses CALayer for everything, the drawback with this approach is that you also get a lot of overhead. You have to manually implement as it seems a complex custom CATextLayer subclass, in order to be able to edit any text etc. 
 This could revive the CALayer approach on a later date though. If it is needed for animation etc. or there is a roadblock in the layer backed approach.
