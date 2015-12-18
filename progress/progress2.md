@@ -3,6 +3,11 @@ Turns out that in the original concept of Element, the borders aren't drawn outs
 
 This is great news because it will allow for the framework to use an NSView hierarchy that is layer backed. Opposed to a layer-hosted approach. (Layer-hosted wouldn't let children add NSViews) 
 
+The only back-draw I can think of is that you have to make sure that "Container views" needs to allocate enough width and height for its children to be drawn in. You cant simply add a container and have it automatically not clip.
+
+- [ ] You could test if you can add a layer-backed view to a View that doesn't clip its frame. If this works it could enable you to have more freedom. 
+- [ ] Also do more research into bound vs frame as this seems to be unclear at present time of writing. 
+
 
 ## **Cross-roads**
 **"NSView & CALayer combo"**  
