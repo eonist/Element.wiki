@@ -25,7 +25,7 @@
 - you have to use layer.addSubLayer(Element()) or implement an add(Element()) that would do the same. Its both slightly cognitively harder to grasp  
 
 **Todo:**  
-- [ ] Make sure you got layer hosted vs layer backed right. That both doesn't work w / o clipping
+- [x] Make sure you got layer hosted vs layer backed right. That both doesn't work w / o clipping
 - [ ] test the CATextField with a few of the most important Text API calls
 - [ ] create a test case for the "Root NSView w/ CALayer" scheme
   - [ ] Test the button interactivity cases. 
@@ -35,6 +35,8 @@
       - [ ] Can you get to the window from a CALayer?
     - [ ] Make sure you can disable a CALayer so that the CALayer under it actually gets the mouse action (this is required to get drag and drop working)
 
+**SIDE-NOTE:**    
+There is a third option: Going back to using drawRect with the sibling overlapping problem. But then experimenting with different ways one could seperate the calculation of the graphics and the actual drawing, the drawing would have no calculation and the calculation would only happen if the graphic needed an update. THen you could setup a way for the siblings to notify its parent that would then drawRect both siblings in the order they were first drawn. 
 
 ## **NSView and CALayer combo**
 NSView's for interactivity and CALayers for displaying graphics. CALAyers doesn't have interactivity (this can be injected through a root NSView, but this seems hacky) So the best approach seems to combine both. This also solve the sibling overlapping problem, but poses a problem with clipping the frame. This can be mitigated by separating the stroking and filling. This will now be done in the BaseGraphic class. 
