@@ -8,10 +8,15 @@ The only drawback I can think of is that you have to make sure that "Container v
 Why is using layer-backed views so important? Because you need NSLayer, and handling interactivity on each individual view seems like a better approach. Also utilizing the rich NSTextField class simplify things a lot. 
 
 **Note:**  
-Remove the notion of center line-offset.  
+Remove the notion of center line-offset. as it is not used in the old Element concept  
+
+NOTE:
+You cant add a dropshadow on a layer-backed view and have it be visible outside of its frame. However this could be implemented either via the framework (offseting the frame etc) or manually by adding some margin or padding to achive the same result. 
+
+- [ ] Figure out how you achived dropshadow before. You need to be able to draw a dropshadow on layer-backed views without resorting to padding and margin etc. 
 - [ ] **Start implementing the new border paradigm (that is closer to the original concept), test it with a basic element then make a button etc**
 - [x] Make a project search in atom first to see if anything uses it. doubtfully
-- [ ] **Research if you can draw a shadow on a layer. (this could work great as a focus ring)**
+- [x] Research if you can draw a shadow on a layer. (this could work great as a focus ring) (you cant)
 - [x] You could test if you can add a layer-backed view to a View that doesn't clip its frame. If this works it could enable you to have more freedom. (This didnt work, as soon as you add a layer-backed view, the entire hierarchy starts to adhere to clipping fo the frame)
 - [x] Also do more research into bound vs frame as this seems to be unclear at present time of writing. 
 
