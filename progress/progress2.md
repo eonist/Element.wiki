@@ -11,19 +11,19 @@ Why is using layer-backed views so important? Because you need NSLayer, and hand
 Remove the notion of center line-offset. as it is not used in the old Element concept  
 
 NOTE:
-You cant add a dropshadow on a layer-backed view and have it be visible outside of its frame. However this could be implemented either via the framework (offseting the frame etc) or manually by adding some margin or padding to achive the same result. 
+You cant add a dropshadow on a layer-backed view and have it be visible outside of its frame. However this could be implemented either via the framework (offseting the frame etc) or manually by adding some margin or padding to achieve the same result. 
 
-- [ ] Figure out how you achived dropshadow before. You need to be able to draw a dropshadow on layer-backed views without resorting to padding and margin etc. 
+- [ ] Figure out how you archived dropshadow before. You need to be able to draw a dropshadow on layer-backed views without resorting to padding and margin etc. If this doesn't work, then we are back to the pure Core Animation approach again. 
 - [ ] **Start implementing the new border paradigm (that is closer to the original concept), test it with a basic element then make a button etc**
 - [x] Make a project search in atom first to see if anything uses it. doubtfully
 - [x] Research if you can draw a shadow on a layer. (this could work great as a focus ring) (you cant)
-- [x] You could test if you can add a layer-backed view to a View that doesn't clip its frame. If this works it could enable you to have more freedom. (This didnt work, as soon as you add a layer-backed view, the entire hierarchy starts to adhere to clipping fo the frame)
+- [x] You could test if you can add a layer-backed view to a View that doesn't clip its frame. If this works it could enable you to have more freedom. (This didn't work, as soon as you add a layer-backed view, the entire hierarchy starts to adhere to clipping fo the frame)
 - [x] Also do more research into bound vs frame as this seems to be unclear at present time of writing. 
 
 Note: TWUI has a class that enables CaTextLayer to be edited and selected: https://github.com/twitter/twui/blob/49d3062006e0fb4d6e904dbcebfb4ffdfb629f21/lib/UIKit/TUITextEditor.m
 
-TWUI uses CALayer for everything, the backdraw with this approach is that you also get alot of overhead. You have to manually implement as it seems a complex custom CATextLayer subclass, inorder to be able to edit any text etc. 
-THis could revive the calayer apparoach on a later date though. If it is needed for animation etc. or there is a roadblock in the layer backed approach.
+TWUI uses CALayer for everything, the drawback with this approach is that you also get a lot of overhead. You have to manually implement as it seems a complex custom CATextLayer subclass, in order to be able to edit any text etc. 
+This could revive the CALayer approach on a later date though. If it is needed for animation etc. or there is a roadblock in the layer backed approach.
 
 Resources:
 A discussion on Core Text customization in IOS: [here](https://www.cocoanetics.com/2011/01/befriending-core-text/)   
