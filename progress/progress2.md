@@ -35,6 +35,9 @@
       - [ ] Can you get to the window from a CALayer?
     - [ ] Make sure you can disable a CALayer so that the CALayer under it actually gets the mouse action (this is required to get drag and drop working)
 
+NOTE:
+It seems if you set wantsLayerUpdate to false, you can have a NSView and a CALayer in the same root NSView, this isnt revolutionary, but it may allow for NSText to be implemented in the future . no within the CALAyer hierarchy but in the root NSView at least.
+
 **SIDE-NOTE:**    
 There is a third option: Going back to using drawRect with the sibling overlapping problem. But then experimenting with different ways one could seperate the calculation of the graphics and the actual drawing, the drawing would have no calculation and the calculation would only happen if the graphic needed an update. THen you could setup a way for the siblings to notify its parent that would then drawRect both siblings in the order they were first drawn. 
 
