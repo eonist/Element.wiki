@@ -22,6 +22,7 @@ You cant add a dropshadow on a layer-backed view and have it be visible outside 
 
 Note: TWUI has a class that enables CaTextLayer to be edited and selected: [link](https://github.com/twitter/twui/blob/49d3062006e0fb4d6e904dbcebfb4ffdfb629f21/lib/UIKit/TUITextEditor.m) 
 
+NOTE:  
 Also apple has some information on how one could implement text selection and editing etc: [link](https://developer.apple.com/library/ios/documentation/StringsTextFonts/Conceptual/TextAndWebiPhoneOS/LowerLevelText-HandlingTechnologies/LowerLevelText-HandlingTechnologies.html) 
 
 TWUI uses CALayer for everything, the drawback with this approach is that you also get a lot of overhead. You have to manually implement as it seems a complex custom CATextLayer subclass, in order to be able to edit any text etc. 
