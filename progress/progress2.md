@@ -15,7 +15,8 @@ Note: Remove the notion of center lineoffset.
 
 Note: TWUI has a class that enables CaTextLayer to be edited and selected: https://github.com/twitter/twui/blob/49d3062006e0fb4d6e904dbcebfb4ffdfb629f21/lib/UIKit/TUITextEditor.m
 
-THis could revive the calayer apparoach
+TWUI uses CALayer for everything, the backdraw with this approach is that you also get alot of overhead. You have to manually implement as it seems a complex custom CATextLayer subclass, inorder to be able to edit any text etc. 
+THis could revive the calayer apparoach on a later date though. If it is needed for animation etc. or there is a roadblock in the layer backed approach.
 
 ## **Cross-roads**
 **"NSView & CALayer combo"**  
