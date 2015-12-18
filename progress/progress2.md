@@ -13,6 +13,9 @@ Note: Remove the notion of center lineoffset.
 - [ ] You could test if you can add a layer-backed view to a View that doesn't clip its frame. If this works it could enable you to have more freedom. 
 - [ ] Also do more research into bound vs frame as this seems to be unclear at present time of writing. 
 
+Note: TWUI has a class that enables CaTextLayer to be edited and selected: https://github.com/twitter/twui/blob/49d3062006e0fb4d6e904dbcebfb4ffdfb629f21/lib/UIKit/TUITextEditor.m
+
+THis could revive the calayer apparoach
 
 ## **Cross-roads**
 **"NSView & CALayer combo"**  
