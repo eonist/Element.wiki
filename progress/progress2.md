@@ -1,5 +1,5 @@
 ## **Good news everyone**
-Turns out that in the original concept of Element, the borders aren't drawn outside the frame of the Element. Its drawn inside, and then the fill is offset in order to support this. (the concept of outside border vs inside border still applies, inside means the side that is inside is also hidden) If you think about it, it actually makes more sense. since you want a button to be exactly 100x20. not 100x20 + or - border width + or - margins etc. If you want a button that is 100x20 w/ a 2px border you simply make the size: 96x16. this way everything fits inside a 100x20 block.
+Turns out that in the original concept of Element, the borders aren't drawn outside the frame of the Element. Its drawn inside, and then the fill is offset in order to support this. (the concept of outside border vs inside border still applies, inside means the side that is inside is also hidden) If you think about it, it actually makes more sense. since you want a button to be exactly 100x20. not 100x20 + or - border width + or - margins etc. If you want a button that is 100x20 w/ a 2px border you simply make the size: 96x16. this way everything fits snuggly inside a 100x20 block. And also if a border was drawn outside of the actual frame then you couldn't set a button at x:0 it would then be hidden outside of the window. 
 
 This is great news because it will allow for the framework to use an NSView hierarchy that is layer backed. Opposed to a layer-hosted approach. (Layer-hosted wouldn't let children add NSViews) 
 
@@ -9,6 +9,7 @@ Why is using layer-backed views so important? Because you need NSLayer, and hand
 
 Note: Remove the notion of center lineoffset.  
 - [ ] Make a project search in atom first to see if anything uses it. doubtfully
+- [ ] Research if you can draw a shadow on a layer. (this could work great as a focus ring)
 - [ ] You could test if you can add a layer-backed view to a View that doesn't clip its frame. If this works it could enable you to have more freedom. 
 - [ ] Also do more research into bound vs frame as this seems to be unclear at present time of writing. 
 
