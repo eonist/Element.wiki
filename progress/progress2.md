@@ -1,5 +1,7 @@
 ## **Good news everyone**
-Turns out that in the orginial concept of Element, the borders arent drawn outside the frame of the Element. Its drawn inside, and then the fill is offset in order to support this. 
+Turns out that in the original concept of Element, the borders aren't drawn outside the frame of the Element. Its drawn inside, and then the fill is offset in order to support this. (the concept of outside border vs inside border still applies, inside means the side that is inside is also hidden) 
+
+This is great news because it will allow for the framework to use an NSView hierarchy that is layer backed. Opposed to a layer-hosted approach. (which wouldn't let children add NSViews)
 
 
 ## **Cross-roads**
