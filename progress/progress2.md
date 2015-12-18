@@ -28,6 +28,8 @@ This could revive the CALayer approach on a later date though. If it is needed f
 Resources:
 A discussion on Core Text customization in IOS: [here](https://www.cocoanetics.com/2011/01/befriending-core-text/)   
 
+Conclusion: 
+So going forward we will go with the Layer-backed scheme. However this may be changed in the future, if Core Animation is needed for animation purposes (this requires an effort to make an editable CATextLayer, think TWUI) But it probably will be alot faster aswell something like the list view may actually require this. So go with plan A but revert to plan B if plan A fails.
 
 ## **Cross-roads**
 **"NSView & CALayer combo"**  
