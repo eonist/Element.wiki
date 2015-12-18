@@ -20,18 +20,18 @@ You cant add a dropshadow on a layer-backed view and have it be visible outside 
 - [x] You could test if you can add a layer-backed view to a View that doesn't clip its frame. If this works it could enable you to have more freedom. (This didn't work, as soon as you add a layer-backed view, the entire hierarchy starts to adhere to clipping fo the frame)
 - [x] Also do more research into bound vs frame as this seems to be unclear at present time of writing. 
 
-Note: TWUI has a class that enables CaTextLayer to be edited and selected: [link](https://github.com/twitter/twui/blob/49d3062006e0fb4d6e904dbcebfb4ffdfb629f21/lib/UIKit/TUITextEditor.m) 
+**Note:** TWUI has a class that enables CaTextLayer to be edited and selected: [link](https://github.com/twitter/twui/blob/49d3062006e0fb4d6e904dbcebfb4ffdfb629f21/lib/UIKit/TUITextEditor.m) 
 
-NOTE:  
-Also apple has some information on how one could implement text selection and editing etc: [link](https://developer.apple.com/library/ios/documentation/StringsTextFonts/Conceptual/TextAndWebiPhoneOS/LowerLevelText-HandlingTechnologies/LowerLevelText-HandlingTechnologies.html) 
+**NOTE:**  
+Also apple has some information on how one could implement text selection and editing etc: (this may come in handy if you choose to implement your own textView that has selection and editing capabilities) [link](https://developer.apple.com/library/ios/documentation/StringsTextFonts/Conceptual/TextAndWebiPhoneOS/LowerLevelText-HandlingTechnologies/LowerLevelText-HandlingTechnologies.html) 
 
 TWUI uses CALayer for everything, the drawback with this approach is that you also get a lot of overhead. You have to manually implement as it seems a complex custom CATextLayer subclass, in order to be able to edit any text etc. 
 This could revive the CALayer approach on a later date though. If it is needed for animation etc. or there is a roadblock in the layer backed approach.
 
-Resources:
+**Resources:**
 A discussion on Core Text customization in IOS: [here](https://www.cocoanetics.com/2011/01/befriending-core-text/)   
 
-Conclusion: 
+**Conclusion:** 
 So going forward we will go with the Layer-backed scheme. However this may be changed in the future, if Core Animation is needed for animation purposes (this requires an effort to make an editable CATextLayer, think TWUI) But it probably will be alot faster aswell something like the list view may actually require this. So go with plan A but revert to plan B if plan A fails.
 
 ## **Cross-roads**
