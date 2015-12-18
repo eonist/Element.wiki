@@ -1,3 +1,7 @@
+## **Good news everyone**
+Turns out that in the orginial concept of Element, the borders arent drawn outside the frame of the Element. Its drawn inside, and then the fill is offset in order to support this. 
+
+
 ## **Cross-roads**
 **"NSView & CALayer combo"**  
 **Pro:**  
@@ -7,8 +11,10 @@
 
 **Con:**  
 - You have to manually manage offsetting the frame of your "Visual" children (which sometimes you cant with moving objs etc)  , **what if a subchild has a stroke that extends beyond the frame of the NSView parent etc.** (trouble)  
+- The only way to support borders would be to have all borders draw inside the frame. NO support for center. and outside would actually hide borders. 
 - It will be trickier to implement animation  
-- Tricker to implement drag and drop inside a window (drag and drop between windows is as easy/hard)  
+- Tricker to implement drag and drop inside a window (drag and drop between windows is as easy/hard)
+  
 
 **"Root NSView w/ CALayer"**   
 **Pro:**  
