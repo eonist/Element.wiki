@@ -3,9 +3,9 @@ Turns out that in the original concept of Element, the borders aren't drawn outs
 
 This is great news because it will allow for the framework to use an NSView hierarchy that is layer backed. Opposed to a layer-hosted approach. (Layer-hosted wouldn't let children add NSViews) 
 
-The only back-draw I can think of is that you have to make sure that "Container views" needs to allocate enough width and height for its children to be drawn in. You cant simply add a container and have it automatically not clip. 
+The only drawback I can think of is that you have to make sure that "Container views" needs to allocate enough width and height for its children to be drawn in. You cant simply add a container and have it automatically not clip. 
 
-Why is using layer-backed views so important? Because you need NSLayer, and handling interactivity on each individual view seems like a better approach.
+Why is using layer-backed views so important? Because you need NSLayer, and handling interactivity on each individual view seems like a better approach. Also utilizing the rich NSTextField class simplify things a lot. 
 
 Note: Remove the notion of center lineoffset.  
 - [ ] Make a project search in atom first to see if anything uses it. doubtfully
