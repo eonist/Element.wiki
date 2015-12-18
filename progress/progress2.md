@@ -9,10 +9,11 @@ Why is using layer-backed views so important? Because you need NSLayer, and hand
 
 **Note:**  
 Remove the notion of center line-offset.  
+- [ ] **Start implementing the new border paradigm (that is closer to the original concept), test it with a basic element then make a button etc**
 - [x] Make a project search in atom first to see if anything uses it. doubtfully
-- [ ] Research if you can draw a shadow on a layer. (this could work great as a focus ring)
+- [ ] **Research if you can draw a shadow on a layer. (this could work great as a focus ring)**
 - [x] You could test if you can add a layer-backed view to a View that doesn't clip its frame. If this works it could enable you to have more freedom. (This didnt work, as soon as you add a layer-backed view, the entire hierarchy starts to adhere to clipping fo the frame)
-- [ ] Also do more research into bound vs frame as this seems to be unclear at present time of writing. 
+- [x] Also do more research into bound vs frame as this seems to be unclear at present time of writing. 
 
 Note: TWUI has a class that enables CaTextLayer to be edited and selected: https://github.com/twitter/twui/blob/49d3062006e0fb4d6e904dbcebfb4ffdfb629f21/lib/UIKit/TUITextEditor.m
 
@@ -55,8 +56,8 @@ A discussion on Core Text customization in IOS: [here](https://www.cocoanetics.c
 - [x] Make sure you got layer hosted vs layer backed right. That both doesn't work w / o clipping
 - [x] test the CATextField with a few of the most important Text API calls
 - [ ] try pinch to zoom, and other gestures (must work on a CALayer aswell)
-- [ ] play around with the catextlayer and see what you can do. If this works its major anyway.
-- [ ] **CATextLayer cant be selected, CALayer has no Interactivity, So look for ways to add functionality to CATextLayer**
+- [ ] play around with the catextlayer and see what you can do. If this works its major anyway. (Apple docs has a ref to a way to geometricaly measure core text etc)
+- [x] **CATextLayer cant be selected, CALayer has no Interactivity, So look for ways to add functionality to CATextLayer** (TWUI has an example)
 - [ ] create a test case for the "Root NSView w/ CALayer" scheme
   - [ ] Test the button interactivity cases. 
     - [ ] over,out,down,up,upinside,upoutside,moved
