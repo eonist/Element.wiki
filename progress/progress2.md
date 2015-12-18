@@ -8,7 +8,7 @@ The only drawback I can think of is that you have to make sure that "Container v
 Why is using layer-backed views so important? Because you need NSLayer, and handling interactivity on each individual view seems like a better approach. Also utilizing the rich NSTextField class simplify things a lot. 
 
 **Note:**  
-Remove the notion of center lineoffset.  
+Remove the notion of center line-offset.  
 - [x] Make a project search in atom first to see if anything uses it. doubtfully
 - [ ] Research if you can draw a shadow on a layer. (this could work great as a focus ring)
 - [ ] You could test if you can add a layer-backed view to a View that doesn't clip its frame. If this works it could enable you to have more freedom. 
