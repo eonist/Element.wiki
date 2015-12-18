@@ -25,7 +25,7 @@
 - you have to use layer.addSubLayer(Element()) or implement an add(Element()) that would do the same. Its both slightly cognitively harder to grasp  
 
 **Todo:**  
-Make sure you got layer hosred vs layer backed right. Tht both doesnt wotk w / o clipping
+- [ ] Make sure you got layer hosted vs layer backed right. That both doesn't work w / o clipping
 - [ ] test the CATextField with a few of the most important Text API calls
 - [ ] create a test case for the "Root NSView w/ CALayer" scheme
   - [ ] Test the button interactivity cases. 
@@ -33,6 +33,7 @@ Make sure you got layer hosred vs layer backed right. Tht both doesnt wotk w / o
     - [ ] take a look at how slider is implemented in the old Element project
     - [ ] make an example where you add an event-listener to the window interactivity manager. 
       - [ ] Can you get to the window from a CALayer?
+    - [ ] Make sure you can disable a CALayer so that the CALayer under it actually gets the mouse action (this is required to get drag and drop working)
 
 
 ## **NSView and CALayer combo**
