@@ -1,3 +1,7 @@
+## Part 2
+Atom.io uses a lot of cpu when text files become lengthy (>1000 lines). (I presume its because of the spellchecker etc) Thats why the progress will now continue in another markdown file: To keep things efficient.    
+[Follow the Progress here part 2](https://github.com/eonist/Element/wiki/Progress2) 
+
 ## **Overlapping Views in OSX**
 Research indicates that to solve the overlapping sibling View problem in OSX one needs to look into:   
 
