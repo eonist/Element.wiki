@@ -18,6 +18,10 @@ Note: TWUI has a class that enables CaTextLayer to be edited and selected: https
 TWUI uses CALayer for everything, the backdraw with this approach is that you also get alot of overhead. You have to manually implement as it seems a complex custom CATextLayer subclass, inorder to be able to edit any text etc. 
 THis could revive the calayer apparoach on a later date though. If it is needed for animation etc. or there is a roadblock in the layer backed approach.
 
+Resources:
+A discussion on Core Text customization in IOS: [here](https://www.cocoanetics.com/2011/01/befriending-core-text/)   
+
+
 ## **Cross-roads**
 **"NSView & CALayer combo"**  
 **Pro:**  
