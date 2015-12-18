@@ -9,7 +9,7 @@ Why is using layer-backed views so important? Because you need NSLayer, and hand
 
 **NOTE:**
 A way to avoid having the Skin class editing the size of the element class (major design flaw) is to always draw the border of an Element inside the frame of the Element. The only difference would be that you would have to add the thickness of the border to your button width if you really needed the fill to be the exactly say 100px. then the size would be 104px if the border thickness is 2px. (This isnt exactly "the css box model way" of doing things)
-- [ ] Take a look around and see if this can be a potential problem before you settle on this solution.
+- [x] Take a look around and see if this can be a potential problem before you settle on this solution.
 
 **Note:**  
 Remove the notion of center line-offset. as it is not used in the old Element concept  
