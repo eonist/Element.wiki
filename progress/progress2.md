@@ -8,10 +8,10 @@ The only drawback I can think of is that you have to make sure that "Container v
 Why is using layer-backed views so important? Because you need NSLayer, and handling interactivity on each individual view seems like a better approach. Also utilizing the rich NSTextField class simplify things a lot. 
 
 **NOTE:**
-A way to avoid having the Skin class editing the size of the element class (major design flaw) is to always draw the border of an Element inside the frame of the Element. The only difference would be that you would have to add the thickness of the border to your button width if you really needed the fill to be the exactly say 100px. then the size would be 104px if the border thickness is 2px. (This isn't exactly "the css box model way" of doing things) **It would keep the project moving** and implementing "the pure Core Animation approach" wouldn't be that much work later if it is needed. One could argue that the way the css box model works its easier to embed an image and have the image have a border around it self, or similarly with an svg asset. However you could still do this by using the layered skin. then either set a padding or an individual offset on this layer. 
+A way to avoid having the Skin class editing the size of the element class (major design flaw) is to always draw the border of an Element inside the frame of the Element. The only difference would be that you would have to add the thickness of the border to your button width if you really needed the fill to be the exactly say 100px. then the size would be 104px if the border thickness is 2px. (This isn't exactly "the css box model way" of doing things) **It would keep the project moving** and implementing "the pure Core Animation approach" wouldn't be that much work later if it is needed. One could argue that the way the css box model works its easier to embed an image and have the image have a border around it self, or similarly with an svg asset. However you could still do this by using the skin layers. then either set a padding or an individual offset on this skin layer. 
 
 - [x] Take a look around and see if this can be a potential problem before you settle on this solution.  
-- [ ] Take a look at the old notes about the box model
+- [x] Take a look at the old notes about the box model
 
 **Note:**  
 Remove the notion of center line-offset. as it is not used in the old Element concept  
