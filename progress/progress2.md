@@ -27,6 +27,7 @@
 **Todo:**  
 - [x] Make sure you got layer hosted vs layer backed right. That both doesn't work w / o clipping
 - [x] test the CATextField with a few of the most important Text API calls
+- [ ] play around with the catextlayer and see what you can do. If this works its major anyway.
 - [ ] **CATextLayer cant be selected, CALayer has no Interactivity, So look for ways to add functionality to CATextLayer**
 - [ ] create a test case for the "Root NSView w/ CALayer" scheme
   - [ ] Test the button interactivity cases. 
