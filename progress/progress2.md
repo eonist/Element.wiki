@@ -1,5 +1,7 @@
 ## **CALayer and Context**
-It seems you can only get the context of a calayer only within the clousure of the drawInContext or 
+It seems you can only get the context of a calayer only within the drawInContext method or the displayLayer method. The downside of this is that you have to either use the CALAyer delegate, which can only handle one delegate, or can it? why not handle 2 CALAyers with one delegate?
+
+The other way to solve this is to utilize only 1 CALayer. and do the clipping of the stroke purley in Quartz.  
 
 
 ## **CALayerDelegate**
