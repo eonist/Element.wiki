@@ -11,12 +11,16 @@ Use the layout method in layer-backed view to setup the text, and then you call 
 an upside by going with the layer backed approach is that it will be way easier to port Element to IOS as well, since you then can utilize the TextField class in IOS. and not have to worry about implementing ca-texx-tlayer for ios. (unless ios has a great calayertextfield)
 
 **NOTE:**  
-with layerbacked views you will have to add padding in order for outer shadows to show
+With layer-backed views you will have to add padding in order for outer shadows to show. its a drawback that layerhosted views doesnt have.
 
 - [ ] Watch the entire layer-backed view video again (so that you pick up any thing you have missed)
 - [ ] Review all the notes on layer-backed views
 - [ ] also study the core animation book
 - [ ] study the drawkit code, does he use calayers?
+- [ ] test how padding and margin works with the old element
+
+**NOTE**
+padding and margin needs to be applied to the frame of the skin. skin can be a calayer but then textskin needs to bensview and you will need to create two base skin classes.
 
 ## **"Good news everyone"**
 Turns out that in the original concept of Element, the borders aren't drawn outside the frame of the Element. Its drawn inside, and then the fill is offset in order to support this. (the concept of outside border vs inside border still applies, inside means the side that is inside is also hidden) If you think about it, it actually makes more sense. since you want a button to be exactly 100x20. not 100x20 + or - border width + or - margins etc. If you want a button that is 100x20 w/ a 2px border you simply make the size: 96x16. this way everything fits snuggly inside a 100x20 block. And also if a border was drawn outside of the actual frame then you couldn't set a button at x:0 it would then be hidden outside of the window. 
