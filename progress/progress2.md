@@ -11,7 +11,7 @@ Use the layout method in layer-backed view to setup the text, and then you call 
 an upside by going with the layer backed approach is that it will be way easier to port Element to IOS as well, since you then can utilize the TextField class in IOS. and not have to worry about implementing ca-texx-tlayer for ios. (unless ios has a great calayertextfield)
 
 **NOTE:**  
-With layer-backed views you will have to add margin in order for outer shadows to show. its a drawback that layerhosted views doesn't have. you could also add padding to the parent to achieve the same result. 
+With layer-backed views you will have to add margin in order for outer shadows to show. its a drawback that layerhosted views doesn't have. you could also add padding to the parent to achieve the same result. (the last part applies only if you choose to implement CALayer for graphical skins) 
 
 **NOTE**   
 Unlike the original Element concept, the css-box-model is a little different in that everything needs to fit inside the width and the height you set to an Element. This has its negatives and its positives. A positive is that the floating algorithm becomes much easier to implement. as you can rely on the with and the height by it self, 
