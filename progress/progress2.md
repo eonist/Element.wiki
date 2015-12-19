@@ -1,5 +1,5 @@
 ## **CALayer and Context**
-It seems you can only get the context of a calayer only within the drawInContext method or the displayLayer method. The downside of this is that you have to either use the CALAyer delegate, which can only handle one delegate, or can it? why not handle 2 CALAyers with one delegate? And then toggle between the initialize calls with an  if(layer == lineShape) else if(layer == fillShape)  
+It seems you can only get the context of a calayer only within the drawInContext method or the displayLayer method. The downside of this is that you have to either use the CALAyer delegate, which can only handle one delegate, or can it? why not handle 2 CALAyers with one delegate? And then toggle between the initialize calls with an  if(layer == lineShape) else if(layer == fillShape) **This works so we will go with this for now**    
 
 **The second way** to solve this is to utilize only 1 CALayer. and do the clipping of the stroke purely in Quartz.  
 
