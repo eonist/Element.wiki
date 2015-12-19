@@ -1,11 +1,17 @@
 ## **The layer-backed approach**
 What if Skin extended CALayer, and each decoratable also was a CALayer. As skin has no benefit of being an NSView, except for the TextSkin. So no go. Keep skin as an NSView that is layer-backed with many decoratables with 2 shape composited. FillShape and LineShape
 
-**NOTE:**
+**NOTE:**  
 Theoretically Skin could be a CGContext drawer not extending anything. (as it was setup in the begining), although CALayers have the added benefit that they are cached to the graphics card individually. And if you update one layer, then the other layers doesn't need to updating etc.
 
-**NOTE:**
+**NOTE:**  
 Use the layout method in layer-backed view to setup the text, and then you call needsLayoutUpdate when you call the setText() method, this way you don't update the graphics behind etc. 
+
+**NOTE:**  
+an upside by going with the layer backed approach is that it will be way easier to port Element to IOS as well, since you then can utilize the TextField class in IOS. and not have to worry about implementing ca-texx-tlayer for ios. (unless ios has a great calayertextfield)
+
+**NOTE:**  
+with layerbacked views you will have to add padding in order for outer shadows to show
 
 - [ ] Watch the entire layer-backed view video again (so that you pick up any thing you have missed)
 - [ ] Review all the notes on layer-backed views
