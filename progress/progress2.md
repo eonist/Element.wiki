@@ -5,13 +5,13 @@ IN this example: NSText and an NSView with regular drawRect is added to the lowe
 
 <img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-19 at 10.36.56.png">
 
-In this example you have a layer-hosted skin. With a NSView child that also has a layer-hosted skin: The great thing about this is that now we can have outer shadow, focus rings you name it in the skins. And not have to worry about clipping. Children are not clipped to their parents etc. Not even by the window view?  But what happens if you add NSText as a child? or a  NSview with drawrect? does it start to clip again? and if so does it matter? Since Text doesn't need to reside outside its frame unlike outer shadow etc. 
+In this example you have a layer-hosted skin. With a NSView child that also has a layer-hosted skin: The great thing about this is that now we can have outer shadow, focus rings you name it in the skins. And not have to worry about clipping. Children are not clipped to their parents etc. Not even by the window view?  But what happens if you add NSText as a child? or a  NSview with drawrect? does it start to clip again? and if so does it matter? Since Text doesn't need to reside outside its frame unlike outer shadow etc.  
+
+<img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-19 at 09.47.55.png">
 
 - [x] DO a test with NSSKin with drawrect in your current setup
 - [x] If the above task works then try NSText
-<img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-19 at 09.47.55.png">
-
-- [ ] Try to add a layer backed NSView to an layer backed NSView, and see if the later clips. If it doesn't then there is no reason to implement Layer hosted views at all. This is amazing and shows why you should cast a wide research net when in trouble. 
+- [ ] Try to add a layer backed NSView to an layer backed NSView, and see if the later clips. If it doesn't then there is no reason to implement a hierarchy of CALayer at all. This is amazing and shows why you should cast a wide research net when in trouble. 
 - [ ] test if the winview doesnt need to clip the framesize aswell
 
 
