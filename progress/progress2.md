@@ -1,7 +1,10 @@
 ## **The odd case of luck**
 I was just testing the Graphic.swift class to implement the "new" css box model when all of a sudden the "old" css box model started to work in a layer-backed view. What was different from before was that the Graphic class did the quartz drawing inside the drawInContext and not in the drawRect as i was testing in Playground.
 
-In this example you have a layer-hosted skin. With a NSView child that also has a layer-hosted skin: The great thing about this is that now we can have outer shadow, focus rings you name it in the skins. And not have to worry about clipping. Children are not clipped to their parents etc. Not even by the window view?  
+In this example you have a layer-hosted skin. With a NSView child that also has a layer-hosted skin: The great thing about this is that now we can have outer shadow, focus rings you name it in the skins. And not have to worry about clipping. Children are not clipped to their parents etc. Not even by the window view?  But what happends if you add NSText as a child? or a  nsview with drawrect? does it start to clip again? and if so does it matter? Since Text doesnt need to reside outside its frame unlike outer shadow etc. 
+
+- [ ] DO a test with NSSKin with drawrect in your current setup
+- [ ] If the above task works then try NSText
 <img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-19 at 09.47.55.png">
 
 - [ ] Try to add a layer backed NSView to an layer backed NSView, and see if the later clips. If it doesn't then there is no reason to implement Layer hosted views at all. This is amazing and shows why you should cast a wide research net when in trouble. 
