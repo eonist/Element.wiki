@@ -9,6 +9,8 @@ In this example you have a layer-hosted skin. With a NSView child that also has 
 
 <img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-19 at 09.47.55.png">
 
+NOTE: a small cavety is that all drawing must be within its own frame. BUt atleast its not clipped by its parent like it was with the layer-backed approach
+
 - [x] DO a test with NSSKin with drawrect in your current setup
 - [x] If the above task works then try NSText
 - [ ] Try to add a layer backed NSView to an layer backed NSView, and see if the later clips. If it doesn't then there is no reason to implement a hierarchy of CALayer at all. This is amazing and shows why you should cast a wide research net when in trouble. 
