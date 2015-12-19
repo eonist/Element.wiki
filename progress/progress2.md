@@ -19,6 +19,8 @@ NOTE: a small cavity is that all drawing must be within its own frame. But at le
 - [ ] Complete the box model 
 - [ ] Start testing with Element code (the fill shape and line shape shouldn't do any style setting of their own)
 - [ ] Test if you can add outer shadow to the Graphic instance.
+- [x] Look into CAShapeLayer (Doesnt support gradient)
+
 ## **The layer-backed approach**
 What if Skin extended CALayer, and each decoratable also was a CALayer. As skin has no benefit of being an NSView, except for the TextSkin. So no go. Keep skin as an NSView that is layer-backed with many decoratables with 2 shape composited. FillShape and LineShape
 
