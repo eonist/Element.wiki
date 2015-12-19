@@ -9,13 +9,13 @@ In this example you have a layer-hosted skin. With a NSView child that also has 
 
 <img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-19 at 09.47.55.png">
 
-NOTE: a small cavety is that all drawing must be within its own frame. BUt atleast its not clipped by its parent like it was with the layer-backed approach
+NOTE: a small cavity is that all drawing must be within its own frame. But at least its not clipped by its parent like it was with the layer-backed approach. The frame of a drawing can be calculated based on the needed space on the fly so not a big deal. 
 
 - [x] DO a test with NSSKin with drawrect in your current setup
 - [x] If the above task works then try NSText
 - [ ] Try to add a layer backed NSView to an layer backed NSView, and see if the later clips. If it doesn't then there is no reason to implement a hierarchy of CALayer at all. This is amazing and shows why you should cast a wide research net when in trouble. 
-- [ ] test if the winview doesnt need to clip the framesize aswell
-
+- [ ] test if the winview doesn't need to clip the frame-size as well
+- [ ] Make sure that you dont have the same problem with overlapping siblings that you had before.
 
 ## **The layer-backed approach**
 What if Skin extended CALayer, and each decoratable also was a CALayer. As skin has no benefit of being an NSView, except for the TextSkin. So no go. Keep skin as an NSView that is layer-backed with many decoratables with 2 shape composited. FillShape and LineShape
