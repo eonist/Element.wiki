@@ -1,3 +1,7 @@
+## **CALayer and Context**
+
+
+
 ## **CALayerDelegate**
 Since there is little information about this class on the internet id thought id write a small notice.  
 1. set the layer.delegate = self  
