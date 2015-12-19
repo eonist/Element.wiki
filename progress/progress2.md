@@ -6,6 +6,9 @@ It seems you can only get the context of a calayer only within the drawInContext
 **The third way** to solve this is to create a Graphics class that stores all the drawing calls in an array, then pops the calls from the array when its ready to draw. This way of doing things could simplify The graphic and graphics class and its supporting code, but its also another level of complexity. 
 - [ ] Research storing method calls and running them when desired. 
 
+**The fourth option** would be to implement a clip variable in the Graphics class, if set the following quartz drawing would be clipped until end of drawing. Could also be a mask. (this option would be more in-tune with the original concept)
+- [ ] research implementing mask in the current Graphics class. 
+
 
 ## **CALayerDelegate**
 Since there is little information about this class on the internet I thought id write a small notice.  
