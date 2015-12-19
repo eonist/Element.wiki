@@ -13,10 +13,11 @@ NOTE: a small cavity is that all drawing must be within its own frame. But at le
 
 - [x] DO a test with NSSKin with drawrect in your current setup
 - [x] If the above task works then try NSText
-- [ ] Try to add a layer backed NSView to an layer backed NSView, and see if the later clips. If it doesn't then there is no reason to implement a hierarchy of CALayer at all. This is amazing and shows why you should cast a wide research net when in trouble. 
+- [x] Try to add a layer backed NSView to an layer backed NSView, and see if the later clips. If it doesn't then there is no reason to implement a hierarchy of CALayer at all. This is amazing and shows why you should cast a wide research net when in trouble. 
 - [ ] test if the winview doesn't need to clip the frame-size as well
 - [ ] Make sure that you dont have the same problem with overlapping siblings that you had before.
-
+- [ ] Compleete the box model 
+- [ ] Start testing with Element code (the fill shape and line shape shouldnt do any style setting of their own)
 ## **The layer-backed approach**
 What if Skin extended CALayer, and each decoratable also was a CALayer. As skin has no benefit of being an NSView, except for the TextSkin. So no go. Keep skin as an NSView that is layer-backed with many decoratables with 2 shape composited. FillShape and LineShape
 
