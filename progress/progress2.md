@@ -1,7 +1,10 @@
 ## **CALayer and Context**
 It seems you can only get the context of a calayer only within the drawInContext method or the displayLayer method. The downside of this is that you have to either use the CALAyer delegate, which can only handle one delegate, or can it? why not handle 2 CALAyers with one delegate? And then toggle between the initialize calls with an  if(layer == lineShape) else if(layer == fillShape)  
 
-The other way to solve this is to utilize only 1 CALayer. and do the clipping of the stroke purely in Quartz.  
+**The second way** to solve this is to utilize only 1 CALayer. and do the clipping of the stroke purely in Quartz.  
+
+**The third way** to solve this is to create a Graphics class that stores all the drawing calls in an array, then pops the calls from the array when its ready to draw. This way of doing things could simplify The graphic and graphics class and its supporting code, but its also another level of complexity. 
+- [ ] Research storing method calls and running them when desired. 
 
 
 ## **CALayerDelegate**
