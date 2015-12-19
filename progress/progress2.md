@@ -1,5 +1,5 @@
 ## **The odd case of luck**
-I was just testing the Graphic.swift class to implement the "new" css box model when all of a sudden the "old" css box model started to work in a layer-backed view. What was different from before was that the Graphic class did the quartz drawing inside the drawInContext and not in the drawRect as i was testing in Playground.
+I was just testing the Graphic.swift class to implement the "new" css box model when all of a sudden the "old" css box model started to work in a layer-backed view. What was different from before was that the Graphic class did the quartz drawing inside the drawInContext and not in the drawRect as i was testing in Playground. Then later it turned out that if you use layer-hosted NSView with NSView children and only use the layer-hosting for the drawing of the graphics in each NSView, then there will be no Clipping. So to sum it up. Use NSView's with layer-hosting to have a unclipped hierarchy of NSViews. If you choose to use NSDraw rect in any of the sub-children you need to set the frame for this NSView only. 
 
 IN this example: NSText and an NSView with regular drawRect is added to the lower-level square. then its offset outside the lowerlevel square to demonstrate the non-cliping approach. 
 
