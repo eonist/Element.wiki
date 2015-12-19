@@ -5,7 +5,10 @@ What if Skin extended CALayer, and each decoratable also was a CALayer. As skin 
 Theoretically Skin could be a CGContext drawer not extending anything. (as it was setup in the begining), although CALayers have the added benefit that they are cached to the graphics card individually. And if you update one layer, then the other layers doesn't need to updating etc.
 
 **NOTE:**
-Use the layout method in layer-backed view to setup the text, and then you call needsLayoutUpdate when you call the setText() method, this way you dont update the graphics behind etc. 
+Use the layout method in layer-backed view to setup the text, and then you call needsLayoutUpdate when you call the setText() method, this way you don't update the graphics behind etc. 
+
+- [ ] Watch the entire layer-backed view video again (so that you pick up any thing you have missed)
+- [ ] Review all the notes on layer-backed views
 
 ## **"Good news everyone"**
 Turns out that in the original concept of Element, the borders aren't drawn outside the frame of the Element. Its drawn inside, and then the fill is offset in order to support this. (the concept of outside border vs inside border still applies, inside means the side that is inside is also hidden) If you think about it, it actually makes more sense. since you want a button to be exactly 100x20. not 100x20 + or - border width + or - margins etc. If you want a button that is 100x20 w/ a 2px border you simply make the size: 96x16. this way everything fits snuggly inside a 100x20 block. And also if a border was drawn outside of the actual frame then you couldn't set a button at x:0 it would then be hidden outside of the window. 
