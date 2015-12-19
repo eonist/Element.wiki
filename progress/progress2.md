@@ -1,5 +1,5 @@
 ## **CALayer and Context**
-
+It seems you can only get the context of a calayer only within the clousure of the drawInContext or 
 
 
 ## **CALayerDelegate**
