@@ -8,7 +8,7 @@ It seems you can only get the context of a calayer only within the drawInContext
 
 
 ## **CALayerDelegate**
-Since there is little information about this class on the internet id thought id write a small notice.  
+Since there is little information about this class on the internet I thought id write a small notice.  
 1. set the layer.delegate = self  
 2. override drawLayer(_ layer: CALayer, inContext ctx: CGContext) or displayLayer(layer: CALayer)) the later enables you to get the context in the same manner you would get the context within a drawRect call, the former allows you to easier get to the context, if you use the later the former wont be called.  
 3. add all your drawing code inside the NSView drawLayer method.  
