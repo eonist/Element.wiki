@@ -1,3 +1,14 @@
+## **CALayerDelegate**
+Since there is little information about this class on the internet id thought id write a small notice.  
+1. set the layer.delegate = self  
+2. override drawLayer(_ layer: CALayer, inContext ctx: CGContext) or displayLayer(layer: CALayer)) the later enables you to get the context in the same manner you would get the context within a drawRect call, the former allows you to easier get to the context, if you use the later the former wont be called.  
+3. add all your drawing code inside the NSView drawLayer method.  
+
+**NOTE:** You don't have to extend CALAyerDelegate, as it is just a formal interface. There are a couple of more methods you can use here: [link](https://developer.apple.com/library/mac/documentation/QuartzCore/Reference/CALayerDelegate_protocol/index.html#//apple_ref/occ/instm/NSObject/layoutSublayersOfLayer:) 
+
+**NOTE:** The layoutSublayersOfLayer(_ layer: CALayer) method may come in handy if you have sublayers attached to the layer. 
+
+
 ## **The odd case of luck**
 I was just testing the Graphic.swift class to implement the "new" css box model when all of a sudden the "old" css box model started to work in a layer-backed view. What was different from before was that the Graphic class did the quartz drawing inside the drawInContext and not in the drawRect as i was testing in Playground. Then later it turned out that if you use layer-hosted NSView with NSView children and only use the layer-hosting for the drawing of the graphics in each NSView, then there will be no Clipping. So to sum it up. Use NSView's with layer-hosting to have a unclipped hierarchy of NSViews. If you choose to use NSDraw rect in any of the sub-children you need to set the frame for this NSView only. 
 
