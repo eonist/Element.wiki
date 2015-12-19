@@ -1,7 +1,7 @@
 ## **The layer-backed approach**
 What if Skin extended CALayer, and each decoratable also was a CALayer. As skin has no benefit of being an NSView, except for the TextSkin. So no go. Keep skin as an NSView that is layer-backed with many decoratables with 2 shape composited. FillShape and LineShape
 
-**NOTE:**  
+**NOTE:**   
 Theoretically Skin could be a CGContext drawer not extending anything. (as it was setup in the begining), although CALayers have the added benefit that they are cached to the graphics card individually. And if you update one layer, then the other layers doesn't need to updating etc.
 
 **NOTE:**  
@@ -13,8 +13,11 @@ an upside by going with the layer backed approach is that it will be way easier 
 **NOTE:**  
 With layer-backed views you will have to add margin in order for outer shadows to show. its a drawback that layerhosted views doesn't have. you could also add padding to the parent to achieve the same result. 
 
-**NOTE**  
+**NOTE**   
 Unlike the original Element concept, the css-box-model is a little different in that everything needs to fit inside the width and the height you set to an Element. This has its negatives and its positives. A positive is that the floating algorithm becomes much easier to implement. as you can rely on the with and the height by it self, 
+
+**NOTE**  
+You have to call needsDisplay to update the graphic and then needsLayout to update the TextFiled
 
 - [ ] Watch the entire layer-backed view video again (so that you pick up any thing you have missed)
 - [ ] Review all the notes on layer-backed views
