@@ -1,3 +1,9 @@
+The css box model
+
+Finally made it past the layer-backed vs layer-hosted issues. And Element is working as intended. 
+
+<img width="563" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-20 at 13.40.16.png">
+
 ## **CALayer and Context**
 It seems you can only get the context of a calayer only within the drawInContext method or the displayLayer method. The downside of this is that you have to either use the CALAyer delegate, which can only handle one delegate, or can it? why not handle 2 CALAyers with one delegate? And then toggle between the initialize calls with an  if(layer == lineShape) else if(layer == fillShape) **This works so we will go with this for now**    
 
