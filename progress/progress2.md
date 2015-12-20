@@ -22,7 +22,8 @@ Since there is little information about this class on the internet I thought id 
 
 **NOTE:**  
 If you want to use a class that doesnt extend NSView as the delegation instance, Then you must extend NSObject because the CALayerDelegate is only able to call the methods if the respondToSelector method is implemented, which it is via NSObject. 
-- [ ] Find away around this. NSObject isnt a good solution
+- [x] Find away around this. NSObject isnt a good solution (there seem to be non)
+
 ## **The odd case of luck**
 I was just testing the Graphic.swift class to implement the "new" css box model when all of a sudden the "old" css box model started to work in a layer-backed view. What was different from before was that the Graphic class did the quartz drawing inside the drawInContext and not in the drawRect as i was testing in Playground. Then later it turned out that if you use layer-hosted NSView with NSView children and only use the layer-hosting for the drawing of the graphics in each NSView, then there will be no Clipping. So to sum it up. Use NSView's with layer-hosting to have a unclipped hierarchy of NSViews. If you choose to use NSDraw rect in any of the sub-children you need to set the frame for this NSView only. 
 
