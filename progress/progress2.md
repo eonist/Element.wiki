@@ -39,9 +39,9 @@ NOTE: a small cavity is that all drawing must be within its own frame. But at le
 - [x] Try to add a layer backed NSView to an layer backed NSView, and see if the later clips. If it doesn't then there is no reason to implement a hierarchy of CALayer at all. This is amazing and shows why you should cast a wide research net when in trouble. 
 - [ ] test if the winview doesn't need to clip the frame-size as well
 - [ ] Make sure that you don't have the same problem with overlapping siblings that you had before.
-- [ ] Complete the box model 
+- [x] Complete the box model 
 - [ ] Start testing with Element code (the fill shape and line shape shouldn't do any style setting of their own)
-- [ ] Test if you can add outer shadow to the Graphic instance.
+- [x] Test if you can add outer shadow to the Graphic instance.
 - [x] Look into CAShapeLayer (Doesnt support gradient)
 
 ## **The layer-backed approach**
