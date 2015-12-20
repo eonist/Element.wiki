@@ -12,3 +12,5 @@
 
 **Honarable mentions:**
 - fusetools (ios,android) [here](http://fusetools.com) 
+
+**NOTE:** A comparison chart is coming soon (Once Element 1.0 is swift ready)
