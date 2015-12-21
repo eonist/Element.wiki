@@ -1,3 +1,7 @@
+## **CALayer and implicit animation**
+The animation was left in intentionally for this test. Animation wont be apart of Element yet. 
+<img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/2f289u9384f34.gif">
+
 ## **Stop implicit animation on a layer in swift:**
 ```swift
 override func actionForLayer(layer: CALayer, forKey event: String) -> CAAction? {
