@@ -1,6 +1,6 @@
 ## **Contemplating a name change**
 
-**The hazy look and feel** is a pointer to the use of translucency that OSX and IOS offer within modern UI  
+**The hazy look and feel** is a pointer to the use of translucency that OSX and IOS offer within modern UI. The void like design is also a symbol that the StyleKit it self is just an empty framework. Its What you express with it that counts. The stylekit is just the enabler. The simplicty of the logo represents how simple it is to use it.   
 
 <img width="380" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/stylekit_idea_01.png">
 
