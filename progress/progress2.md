@@ -404,8 +404,8 @@ Core Animation: Simplified Animation Techniques for Mac and iPhone Development
 
 ## **Contemplating a name change**
 
-**Quick design idea for inspiration:**  
-1. The helvetica neue thin works well.  
+**Quick design idea for inspiration:**   
+1. The helvetica neue thin works well.   
 2. the shape works well.  
 3. The feel of the color works well  
 4. but its not there yet. Needs substance, something you will remember, something related  
