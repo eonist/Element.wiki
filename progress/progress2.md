@@ -1,7 +1,13 @@
-## **Delegate 2 Selector Idea**
+## It's possible to implement a delegation without resorting to a strong ref. 
 
+**NOTE:** The basic concept is that you forward the delegate call to a selector call
 
-TO re-delegate a delegate to avoid extending NSObject idea. with insp from the twitter article you made about button delegation etc
+1. Create a selector instance in the NSView you want to get the delegation from  
+2. implement the drawLayer(layer,ctx) in the NSView you want to get the delegation from call the selector variable with the layer and ctx vars  
+3. set the view.selector to a handleSelector method where you then retrieve the layer and ctx (this can be anywhere in your code, weak or strongly referenced)
+
+To see an example of how you implement the selector construction:(Permalink) https://github.com/eonist/Element/wiki/Progress#selectors-in-swift  
+TO re-delegate a delegate to avoid extending NSObject idea. with insp from the twitter article you made about button delegation etc  
     
 1. what you do is that you setup Graphic to be the delegatee of the fillShape and the lineShape. so whenever they get a setNeedsDisplay call then this is always the delegate method beeing caled  
 2. then in the drawLayer(context,layer) method in graphic, you set the ctx and layer to the selector variable, then whatver is in the selector gets the call,   
