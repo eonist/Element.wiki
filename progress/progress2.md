@@ -1,3 +1,13 @@
+## Delegate 2 Selector Idea
+
+
+TO redelegate a delegate to avoid extending NSObject idea. with insp from the twitter article you made about button delegation etc
+    
+1. what you do is that you setup Graphic to be the delegatee of the fillShape and the lineShape. so whenever they get a setNeedsDisplay call then this is always the delegate method beeing caled  
+2. then in the drawLayer(context,layer) method in graphic, you set the ctx and layer to the selector variable, then whatver is in the selector gets the call,   
+3. this way you can have the decorator class get the delegate call withouth the messy extending of NSObject etc.  
+- [x] TODO:Test your selector theory first in a local variable as this is the main benefit of this approach, if it could fix this part. (This works)
+
 ## **CALayer and implicit animation**
 The animation was left in intentionally for this test. Animation wont be apart of Element yet. 
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/2f289u9384f34.gif">
