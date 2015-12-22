@@ -15,7 +15,8 @@ TO re-delegate a delegate to avoid extending NSObject idea. with insp from the t
 - [x] TODO:Test your selector theory first in a local variable as this is the main benefit of this approach, if it could fix this part. (This works)
 - [x] Try to implement the idea
 
-**NOTE:** why are we doing this? because creating a variable outside methods whenever you want to use the Graphic class is non-sensical
+**NOTE:** why are we doing this? because creating a variable outside methods whenever you want to use the Graphic class is non-sensical  
+**NOTE:** And you also get the benefit that the receiver of the delegation doesn't need to extend NSView or NSObject  
 
 ## **CALayer and implicit animation**
 The animation was left in intentionally for this test. Animation wont be apart of Element yet. 
