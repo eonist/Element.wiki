@@ -22,7 +22,8 @@
 
 - [ ] What if you made a graphic framework that has a parm called uniform. Which toggles how the graphic is aligned. Uniform means that outlines go outside the 0,0 coordiante system. and if uniform is false then its drawn from the 0,0 coordiante system
 - [ ] Find that medium aricle on axial gradients
-- [ ] Find the research on multiple point gradients. There is that Russian guy that did this somewhere in an online help doc. 
+- [ ] Find the research on multiple point gradients. There is that Russian guy that did this somewhere in an online help doc.  
+
 ## **Contemplating a name change**
 
 **The hazy look and feel** is a pointer to the use of translucency that OSX and IOS offer within modern UI (TranclucentSkin TM). The void like design is also a symbol that the StyleKit it self is just an empty framework. Its What you express with it that counts. The stylekit is just the enabler. The simplicty of the logo represents how simple it is to use it.   
