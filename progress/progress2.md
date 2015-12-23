@@ -28,6 +28,9 @@
 **NOTE:**  
 The system uses an NSView as the container for the CALayer that contains 2 CALayers (Fill and Stroke) The system is Layer-hosted so that the subchildren isnt clipped by the parent frame etc. Its done this way to fully support NSText etc. Its possible to not use NSView by creating a new Graphic class that extends CALayer instead. The benefit would be performance the drawback would be that you would need to add the layer to a Root NSView. This could be a good solution where performance is key, like where there is alot of animation, or many items. 
 
+**NOTE:**  
+The actual drawing is done in a Custom Shape layer that has a Graphics class instance. This Graphics instance does all the drawing to CGContext. 
+
 **Tasks:**  
 - [ ] What if you made a graphic framework that has a parm called uniform. Which toggles how the graphic is aligned. Uniform means that outlines go outside the 0,0 coordiante system. and if uniform is false then its drawn from the 0,0 coordiante system
 - [ ] Find that medium article on axial gradients
