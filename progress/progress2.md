@@ -54,8 +54,10 @@ The actual drawing is done in a Custom Shape layer that has a Graphics class ins
 5. Take cue from Monocle magazine etc. Something Lab esque. Maybe stacked layers?   
 
 **NOTE:** Contemplating changing the name from Element to StyleKit, stylekit resonates better with what it is. People get it, even if they dont, they may be tempted to check it out on the notion of what their subconscious think it is. It also feels better to add a lib to your project that is named the same as what it is. Element feels like its own thing, not something you add. And people are reluctant to adding things to their precious projects. StyleKit also works well not only with apple products bit with android etc. Even if the suffix "kit" is usually an established apple naming convention. Do check if something of significant is named StyleKit as well. And spell check this paragraph!!  
-**NOTE:** The current ElementExplorer.app could be renamed to StyleLab, and could even be its own project on github
 
+**NOTE:** The current ElementExplorer.app could be renamed to StyleLab, and could even be its own project on github, ot could even just be called lab, implicitly put
+
+**NOTE:** Future help documentation idea: StyleManual, simply Manual
 
 ## It's possible to implement a delegation without resorting to a strong ref. 
 
