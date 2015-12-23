@@ -1,5 +1,7 @@
 ## **UI graphic framework for OSX**
 
+Every great UI system needs a great Graphics drawing system.  
+
 <img width="651" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-23 at 12.48.17.png">
 
 **Features:**
