@@ -35,7 +35,9 @@ The actual drawing is done in a Custom Shape layer that has a Graphics class ins
 - [ ] What if you made a graphic framework that has a parm called uniform. Which toggles how the graphic is aligned. Uniform means that outlines go outside the 0,0 coordiante system. and if uniform is false then its drawn from the 0,0 coordiante system
 - [ ] Find that medium article on axial gradients
 - [ ] Find the research on multiple point gradients. There is that Russian guy that did this somewhere in an online help doc.  
+- [ ] make the GraphicLayer class that can be used when using NSLayer isnt performant enough.
 - [ ] make a nice test Platform for graphics, use dashed grid, and top and left rulers with numeric height and with. This is usefull for showcasing the power of StyleKit graphics engine and for future tests. Also gives great contextual value. 
+- [ ] Try making the PathGraphic with many paths closed and open. We need this for the grid and rulers
 
 ## **Contemplating a name change**
 
