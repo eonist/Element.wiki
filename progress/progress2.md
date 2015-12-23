@@ -8,7 +8,7 @@
 - Supports GradientLine (This isn't supported in Paint code for instance)
 - Supports Radial Line
 - Supports outside inside and centered strokes (Uniform center align coming soon)
-- Flexible and extendable through subclassing or decoration. Extensions should be used for custom initializers
+- Easy to extend through subclassing or decoration. (Extensions should be used for custom initializers)
 - Supports custom paths
 - 2-layer system for stroke and fill (can be updated individually)
 - inner-shadow
@@ -17,7 +17,7 @@
 
 **Features coming soon:**
 - Path Decorator (closed paths)
-- SVG Decorator (closed paths)
+- SVG Asset Decorator (closed paths)
 - Blend-modes
 - Axial gradient (think spread out fan)
 - Multiple point gradients (maybe if its applicable)
