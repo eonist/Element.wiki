@@ -5,7 +5,7 @@
 **Features:**
 - Built on Quartz and Core Graphics. 
 - Supports animation
-- Supports GradientLine (This is'nt supported in Paint code for instance)
+- Supports GradientLine (This isn't supported in Paint code for instance)
 - Supports Radial Line
 - Supports outside inside and centered strokes (Uniform center align coming soon)
 - Flexible and extendable through subclassing or decoration. Extensions should be used for custom initializers
@@ -15,7 +15,9 @@
 - outer-shadow
 - Built with a decorator design pattern (Think Matryoshka doll) 
 
-**Comming:**
+**Features coming soon:**
+- Path Decorator (closed paths)
+- SVG Decorator (closed paths)
 - Blend-modes
 - Axial gradient (think spread out fan)
 - Multiple point gradients (maybe if its applicable)
