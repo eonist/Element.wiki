@@ -1,4 +1,7 @@
 ## UI graphic framework for OSX
+
+<img width="657" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-23 at 09.06.06.png">
+
 **Features:**
 - Built on Quartz and Core Graphics. 
 - Supports animation
