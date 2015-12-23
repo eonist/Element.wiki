@@ -3,8 +3,9 @@
 <img width="657" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-23 at 09.06.06.png">
 
 **Features:**
+- Supports Rect,RoundRect,Ellipse,Line
 - Built on Quartz and Core Graphics. 
-- Supports animation
+- Supports animation (Core animation layers)
 - Supports GradientLine (This isn't supported in Paint code for instance)
 - Supports Radial Line
 - Supports outside inside and centered strokes (Uniform center align coming soon)
@@ -23,7 +24,7 @@
 - Multiple point gradients (maybe if its applicable)
 
 - [ ] What if you made a graphic framework that has a parm called uniform. Which toggles how the graphic is aligned. Uniform means that outlines go outside the 0,0 coordiante system. and if uniform is false then its drawn from the 0,0 coordiante system
-- [ ] Find that medium aricle on axial gradients
+- [ ] Find that medium article on axial gradients
 - [ ] Find the research on multiple point gradients. There is that Russian guy that did this somewhere in an online help doc.  
 
 ## **Contemplating a name change**
