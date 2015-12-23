@@ -1,6 +1,6 @@
-## UI graphic framework for OSX
+## **UI graphic framework for OSX**
 
-<img width="657" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-23 at 09.06.06.png">
+<img width="651" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-23 at 12.48.17.png">
 
 **Features:**
 - Supports Rect,RoundRect,Ellipse,Line
