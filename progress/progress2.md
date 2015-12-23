@@ -6,8 +6,8 @@
 - Supports Rect,RoundRect,Ellipse,Line
 - Built on Quartz and Core Graphics. 
 - Supports animation (Core animation layers)
-- Supports GradientLine (This isn't supported in Paint code for instance)
-- Supports Radial Line
+- Supports Linear and Radial Gradient Stroke (This isn't supported in Paint code for instance)
+- Supports Linear and Radial Gradient Fill
 - Supports outside inside and centered strokes (Uniform center align coming soon)
 - Easy to extend through subclassing or decoration. (Extensions should be used for custom initializers)
 - Supports custom paths
@@ -15,6 +15,7 @@
 - inner-shadow
 - outer-shadow
 - Built with a decorator design pattern (Think Matryoshka doll) 
+- Performant drawing directly to the graphic card for cached reuse while animating etc
 
 **Features coming soon:**
 - Path Decorator (closed paths)
