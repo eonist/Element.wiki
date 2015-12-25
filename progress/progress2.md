@@ -1,3 +1,16 @@
+## **Dynamic instance creation:**
+
+```swift
+class A:IA{required init(){}}
+protocol IA{init()}
+func test(classType:IA.Type){
+    let instance:IA = classType.init()
+    Swift.print("instance: " + "\(instance)")
+}
+test(A().dynamicType)//instance: A
+test(A.self)//instance: A
+```
+
 ## **UI graphic framework for OSX**
 
 <img width="649" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-25 at 07.19.27.png">
