@@ -54,7 +54,8 @@ The actual drawing is done in a Custom Shape layer that has a Graphics class ins
 - [ ] make a nice test Platform for graphics, use dashed grid, and top and left rulers with numeric height and with. This is usefull for showcasing the power of StyleKit graphics engine and for future tests. Also gives great contextual value. 
 - [ ] Try making the PathGraphic with many paths closed and open. We need this for the grid and rulers
 - [ ] research file loading in swift both external and internal
-- [ ] research gestures, add a zooming test like you did before. 
+- [ ] research gestures, add a zooming test like you did before.  
+
 ## **Contemplating a name change**
 
 **The hazy look and feel** is a pointer to the use of translucency that OSX and IOS offer within modern UI (TranclucentSkin TM). The void like design is also a symbol that the StyleKit it self is just an empty framework. Its What you express with it that counts. The stylekit is just the enabler. The simplicty of the logo represents how simple it is to use it.   
