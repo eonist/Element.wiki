@@ -1,5 +1,7 @@
 ## **Dynamic instance creation:**
 
+**NOTE:** it does require that each class extends the same protocol and that they have similar init method
+
 ```swift
 class A:IA{required init(){}}
 protocol IA{init()}
