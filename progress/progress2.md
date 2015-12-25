@@ -33,12 +33,13 @@ The actual drawing is done in a Custom Shape layer that has a Graphics class ins
 
 **Tasks:**  
 - [ ] What if you made a graphic framework that has a parm called uniform. Which toggles how the graphic is aligned. Uniform means that outlines go outside the 0,0 coordiante system. and if uniform is false then its drawn from the 0,0 coordiante system
-- [ ] Find that medium article on axial gradients
+- [x] Find that medium article on axial gradients
 - [ ] Find the research on multiple point gradients. There is that Russian guy that did this somewhere in an online help doc.  
 - [ ] make the GraphicLayer class that can be used when using NSLayer isnt performant enough.
 - [ ] make a nice test Platform for graphics, use dashed grid, and top and left rulers with numeric height and with. This is usefull for showcasing the power of StyleKit graphics engine and for future tests. Also gives great contextual value. 
 - [ ] Try making the PathGraphic with many paths closed and open. We need this for the grid and rulers
-
+- [ ] research file loading in swift both external and internal
+- [ ] research gestures, add a zooming test like you did before. 
 ## **Contemplating a name change**
 
 **The hazy look and feel** is a pointer to the use of translucency that OSX and IOS offer within modern UI (TranclucentSkin TM). The void like design is also a symbol that the StyleKit it self is just an empty framework. Its What you express with it that counts. The stylekit is just the enabler. The simplicty of the logo represents how simple it is to use it.   
@@ -58,6 +59,10 @@ The actual drawing is done in a Custom Shape layer that has a Graphics class ins
 **NOTE:** The current ElementExplorer.app could be renamed to StyleLab, and could even be its own project on github, ot could even just be called lab, implicitly put
 
 **NOTE:** Future help documentation idea: StyleManual, simply Manual
+
+- StyleKit is more identifiable on google. And people google what they have in their periferal view. Element will drop way down on google. 
+
+
 
 ## It's possible to implement a delegation without resorting to a strong ref. 
 
