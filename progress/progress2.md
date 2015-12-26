@@ -52,7 +52,37 @@ test(A.self)//instance: A
 
 ## **UI graphic framework for OSX**
 
-<img width="649" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-25 at 07.19.27.png">
+<img width="650" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-26 at 10.30.58.png">
+
+The swift code for the above example:  
+
+```swift
+/*Gradients*/
+let gradient = Gradient(Gradients.red(),[],GradientType.Linear,π/2)
+let lineGradient = Gradient(Gradients.teal(0.5),[],GradientType.Linear,π/2)
+/*Styles*/
+let fill:GradientFillStyle = GradientFillStyle(gradient);
+let lineStyle = LineStyle(20,NSColorParser.nsColor(Colors.green()).alpha(0.5),CGLineCap.Round)
+let line = GradientLineStyle(lineGradient,lineStyle)
+/*Rect*/
+let rect = RectGraphic(40,40,200,200,fill,line)
+addSubview(rect.graphic)
+rect.draw()
+/*Ellipse*/
+let ellipse = EllipseGraphic(300,40,200,200,fill.mix(Gradients.teal()),line.mix(Gradients.blue(0.5)))
+addSubview(ellipse.graphic)
+ellipse.draw()
+/*RoundRect*/
+let roundRect = RoundRectGraphic(40,300,200,200,Fillet(50),fill.mix(Gradients.orange()),line.mix(Gradients.yellow(0.5)))
+addSubview(roundRect.graphic)
+roundRect.draw()
+/*Line*/
+let lineGraphic = LineGraphic(CGPoint(300,300),CGPoint(500,500),line.mix(Gradients.deepPurple()))
+addSubview(lineGraphic.graphic)
+lineGraphic.draw()
+```
+
+The graphics framework is open source and can be found on github [here](https://github.com/eonist/swift-utils)   
 
 **Features:**
 - Supports Rect,RoundRect,Ellipse,Line
@@ -78,20 +108,21 @@ test(A.self)//instance: A
 - Multiple point gradients (maybe if its applicable)
 
 **NOTE:**  
-The system uses an NSView as the container for the CALayer that contains 2 CALayers (Fill and Stroke) The system is Layer-hosted so that the subchildren isnt clipped by the parent frame etc. Its done this way to fully support NSText etc. Its possible to not use NSView by creating a new Graphic class that extends CALayer instead. The benefit would be performance the drawback would be that you would need to add the layer to a Root NSView. This could be a good solution where performance is key, like where there is alot of animation, or many items. 
+The system uses an NSView as the container for the CALayer that contains 2 CALayers (Fill and Stroke) The system is Layer-hosted so that the subchildren isnt clipped by the parent frame etc. Its done this way to fully support NSText etc. Its possible to not use NSView by creating a new Graphic class that extends CALayer instead. The benefit would be performance the drawback would be that you would need to add the layer to a Root NSView. This could be a good solution where performance is key, like where there is a lot of animation, or many items. 
 
 **NOTE:**  
 The actual drawing is done in a Custom Shape layer that has a Graphics class instance. This Graphics instance does all the drawing to CGContext. 
 
 **Tasks:**  
-- [ ] What if you made a graphic framework that has a parm called uniform. Which toggles how the graphic is aligned. Uniform means that outlines go outside the 0,0 coordiante system. and if uniform is false then its drawn from the 0,0 coordiante system
+- [ ] What if you made a graphic framework that has a param called uniform. Which toggles how the graphic is aligned. Uniform means that outlines go outside the 0,0 coordinate system. and if uniform is false then its drawn from the 0,0 coordinate system
 - [x] Find that medium article on axial gradients
 - [ ] Find the research on multiple point gradients. There is that Russian guy that did this somewhere in an online help doc.  
-- [ ] make the GraphicLayer class that can be used when using NSLayer isnt performant enough.
-- [ ] make a nice test Platform for graphics, use dashed grid, and top and left rulers with numeric height and with. This is usefull for showcasing the power of StyleKit graphics engine and for future tests. Also gives great contextual value. 
+- [ ] make the GraphicLayer class that can be used when using NSLayer isn't performant enough.
+- [ ] make a nice test Platform for graphics, use dashed grid, and top and left rulers with numeric height and with. This is useful for showcasing the power of StyleKit graphics engine and for future tests. Also gives great contextual value. 
 - [ ] Try making the PathGraphic with many paths closed and open. We need this for the grid and rulers
 - [ ] research file loading in swift both external and internal
-- [ ] research gestures, add a zooming test like you did before.  
+- [ ] research gestures, add a zooming test like you did before. 
+- [ ] add many SVG shapes (think Karim Rashid)
 
 ## **Contemplating a name change**
 
@@ -138,7 +169,7 @@ TO re-delegate a delegate to avoid extending NSObject idea. with insp from the t
 **NOTE:** And you also get the benefit that the receiver of the delegation doesn't need to extend NSView or NSObject  
 
 ## **CALayer and implicit animation**
-The animation was left in intentionally for this test. Animation wont be apart of Element yet. 
+The animation was left in intentionally for this test. Animation wont be apart of Element yet.   
 <img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/2f289u9384f34.gif">
 
 ## **Stop implicit animation on a layer in swift:**
