@@ -1,6 +1,6 @@
 ## Copyable instances in swift
 
-NOTE: The great thing about this approach to copying Class instances is that it doesn't rely on NSObject or objc code, and most importantly it doesnt clutter up the "data-style-class". Instead it extends the protocol that extends the Data-Style-Class. This way you can compartmentalize better by having the copy code in another place than the data it self. The inheritance between classes is also taken care of as long as you model the protocols after the classes. Here is an example of this approach:
+**NOTE:** The great thing about this approach to copying Class instances is that it doesn't rely on NSObject or objc code, and most importantly it doesn't clutter up the "data-style-class". Instead it extends the protocol that extends the Data-Style-Class. This way you can compartmentalize better by having the copy code in another place than the data it self. The inheritance between classes is also taken care of as long as you model the protocols after the classes. Here is an example of this approach:
 
 ```swift
 protocol IA{var text:String {get set}}
