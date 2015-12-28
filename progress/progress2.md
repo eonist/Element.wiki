@@ -72,7 +72,10 @@ The actual drawing is done in a Custom Shape layer that has a Graphics class ins
 - [ ] research gestures, add a zooming test like you did before. 
 - [ ] add many SVG shapes (think Karim Rashid)
 
-## Copyable instances in swift 
+**NOTE:**  
+An idea is to separate out the Graphics part of StyleKit to another repo named: GraphicsKit. And also seperate out SVGKit or SVGLib, depending on the avialability
+
+## **Copyable instances in swift** 
 
 **NOTE:** The great thing about this approach to copying Class instances is that it doesn't rely on NSObject or objc code, and most importantly it doesn't clutter up the "Data-Style-Class". Instead it extends the protocol that extends the "Data-Style-Class". This way you can compartmentalize better by having the copy code in another place than the data it self. The inheritance between classes is also taken care of as long as you model the protocols after the classes. Here is an example of this approach:
 
