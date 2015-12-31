@@ -1,3 +1,9 @@
+## No conditional backreferencing in swift RegExp
+
+When you want to assert if a digit is a digit i used to use a simple conditional back referencing pattern. As this is not possible in swift i did the next best thing:
+
+
+
 ## **Graphic framework for OSX**
 
 <img width="650" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-26 at 10.30.58.png">
