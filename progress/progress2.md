@@ -1,3 +1,10 @@
+## SVG support
+
+<img width="650" alt="img" src="https://www.dropbox.com/s/b5h6e77u8de93zh/Screen%20Shot%202016-01-01%20at%2018.51.56.png?raw=1">
+
+- [x] SVGPolygon with color fill support
+- [ ] SVGPolygon with color line support
+
 ## **No conditional backreferencing in swift RegExp**
 
 When you want to assert if a digit is a digit i used to use a simple conditional back referencing pattern. As this is not possible in swift i did the next best thing:
@@ -583,5 +590,3 @@ The GeekGameBoard sample app demonstrates this. Look in the BoardView class. [li
 **Books:**  
 
 Core Animation: Simplified Animation Techniques for Mac and iPhone Development
-
-
