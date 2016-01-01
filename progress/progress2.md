@@ -1,6 +1,6 @@
 ## SVG support
 
-<img width="650" alt="img" src="https://www.dropbox.com/s/b5h6e77u8de93zh/Screen%20Shot%202016-01-01%20at%2018.51.56.png?raw=1">
+<img width="200" alt="img" src="https://www.dropbox.com/s/b5h6e77u8de93zh/Screen%20Shot%202016-01-01%20at%2018.51.56.png?raw=1">
 
 - [x] SVGPolygon with color fill support
 - [ ] SVGPolygon with color line support
