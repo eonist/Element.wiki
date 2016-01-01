@@ -1,4 +1,4 @@
-## No conditional backreferencing in swift RegExp
+## **No conditional backreferencing in swift RegExp**
 
 When you want to assert if a digit is a digit i used to use a simple conditional back referencing pattern. As this is not possible in swift i did the next best thing:
 
@@ -23,6 +23,8 @@ With conditional backreferencing you could have written this as simple as:
 ```swift
 let pattern:String = "\\-?\\d*?(\\.?)(?(\\1)\\d+?)"//where the ?(\\1) asks if a dot was found or not
 ```
+
+- [ ] Check the RegExp books, there may be a ref to objc RegEx about this subject in one of them. 
 
 ## **Graphic framework for OSX**
 
