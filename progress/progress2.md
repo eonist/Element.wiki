@@ -33,7 +33,7 @@ let pattern:String = "\\-?\\d*?(\\.?)(?(\\1)\\d+?)"//where the ?(\\1) asks if a 
 
 - [ ] Check the RegExp books, there may be a ref to objc RegEx about this subject in one of them. 
 
-## **Graphic framework for OSX**
+## **UI Graphic framework for OSX**
 
 <img width="650" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2015-12-26 at 10.30.58.png">
 
