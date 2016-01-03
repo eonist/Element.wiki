@@ -6,7 +6,7 @@
 - [ ] SVGPolygon with color line support
 - [ ] SVGShaow support like this: http://www.svgbasics.com/filters3.html
 - [ ] make the old osx close minimize and maximize icons work, then find and make the new ones
-
+- [ ] start using ios9 colors for tests, grab them in the drobbox folder.
 ## **No conditional backreferencing in swift RegExp**
 
 When you want to assert if a digit is a digit i used to use a simple conditional back referencing pattern. As this is not possible in swift i did the next best thing:
