@@ -5,7 +5,7 @@
 - [x] SVGPolygon with color fill support
 - [ ] SVGPolygon with color line support
 - [ ] SVGShaow support like this: http://www.svgbasics.com/filters3.html
-- [ ] make the old osx close minimize and maximize icons work, the find and make the new ones
+- [ ] make the old osx close minimize and maximize icons work, then find and make the new ones
 
 ## **No conditional backreferencing in swift RegExp**
 
@@ -34,6 +34,7 @@ let pattern:String = "\\-?\\d*?(\\.?)(?(\\1)\\d+?)"//where the ?(\\1) asks if a 
 ```
 
 - [ ] Check the RegExp books, there may be a ref to objc RegEx about this subject in one of them. 
+- [ ] read the reg ex specs on apple.com again, maybe you missed a reg ex class init flag or alike to support conditionals
 
 ## **UI Graphic framework for OSX**
 
