@@ -2,6 +2,21 @@
 
 <img width="300" alt="img" src="https://www.dropbox.com/s/b5h6e77u8de93zh/Screen%20Shot%202016-01-01%20at%2018.51.56.png?raw=1">
 
+Use these IOS9 colors when debugging: 
+```
+light blue #5AC8FA
+medium blue #007AFF
+yellow #FFCC00
+orange #FF9500
+green #4CD964
+red #FF3B30
+magenta #FF2D55
+gray #8E8E93
+light gray #EFEFF4
+medium gray #CECED2
+black #000000
+```
+
 - [x] SVGPolygon with color fill support
 - [ ] SVGPolygon with color line support
 - [ ] SVGShaow support like this: http://www.svgbasics.com/filters3.html
