@@ -3,6 +3,8 @@
 <img width="300" alt="img" src="https://www.dropbox.com/s/b5h6e77u8de93zh/Screen%20Shot%202016-01-01%20at%2018.51.56.png?raw=1">
 
 Use these IOS9 colors when debugging: 
+<img width="420" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/92402Colors.jpg">
+
 ```
 light blue #5AC8FA
 medium blue #007AFF
