@@ -921,7 +921,7 @@ corner-radius-bottom-right:20;
 ## **Supporting 7 Hex color types**
 
 There are 7 hex color formats: ""#FF0000","0xFF0000", "FF0000", "F00", "red", 0x00FF00 , 16711935
-```
+```swift
 NSColorParser.nsColor("#FF0000",1)//red nsColor
 NSColorParser.nsColor("FF0",1)//red nsColor
 NSColorParser.nsColor("0xFF0000",1)//red nsColor
@@ -965,7 +965,7 @@ You can also do this:
 ```
 
 
-## **Swift doesnt do Named capturing groups in RegExp**
+## **Swift doesn't do Named capturing groups in RegExp**
 But if you combine a swift enum with RegExp matches and add ($n ) to your capture groups you can simulate named capturing groups. 
 ```
 Example will come soon
