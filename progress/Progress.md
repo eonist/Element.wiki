@@ -1046,7 +1046,7 @@ GradientStroke:
 GradientFill and ColorStroke:  
 <img width="130" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen%20Shot%202015-11-04%20at%2016.27.03.png">
 
-## **Drawing a gradient line in OSX/IOS isnt easy**  
+## **Drawing a gradient line in OSX/IOS isn't easy**  
 There are a couple of ways to do it:
 
 1. CGContextReplacePathWithStrokedPath(context) (This seems to be the correct answere) // which creates a sort of outline og the stroke that you fill  
