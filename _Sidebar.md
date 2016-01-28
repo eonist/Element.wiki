@@ -15,7 +15,6 @@
 * [[Quartz gotchas]]
 * [[Data Structure research]]
 * [[Class Name research]]
-* [[Events]]
 
 **Info**
 
