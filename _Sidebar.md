@@ -14,7 +14,6 @@
 * [[Styling NSView]]
 * [[Quartz gotchas]]
 * [[Data Structure research]]
-* [[Class Name research]]
 
 **Info**
 
