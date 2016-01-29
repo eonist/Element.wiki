@@ -10,7 +10,6 @@
 
 * [[NSView optimization]]
 * [[Styling NSButton]]
-* [[Cocoa drawing]]
 * [[Styling NSView]]
 * [[Quartz gotchas]]
 * [[Data Structure research]]
