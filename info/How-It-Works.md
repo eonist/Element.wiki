@@ -1,5 +1,3 @@
-**Here I will attempt to explain how Element works:** 
-
 
 **Here is a normal worflow for setting up an app with StyleKit:**
 
@@ -30,6 +28,8 @@ class SpecialButton:Button{
 6. Compile and save your app. 
 `cmd + r`
 
+
+**Here I will attempt to explain how Element works:** 
 
 
 (WORK IN PROGRESS)
