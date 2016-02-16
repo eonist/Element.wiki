@@ -7,7 +7,7 @@ let css:String = "Element{fill:\(0xFF0000);fill-alpha:1.0;}"
 let css:String = "Element{fill:16711680;fill-alpha:1.0;}"
 ```
 
-**Add an extension folder** within the utils folder that has extension for the UI elements. Initializing convenince methods etc. keep the element classes as tiny as possible. 
+**Add an extension folder** within the utils folder that has extension for the UI elements. Initializing convenience methods etc. keep the element classes as tiny as possible. 
 
 **Create an index builder** for the style retrival system like this one: http://www.raywenderlich.com/82599/swift-functional-programming-tutorial
 (Also stored on your local maschine:Swift Functional Programming Tutorial - Ray Wenderlich.pdf)

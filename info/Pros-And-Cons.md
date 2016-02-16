@@ -14,5 +14,4 @@ Does not come with a visual editor. This is for code only. For now. Visual Edito
 
 Does not work in IOS. The core is built with quartz and core graphics. CALayers are used when applicable. So porting or even directly supporting IOS is on the drawing table. 
 
-
 Does not support "live" preview of design changes to either svg or css. This is in the works. A work around for now is to start the .app after a change to either css or svg. This is a semi-live workflow that works.
