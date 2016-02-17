@@ -36,10 +36,13 @@ buttonStyle.addStyleProperty(styleProperty)
 StyleManager.addStyle(buttonStyle)
 ```
 
-Although Its a lot easier to use css. You can also use css stored in a string for quick tests etc:  
+**Although Its a lot easier to use css.**   
+You can also use css stored in a string for quick tests etc:  
 
 ```swift
 let css:String = "Button{fill:blue;}"
 StyleManager.addStyle(css)
 ```
 
+**There are other programatic UI frameworks out there as well:**   
+The twitter app in osx uses: [TWUI](https://github.com/twitter/twui) or [Pixate](https://github.com/Pixate/pixate-freestyle-ios)  for IOS and a lot of companies have their own proprietary programatic UI's like [TapBot](http://www.TapBot.com/) or [Airmail](http://airmailapp.com/) and [others](https://github.com/eonist/Element/wiki/Competition) 
