@@ -15,3 +15,6 @@ Make a framework cross section illustration that shows the different structure i
 
 
 Use the term production code. And denote prototypeing.
+
+
+Create a positioning algorithm example, with margins paddings and header etc, aimilar to facadeUI landing page.
