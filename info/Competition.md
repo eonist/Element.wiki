@@ -4,7 +4,7 @@
 - Facade (ui layout framework) [here](https://github.com/mamaral/Facade)  
 - Materialkit [here](https://github.com/GraphKit/MaterialKit) 
 - Neon UI framework: [here](https://github.com/mamaral/Neon)   
-- TWUI by twitter (OSX: [here](https://github.com/twitter/twui)   
+- TWUI by twitter (OSX): [here](https://github.com/twitter/twui)   
 - Chameleon by IconFactory: [here](http://chameleonproject.org)   
 - Snapkit w/masonry 
 - Paint code app (doesnt have line gradient! so its not a good solution for design)
