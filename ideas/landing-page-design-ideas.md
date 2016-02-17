@@ -12,3 +12,6 @@ Center the StyleKit logo and Headers
 
 
 Make a framework cross section illustration that shows the different structure interactions. Similar to how yykit does it.
+
+
+Use the term production code. And denote prototypeing.
