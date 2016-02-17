@@ -19,18 +19,26 @@ class CustomView{
 
 ```swift
 CustomButton:Button{
-	func onUpInside{
+	func onUpInside(event:MouseEvent){
 		self.x +=50/*Moves the button 50px right every time its clicked*/
 	}
 }
 ```
 
 ## Note:  
-Even if its easier to build an app with a UI builder at first. Down the road there are many benefits of programming the interface with code. Easier to version control is one. Easier to add custom functionality as the underlying framework is very light. And is not bloated by trying to support the legacy of 10 previous OSX versions. StyleKit is built in swift from the ground up with one idea in mind. To make it easier to add your own design and functionality. Its also easier to complitly change the design because the design is stored in one central place. In a folder that contains the .css files. YOu can also opt out of using css if you prefer adding design through Style instances. 
+Even if its easier to build an app with a UI builder at first. Down the road there are many benefits of programming the interface with code. Easier to version control is one. Easier to add custom functionality as the underlying framework is very light. And is not bloated by trying to support the legacy of 10 previous OSX versions. StyleKit is built in swift from the ground up with one idea in mind. To make it easier to add your own design and functionality. Its also easier to completely change the design because the design is stored in one central place. In a folder that contains the .css files. You can also opt out of using css if you prefer adding design through Style instances.  
 
 
 ```swift
-let buttonStyle = Style()
-let styleProperty = StyleProperty()
-buttonStyle.addStyleProperty()
+let buttonStyle = Style("idle",Selector("Button"))
+let styleProperty = StyleProperty("fill","0x00FF00")/*NSColor.blueColor().hex will also work*/
+buttonStyle.addStyleProperty(styleProperty)
+StyleManager.addStyle(buttonStyle)
+```
+
+Although Its a lot easier to use css. You can also use css stored in a string for quick tests etc:  
+
+```swift
+let css:String = "Button{fill:blue;}"
+StyleManager.addStyle(css)
 ```
