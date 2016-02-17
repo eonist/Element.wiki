@@ -9,6 +9,9 @@
 
 **Plays nice outside xcode**. you can use Atom.io or Sublime with Element, since its all regular swift cod. no .xib files etc
 
+**Access all areas** Unlike Xcode Interface builder you can see all the underlying code. Everything from how the Scroll bar components works to how the List dataProvider parses XML data to List items. Since everything is open-source nothing is hidden. Everything is open and there are no mysterious private api's. Discover a bug in any of the default Components? File an issue in the GitHub issue tracker and it should be fixed shortly. 
+
+
 ###Cons
 Does not come with a visual editor. This is for code only. For now. Visual Editor is in the works. 
 
