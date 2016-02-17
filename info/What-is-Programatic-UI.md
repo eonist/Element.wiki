@@ -1,6 +1,6 @@
 ## Programatic UI 
 
-Programatic UI is hen you program your UI rather than Use a UI builder that does this for you. When you program your UI you start by subclassing the window then the view in that window then you add Default Buttons and Text fields. You Subclass or extend The Components you want more control over.
+Programatic UI is when you program your UI rather than Use a UI builder that does this for you. When you program your UI you start by subclassing the window then the view in that window then you add Default Buttons and Text fields. You Subclass or extend The Components you want more control over. 
 
 **Simplified example:**  
 
@@ -42,3 +42,4 @@ Although Its a lot easier to use css. You can also use css stored in a string fo
 let css:String = "Button{fill:blue;}"
 StyleManager.addStyle(css)
 ```
+
