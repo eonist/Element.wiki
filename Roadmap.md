@@ -6,8 +6,10 @@
 - SliderTreeList (w/ rubberband animation)
 - combobox (w/ window pop over scheme)
 - SliderTextArea
+- NodeSloders
 - ColorInput
 - GradientInput
+- Table
 
 ## Drawlab.io:
 - zoomable rules
