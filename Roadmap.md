@@ -12,23 +12,25 @@
 - Axial gradient (think spread out fan gradient)
 
 ## Drawlab.io: (March.2016)
-- zoomable rulers
-- gesture zoom, rotate, panning
+- Zoomable rulers
+- Gesture zoom, rotate, panning
 - open .svg .drawlab files
-- tool panel framework (draggable, resizable, detachable)
+- Tool panel framework (draggable, resizable, detachable)
 
 ## Animation: (April.2016)
 - CSS state transition animation
-- Preview in xcode playground (w/ bezier curve editor modal window)
-- support for svg frame animation
+- Preview in Xcode playground (w/ bezier curve editor modal window)
+- support for SVG frame animation
 
 ## Other: (May.2016)
 - support for targeting nth child through css
 - caching styles for optimization
-- XCode playground support
-- cocoapod and cassette support
+- Xcode playground support
+- CocoaPod and cassette support
 
 ## Future:
 - IOS support
-- full featured Vector drawing app (drawlab.io)
-- live previewing production-state apps for both IOS and OSX
+- Full featured Vector drawing app (drawlab.io)
+- Live previewing production-state apps for both IOS and OSX
+- Video tutorials
+- More example apps
