@@ -10,7 +10,8 @@
 - ColorInput
 - GradientInput
 - Table (support for input)
-
+- Example app (Text replacer)
+- Axial gradient (think spread out fan gradient)
 
 ## Drawlab.io: (march.2016)
 - zoomable rules
@@ -22,6 +23,6 @@
 - CSS state transition animation
 - Preview in xcode playground (w/ bezier curve editor modal window)
 
-
 ## Other: (may.2016)
 - support for targeting nth child through css
+- caching styles for optimization
