@@ -2,10 +2,18 @@
 
 ## Components:
 - SliderList (w/ rubberband animation)
-- TreeIst
+- TreeList
 - SliderTreeList (w/ rubberband animation)
+- combobox (w/ window pop over scheme)
+- SliderTextArea
+- ColorInput
+- GradientInput
 
-## Drawlab:
+## Drawlab.io:
+- zoomable rules
+- gesture zoom, rotate, panning
+- open .svg .drawlab files
+- tool panel framework (dragable, resizable, detachable)
 
 ## Animation:
 - Css state transition animation
