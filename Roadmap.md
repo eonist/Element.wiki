@@ -1,5 +1,3 @@
-# Roadmap
-
 ## Components: (feb.2016)
 - SliderList (w/ rubberband animation)
 - TreeList
