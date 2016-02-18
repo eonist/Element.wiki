@@ -32,5 +32,5 @@
 
 ## Future:
 - IOS support
-- full feutured Vector drawing app
+- full feutured Vector drawing app (drawlab.io)
 - live previewing production-state apps for both IOS and OSX
