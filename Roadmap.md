@@ -10,6 +10,7 @@
 - Table (support for input)
 - Example app (Text replacer)
 - Axial gradient (think spread out fan gradient)
+- OSX 10.11 theme
 
 ## Drawlab.io: (March.2016)
 - Zoomable rulers
