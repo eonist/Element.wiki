@@ -6,7 +6,7 @@
 - SliderTreeList (w/ rubberband animation)
 - combobox (w/ window pop over scheme)
 - SliderTextArea
-- NodeSloders
+- NodeSliders
 - ColorInput
 - GradientInput
 - Table (support for input)
