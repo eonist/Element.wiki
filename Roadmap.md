@@ -32,5 +32,5 @@
 
 ## Future:
 - IOS support
-- full feutures Vector drawing app
+- full feutured Vector drawing app
 - live previewing production-state apps for both IOS and OSX
