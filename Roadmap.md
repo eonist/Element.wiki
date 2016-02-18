@@ -22,7 +22,15 @@
 ## Animation: (april.2016)
 - CSS state transition animation
 - Preview in xcode playground (w/ bezier curve editor modal window)
+- support for svg frame animation
 
 ## Other: (may.2016)
 - support for targeting nth child through css
 - caching styles for optimization
+- XCode playground support
+- cocoapod and cassette support
+
+## Future:
+- IOS support
+- full feutures Vector drawing app
+- live previewing production-state apps for both IOS and OSX
