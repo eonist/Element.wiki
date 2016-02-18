@@ -14,7 +14,7 @@
 - Axial gradient (think spread out fan gradient)
 
 ## Drawlab.io: (march.2016)
-- zoomable rules
+- zoomable rulers
 - gesture zoom, rotate, panning
 - open .svg .drawlab files
 - tool panel framework (dragable, resizable, detachable)
