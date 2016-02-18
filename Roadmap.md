@@ -1,7 +1,7 @@
-## Components: (feb.2016)
-- SliderList (w/ rubberband animation)
+## Components: (Feb.2016)
+- SliderList (w/ rubber-band animation)
 - TreeList
-- SliderTreeList (w/ rubberband animation)
+- SliderTreeList (w/ rubber-band animation)
 - combobox (w/ window pop over scheme)
 - SliderTextArea
 - NodeSliders
@@ -11,18 +11,18 @@
 - Example app (Text replacer)
 - Axial gradient (think spread out fan gradient)
 
-## Drawlab.io: (march.2016)
+## Drawlab.io: (March.2016)
 - zoomable rulers
 - gesture zoom, rotate, panning
 - open .svg .drawlab files
-- tool panel framework (dragable, resizable, detachable)
+- tool panel framework (draggable, resizable, detachable)
 
-## Animation: (april.2016)
+## Animation: (April.2016)
 - CSS state transition animation
 - Preview in xcode playground (w/ bezier curve editor modal window)
 - support for svg frame animation
 
-## Other: (may.2016)
+## Other: (May.2016)
 - support for targeting nth child through css
 - caching styles for optimization
 - XCode playground support
@@ -30,5 +30,5 @@
 
 ## Future:
 - IOS support
-- full feutured Vector drawing app (drawlab.io)
+- full featured Vector drawing app (drawlab.io)
 - live previewing production-state apps for both IOS and OSX
