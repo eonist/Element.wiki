@@ -1,5 +1,5 @@
 ## Components: (Feb.2016)
-- SliderList (w/ rubber-band animation)
+- **SliderList** (w/ rubber-band animation)
 - TreeList
 - SliderTreeList (w/ rubber-band animation)
 - combobox (w/ window pop over scheme)
