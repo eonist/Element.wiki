@@ -28,7 +28,7 @@
 - support for targeting nth child through css
 - caching styles for optimization
 - Xcode playground support
-- CocoaPod and cassette support
+- CocoaPod, cassette, carthage support
 
 ## Future:
 - IOS support
@@ -39,3 +39,4 @@
 - 3d perspective skin (affine transformation)
 - 3d Force touch support
 - Live in-app UI tuning
+- cache system for styles
