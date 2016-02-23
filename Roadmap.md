@@ -11,6 +11,7 @@
 - Example app (Text replacer)
 - Axial gradient (think spread out fan gradient)
 - OSX 10.11 theme
+- Translucent material [research here](http://stylekit.org/blog/2016/01/23/Chromeless-window/) 
 
 ## Drawlab.io: (March.2016)
 - Zoomable rulers
