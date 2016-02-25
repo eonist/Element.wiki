@@ -57,4 +57,4 @@ Now, if you can strain all your drawing to get Rects being drawn, you can overri
 
 
 **Great discussion on optimizing quartz and core animation:**
-http://asciiwwdc.com/2013/sessions/215
+http://asciiwwdc.com/2013/sessions/215 and video: https://developer.apple.com/videos/play/wwdc2013/215/
