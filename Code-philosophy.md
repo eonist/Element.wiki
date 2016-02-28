@@ -2,7 +2,7 @@
 
 2. Small classes. With clear responsibilities. Think how nature designs its objects. There is no room for fluff in the natural world. Things are refined to be less not more. Also scrolling is cognativly taxing.
 
-3. As little empty space as possible. Again derived from the natural world. Readability increases if you dont have to scorll. Your eyes are much faster if they dont have to account for motion aswell. Do you think you will spot a cheata in the bushes if you stand still or if you passed by in a car?
+3. As little empty space as possible. Again derived from the natural world. Use horisontal space. Readability increases if you dont have to scorll. Your eyes are much faster if they dont have to account for motion aswell. Do you think you will spot a cheata in the bushes if you stand still or if you passed by in a car?
 
 4. Create distict classes rather than long variable names: getScrollWheelInMomentumDeltaY Or just ScrollWheelParser.momentumDeltaY(scrollWheel) why? Try to find that getScroll.... Method in a class with 300 other similarly long named methods. Its cognativly much ligther to think of classes that has few methods than fewer classes that have many methods. Again from spatial relationships. 
 
