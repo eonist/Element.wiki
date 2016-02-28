@@ -19,7 +19,7 @@
 10. Be free. Freedom will make you happy, leonardo davinci was a geniouse in so many fields. He was also free. Free to think free to work on fringe ideas. I bet he had a long todo list that he never finished. And he wrote epic notes. Flying maschine anyone? He also based his reasoning from nature. If Davinci lived today I bet he would be an awsome app dev with great notes.
 
 Note: 
-I also welcome code philosphies with open arms as long as they are derived from how the natural world would do things. The answer can always be derived from the natural world. Some argu that the mechanical wheel cant be derived from nature? It actually can, there are crabs that uses mechanical wheel like arcs to move their legs. Look it up. What about computer transistors? The human brain maybe? And so on. 
+I also welcome new code philosphies with open arms, as long as they are derived from how the natural world would do things. The answer can always be derived from the natural world. Some argu that the mechanical wheel cant be derived from nature? It actually can, there are crabs that uses mechanical wheel like arcs to move their legs. Look it up. What about computer transistors? The human brain maybe? ...and on it goes.
 
 
 Spatial relationships: https://en.wikipedia.org/wiki/Method_of_loci
