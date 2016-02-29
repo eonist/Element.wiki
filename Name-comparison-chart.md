@@ -12,6 +12,7 @@
 - there may be element.gs or similar domains open for registration
 - enigmatic name, can be anything
 - Element motion.app Element design.app Element explorer.app etc etc
+- Element Dynamics, Element Pro, Element Basic etc. 
 
 **Element con**
 - No available good domains for this name
