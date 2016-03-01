@@ -22,6 +22,7 @@
 - Stylekit.org is free to be used
 - Its related to UI
 - Describes pretty well what it is. Just by reading the name.
+- you have this url: https://github.com/stylekit/
 
 **StyleKit con**
 - Paintcode exports to a format named stylekit
