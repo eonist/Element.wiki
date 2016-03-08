@@ -23,6 +23,7 @@
 - Its related to UI
 - Describes pretty well what it is. Just by reading the name.
 - you have this url: https://github.com/stylekit/
+- StyleKit.org looks good on google searches. 
 
 **StyleKit con**
 - Paintcode exports to a format named stylekit
