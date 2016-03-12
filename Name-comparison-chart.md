@@ -24,6 +24,8 @@
 - Describes pretty well what it is. Just by reading the name.
 - you have this url: https://github.com/stylekit/
 - StyleKit.org looks good on google searches. 
+- stylekit feels pretty low-weight. Less monolithic
+- stylekit.org is a good domain
 
 **StyleKit con**
 - Paintcode exports to a format named stylekit
