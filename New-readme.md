@@ -1,4 +1,4 @@
-`<Swift lang badge>, <cutecode badge>,<MIT badge>`
+`<Swift lang badge>, <code beat badge>,<MIT badge>`
 
 ## Element is programatic UI framework for OSX
 
