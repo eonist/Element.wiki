@@ -1,8 +1,8 @@
-<Swift lang badge>, <cutecode badge>,<MIT badge>
+`<Swift lang badge>, <cutecode badge>,<MIT badge>`
 
 ## Element is programatic UI framework for OSX
 
-<Logo img>
+`<Logo img>`
 
 1. Style UI elements with CSS syntax. 
 2. Manage you style in CSS files. 
@@ -13,15 +13,15 @@
 
 ### Basic UI elements:
 
-<img>
+`<img>`
 
 ### Advance UI elements
 
-<img>
+`<img>`
 
 ### Rich interactive animation example:
 
-<img>
+`<img>`
 
 ### How to install:
 1. Dl element. 
