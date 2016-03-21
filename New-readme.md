@@ -30,5 +30,5 @@
 
 ### How to use: 
 1. Check the wiki for how to setup each UI element. 
-2. Dl the Mavericks css files and add to your apps bundle folder. 
+2. Dl the Mavericks CSS & SVG files and add to your apps bundle folder. 
 3. Read this tutorial on how to setup a Button. 
