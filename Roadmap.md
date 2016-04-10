@@ -1,12 +1,12 @@
 ## Components: (Feb.2016)
 - **SliderList** (w/ rubber-band animation)
-- TreeList
+- **TreeList**
 - SliderTreeList (w/ rubber-band animation)
 - combobox (w/ window pop over scheme)
-- SliderTextArea
-- NodeSliders
-- ColorInput
-- GradientInput
+- **SliderTextArea**
+- **NodeSliders**
+- **ColorInput**
+- **GradientInput**
 - Table (support for input)
 - Example app (Text replacer)
 - Axial gradient (think spread out fan gradient)
