@@ -26,7 +26,7 @@ CustomButton:Button{
 ```
 
 ## Note:  
-Even if its easier to build an app with a UI builder at first. Down the road there are many benefits of programming the interface with code. Easier to version control is one. Easier to add custom functionality as the underlying framework is very light. And is not bloated by trying to support the legacy of 10 previous OSX versions. StyleKit is built in swift from the ground up with one idea in mind. To make it easier to add your own design and functionality. Its also easier to completely change the design because the design is stored in one central place. In a folder that contains the .css files. You can also opt out of using css if you prefer adding design through Style instances.  
+Even if its easier to build an app with a UI builder at first. Down the road there are many benefits of programming the interface with code. Easier to version control is one. Easier to add custom functionality as the underlying framework is very light. And is not bloated by trying to support the legacy of 10 previous OSX versions. Element is built in swift from the ground up with one idea in mind. To make it easier to add your own design and functionality. Its also easier to completely change the design because the design is stored in one central place. In a folder that contains the .css files. You can also opt out of using css if you prefer adding design through Style instances.  
 
 
 ```swift
