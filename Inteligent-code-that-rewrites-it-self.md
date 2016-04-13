@@ -6,9 +6,9 @@ Dynamic decorators:
 
 3. Then you create a list of decorators from the style.
 
- 4.  Then you add or remove depending on the diff from the two lists
+4.  Then you add or remove depending on the diff from the two lists
 
- 5.  Its difficult to remove from a decorator. 
+5.  Its difficult to remove from a decorator. 
 
 Another solution:
 
