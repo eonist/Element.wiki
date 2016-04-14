@@ -1,4 +1,4 @@
-`<Swift lang badge>, <code beat badge>,<MIT badge>`
+[![License](https://img.shields.io/cocoapods/l/Spots.svg?style=flat)](http://cocoadocs.org/docsets/Spots)
 
 ## Element is programatic UI framework for OSX
 
