@@ -8,6 +8,6 @@
 
 ### Description:
 
-Element allows you to code your UI in swift. CSS and SVG are used to render to screen. The main purpose of Element is to allow you to easily code rich interactive UI components with ease. 
+Element allows you to code your UI in swift. The main purpose of this framework is to allow you to code rich interactive UI components with ease. A custom CSS and SVG engine renders Components to screen.
 
 [Wiki](https://google.com/)  
