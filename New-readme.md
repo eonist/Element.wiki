@@ -6,8 +6,4 @@
 
 `<rich-interactive-animation-animated.gif>`
 
-### Description:
-
-Element allows you to code your UI in swift. The main purpose of this framework is to allow you to code rich interactive UI components with ease. A custom CSS and SVG engine renders Components to screen.
-
-[Wiki](https://google.com/)  
+Element allows you to code your UI in swift. More info: [Wiki](https://google.com/)  
