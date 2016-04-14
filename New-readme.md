@@ -1,4 +1,6 @@
-[![License](https://img.shields.io/cocoapods/l/Spots.svg?style=flat)](http://cocoadocs.org/docsets/Spots)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)]() [![License](https://img.shields.io/badge/platform-OSX-blue.svg)]()
+
+
 
 ## Element is programatic UI framework for OSX
 
