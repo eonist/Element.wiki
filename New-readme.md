@@ -8,7 +8,6 @@
 
 ### Description:
 
-Element allows you to [code your UI](https://github.com/eonist/Element/wiki/What-is-a-programatic-UI). It uses [SVG](http://stylekit.org/blog/2016/01/07/Basic-SVG-support/), [CSS](http://stylekit.org/blog/2016/02/18/Cascading-Style-Sheets-System/) and Quartz to render the UI design to screen. The main purpose of Element is to allow you to easily code [rich interactive UI components](https://vimeo.com/158515887) with ease. WYSIWYG editors are great, but coders love to code and thats why Element exists. 
+Element allows you to code your UI. It uses SVG, CSS and Quartz to render the UI design to screen. The main purpose of Element is to allow you to easily code rich interactive UI components with ease. WYSIWYG editors are great, but coders love to code and thats why Element exists. 
 
-[Tutorials](https://google.com/)  
-
+[Wiki](https://google.com/)  
