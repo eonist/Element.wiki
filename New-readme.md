@@ -1,6 +1,6 @@
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)]() [![License](https://img.shields.io/badge/platform-OSX-blue.svg)]()
 
-<img width="200" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/stylekit_logo_400x400_1.png">  
+<img width="200" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/element_logo.svg">
 
 ### Basic:
 
