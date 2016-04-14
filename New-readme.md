@@ -2,7 +2,7 @@
 
 ## Element is programatic UI framework for OSX
 
-`<Logo img>`
+<img width="200" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/stylekit_logo_400x400_1.png">  
 
 1. Style UI elements with CSS syntax. 
 2. Manage you style in CSS files. 
@@ -13,7 +13,7 @@
 
 ### Basic UI elements:
 
-`<img>`
+<img width="1034" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2016-04-14 at 15.57.55.png">
 
 ### Advance UI elements
 
