@@ -6,6 +6,6 @@
 
 `<rich-interactive-animation-animated.gif>`
 
-Element allows you to code your UI in swift. 
+Element allows you to code your UI components in swift. 
 
 [Wiki](https://google.com/)  
