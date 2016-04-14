@@ -1,4 +1,6 @@
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)]() [![License](https://img.shields.io/badge/platform-OSX-blue.svg)]()
+[![License](https://img.shields.io/badge/Build-passing-green.svg)]() [![License](https://img.shields.io/badge/license-MIT-blue.svg)]() [![License](https://img.shields.io/badge/platform-OSX-blue.svg)]()
+
+
 
 ### Basic:
 
