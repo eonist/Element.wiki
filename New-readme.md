@@ -14,5 +14,4 @@
 
 `<img>`
 
-[Setup guide](https://google.com/) 
-
+[Setup guide](https://google.com/)  
