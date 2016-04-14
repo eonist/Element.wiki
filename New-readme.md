@@ -8,6 +8,6 @@
 
 ### Description:
 
-Element allows you to code your UI. It uses SVG, CSS and Quartz to render the UI design to screen. The main purpose of Element is to allow you to easily code rich interactive UI components with ease. WYSIWYG editors are great, but coders love to code and thats why Element exists. 
+Element allows you to code your UI in swift. CSS and SVG are used to render to screen. The main purpose of Element is to allow you to easily code rich interactive UI components with ease. 
 
 [Wiki](https://google.com/)  
