@@ -1,7 +1,5 @@
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)]() [![License](https://img.shields.io/badge/platform-OSX-blue.svg)]()
 
-## Element is programatic UI framework for OSX
-
 <img width="200" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/stylekit_logo_400x400_1.png">  
 
 1. Style UI elements with CSS syntax. 
@@ -11,11 +9,11 @@
 5. Use events to make things happen. 
 
 
-### Basic UI elements:
+### Core:
 
 <img width="1034" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2016-04-14 at 15.57.55.png">
 
-### Advance UI elements
+### Composite:
 
 `<img>`
 
