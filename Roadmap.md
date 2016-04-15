@@ -10,33 +10,25 @@
 - Table (support for input)
 - Example app (Text replacer)
 - Axial gradient (think spread out fan gradient)
-- OSX 10.11 theme
+- **OSX 10.11 theme**
 - Translucent material [research here](http://stylekit.org/blog/2016/01/23/Chromeless-window/) 
+- **Live edit production-state apps for both IOS and OSX**
+- **Live in-app UI tuning**
 
-## Drawlab.io: (2016)
-- Zoomable rulers
-- Gesture zoom, rotate, panning
-- open .svg .drawlab files
-- Tool panel framework (draggable, resizable, detachable)
-
-## Animation: (2016)
+## Animation: (maybe)
 - CSS state transition animation
 - Preview in Xcode playground (w/ bezier curve editor modal window)
 - support for SVG frame animation
 
-## Other: (2016)
+## Other: (maybe)
 - support for targeting nth child through css
 - caching styles for optimization
 - Xcode playground support
 - CocoaPod, cassette, carthage support
 
-## Future:
-- IOS support
-- Full featured Vector drawing app (drawlab.io)
-- Live previewing production-state apps for both IOS and OSX
+## Future and beyond:
+- IOS port
 - Video tutorials
 - More example apps
 - 3d perspective skin (affine transformation)
 - 3d Force touch support
-- **Live in-app UI tuning**
-- cache system for styles
