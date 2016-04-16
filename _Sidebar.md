@@ -8,6 +8,4 @@
 
 **Info**
 
-* [[Competition]]
-* [[What is a programatic UI]]
-* [[Roadmap]]
+* [[Tutorial]]
