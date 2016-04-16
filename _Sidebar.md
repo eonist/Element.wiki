@@ -7,6 +7,7 @@
 **Info**
 
 * [[Tutorial]]
+* [[Example App]]
 
 **Components**
 
