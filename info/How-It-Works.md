@@ -1,4 +1,3 @@
-
 **Here is a normal workflow for setting up an app with StyleKit:**
 
 1. Start by importing the default styles:  
