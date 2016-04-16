@@ -1,4 +1,4 @@
-Element has XCode playground support:
+**Element has XCode playground support:**
 
 Here is an example where the GraphicsLib is used: (GraphicsLib is the graphics engine in Element)
 
