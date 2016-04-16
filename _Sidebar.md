@@ -1,8 +1,8 @@
 **Features**
 
-* [[Animation]]
 * [[Live Edit]]
 * [[playground support]]
+* [[Animation]]
 
 **Info**
 
