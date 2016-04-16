@@ -1,0 +1,249 @@
+**Todo:**
+- [ ] **Active:**
+ - [ ] Investigate userInfo when posting notification (can it be populated with booleans, mouse position, instance references etc?)
+ - [x] Make SizeableGraphic Extend SizeableDecorator, so that you dont have to type check when getting size
+ - [x] implement margin-top etc
+ - |X] margin support for TextSkin
+ - [x] SelectButton
+ - [x] Make StyleResolver support CSS id and the cascade scheme
+ - [ ] **SVG Asset** 
+   - [ ] Loading of .svg file
+   - [ ] SVG asset skin
+   - [ ] SVG drawing lib
+ - [ ] **try to make the tabbar example**
+ - [x] SelectButton
+ - [ ] RadioButton
+   - [x] RadioBullet
+ - [ ] CheckButton
+ - [x] Implement DropShadow (outer and inner)
+ - [ ] test what happens if you set an if flag in the drawRect method, will the graphics be deleted?
+  - [ ] what happens if you set frame origin and frame size etc, does drawrect get called?, 
+    - [ ] if it does then you can probably just do all alignment via path translation
+ - [x] Read about NSView optimization!!!!!!
+ - [x] Test what happens when you call setNeedsDisplay, does all views update? and discuss what happens in a blog post
+ - [x] Add code convention .numbers to research project
+ - [x] Create the TextButton class with Text as a child
+   - [x] With changing text based on the state
+     - [x] Make a gif video of this
+ - [x] Make a twitter account for ElementUI
+ - [x] Do more research into selectors,events,delegation practices in osx ui
+   - [x] Hit the books (Especialy that book about design patterns, Observer pattern in particular)
+   - [x] take a look at how your main project routes events around, try to find a solution that mimics this
+   - [x] Setup a ~~delegation~~ or event system for the new button class
+   - [x] Make an example where a button changes a text element based on interactions
+ - [x] Try to style a button as the original button Design
+   - [x] Support for multi color gradient etc?
+ - [x] Start testing Button.css etc
+   - [x] figure out the hit state of an NSView, see old code
+   - [x] try to get the state machine to work
+   - [x] figure out the getClass stuff
+ - [ ] Search for the grid class and you may find the new testfactory code
+ - [x] Start research Text in quartz 
+   - [x] Start with the Quartz books and add notes in the quartz research paper, check videos, check all books. 
+   - [x] make overview of what to learn
+   - [x] cross research with the new Text classes, anything of need?
+   - [x] look at your textSkin class, what is needed?
+   - [x] add the textFormat class
+   - [x] add code to cssPropParser
+   - [x] add code to stylePropParser
+   - [x] add TextSkin, ITextSkin
+   - [x] run test
+ - [x] Make Graphic.swift extend Decoratable (feels cleaner)
+ - [ ] Create A method extension in your regexp class that enables associative naming groups RegExp.match("abc 123","(\\w{3})(\\d)",[letters,"numbers"]) and then returns a Dictionary and also for matches, that does the same thing but returns an array with dictionaries 
+ - [x] ~~If you cant clear CGContext then you need to have a class that extends NSView~~
+   - [x] ~~So that you can call needsDisplay or drawRect as a clear call~~
+   - [x] Try clearing again with a transparent window, and see if the black box appears again
+ - [ ] Recreate the TestGraphicFactory test from the old code.
+   - [ ] Fire up the old project and see if everything works as expected there
+   - [ ] Compare new code vs old code. Any diff?
+ - [ ] Implement the Line masking
+   - [ ] Test multiple clipping in playground, think gradientLine with masking
+   - [ ] what is masking in quartz and how does it differ from clipping?
+ - [x] Implement the offset classes
+   - [x] try to implement the fillet classes with alignment, maybe they work better
+ - [x] Investigate how to create circular ui designs in Element (by RoundRect or SVG asset)
+ - [x] Implement GradientLine with GradientDecorator
+   - [x] Test combination of color and gradient etc
+ - [ ] Implement drop shadow support
+   - [ ] Drop shadow research, add notes to Quartz research paper
+ - [x] Implement line drawing with GraphicDecoratable
+ - [x] Implement Gradient fill
+   - [x] Support gradient through the CSS parser
+   - [x] Support gradient Rotation
+     - [x] Add support for rotation in the Graphic and Graphics class
+ - [x] Implement LineStyle with Skin
+ - [x] Implement RoundRect Decorator with Skin
+ - [x] Implement Full hex color support as UInt
+   - [x] run tests in playground
+   - [x] Do more google research for previous made code
+   - [x] Support for 3 char hex colors (verify that there is support for this in the old code?)
+ - [x] Try to add more complex CSS Styles
+ - [x] Implement Skin with element
+   - [x] Implement SkinResolver
+ - [ ] Implement the StyleResolver.style()
+   - [x] Implement query selectors
+   - [ ] Weighted styles 
+ - [x] Implement the StylePropertyParser
+   - [x] run basic tests in playground 
+   - [x] add to main project
+   - [x] run tests in main project
+ - [x] Implement the SelectorParser
+   - [x] Run basic tests in playground
+   - [x] add to element src in main projects
+   - [x] run tests in main project
+   - [x] add comments
+ - [x] Implement the css parser classes, so that you can more easily test other parts of element
+   - [x] run tests in playground for most cases
+   - [x] add to element src in main projects
+   - [x] run tests in main project
+   - [x] add comments
+ - [ ] Implement the offset classes
+ - [x] Implement your current Graphics routine with the current Element routine
+   - [x] Clean up the Element class
+   - [x] Move the current Quartz routine into the XCode Element project
+   - [x] Try to make a gradient button with the new code
+     - [x] Populate a new style with the needed gradient values
+ - [ ] Organize your swift research into .md docs
+   - [ ] Then create that indexer process for MDHelper for index trees and sidebar
+     - [ ] Does sidebar support trees? or just 1 level list?
+ - [ ] Drawing Tests: (Playground) (Quartz)
+   - [x] Add CapStyle, joint,miter, etc to Graphics Line class
+   - [x] Draw a rect with a blue color 
+   - [x] Draw a circle with a red Color
+   - [x] Draw a RoundRect with a Green Color
+   - [x] Draw an Ellipse with a Purple Color
+   - [x] Draw a Rectangle with Color and stroke
+   - [x] Draw many shapes on context
+     - [x] With different styles applied (Need endFill?)
+   - [x] Draw a Rectangle with just a Stroke
+   - [x] Draw a Rectangle with a gradient Fill
+   - [ ] Create better drawing process for Quartz (mimics what you need)  
+     - [x] Research this: drawing should be a 4 step process: clear,fill/stroke,draw,stopFill
+     - [x] Add support for multiple gradients and locations
+       - [x] Add an automatic interpolation method that creates cgfloats between 0-1 for the count of locations
+     - [x] Add a Gradient class for defining the gradient the gradientFill call will use
+     - [x] Add support for Radial gradient for stroke and Fill
+       - [x] Add support for setting gradient type in the gradient obj
+       - [x] implement radial gradient for fill and stroke
+     - [ ] Implement matrix for the gradient (do this a bit later)
+       - [x] ~~Add support for Start point and end point of gradientFill~~
+       - [ ] Rotation var in gradient, do this later when you do matrix, if at all
+       - [ ] Implement matrix instead, but a convenient way of making it (decide when you have more info)
+     - [x] Test if transparency works as expected with the gradients
+     - [x] make sure this process can handle all the different drawing modes, none,stroke/fill,gradient ++
+     - [x] implement the gradient stroke with this process
+   - [x] Make an universal draw method that is fill/stroke/gradientFill/gradientStroke aware
+     - [x] Handle the clipping of gradientFill in this draw method
+     - [x] Handle the clipping of gradientStroke in this draw method 
+     - [x] Make sure that you are able to continue to draw shapes in the same context afterwards
+   - [ ] Do a clipping test of two rects (Listing2.7 Clippingacircle)
+   - [ ] Do a Quartz text test. 
+   - [ ] Do a "outline stroke" test of a stroke separate of the gradientStroke test
+   - [x] Draw a Rectangle with a gradient Stroke
+   - [x] Draw a Rectangle with a  gradient fill and gradient stroke 
+   - [x] Transform a rectangle, scale, skew, rotate
+   - [x] Transparency fill with a rectangle
+   - [ ] Test drop shadow with a rectangle
+   - [ ] Start implementing the css test shapes (offset types)
+     - [ ] Implement the offset align primitives 
+     - [ ] Implement the offset align utils 
+ - [ ] Do this: Best Button tutorial around: [raywenderlich](http://www.raywenderlich.com/33330/core-graphics-tutorial-glossy-buttons)  (Except GraientLine)
+ - [ ] Do this: Best NSTableView cutomization around: [raywenderlich](http://www.raywenderlich.com/32925/core-graphics-tutorial-shadows-and-gloss) 
+ - [x] ~~Draw something in paint code and look at the end result, rotation etc. then try to load this in your dirty rect example~~
+   - [x] Paint code doesnt use quartz, you need quartz for gradient strokes, Paint code doesnt suppert gradient strokes
+ - [ ] Do this quartz tutorial: https://www.hackingwithswift.com/read/27/3/drawing-into-a-core-graphics-context
+ - [x] ~~**This is your bible for a while:**~~ 
+   - [ ] too dense!! "Cocoa-drawing-guide.pdf" 200 pages of geom [here](https://goo.gl/H4QolZ) 
+ - [ ] **Try to fix you mac mini issues. you need access to resources to work efficiently** 
+   - [ ] Research ssd and ram: "2x ssd's 256gb" VS "1x ssd 256gb" and "1x 2gb hd" 
+ - [ ] Implement the selector class
+   - [ ] Take alook at that other selector class someone else made
+   - [x] Test the selector scheme with button interaction
+   - [x] Get the basic selector scheme up an running 
+   - [ ] Add the ability to default to "idle state style" if "down state style" isnt found etc
+ - [ ] Impliment the state matchine to synthesize the skinState for Button (overdownfillcolor etc)
+ - [ ] Impliment Gradient and Rounded rect
+   - [ ] Use CALayer
+     - [x] try to draw a custom path
+     - [x] try to impliment sublayers
+     - [x] try to impliment CALAyer in element
+       - [x] Try to get CAGradientLayer to work. (It works but doesnt support radial gradient)
+     - [ ] try to use mask with a sublayer
+     - [x] try to draw many geoms in one CALayer
+     - [x] try to draw a Gradient
+       - [x] Use nsBezierpath and nsGradient
+     - [x] try to find a book about core graphics
+       - [x] try to find more books about core graphics and cocoa drawing
+     - [ ] Start to impliment the drawing stuff in utility methods. 
+     - [ ] Extend NSColor to support CAColor, Also make your own Color class, that supports hex colors. and an alpha and extend it to supoprt ns,ca,ui,ci etc
+       - [ ] Actually extend UInt with an nsColor method let red:NSColor = 0xFF00FF.nsColor
+         - [ ] Also extend string this way: let blue:NSColor = "0x00FFFF".nsColor
+           - [ ] also support let green = "#00FF00".nsColor and "FF0".nsColor, ""#0F0".nsColor you have code for this in the old Element lib
+   - [x] Research how to draw perfect round rects, the current ones are off (check other books?)
+   - [x] Research drawing gradient, see the Orielly book
+   - [x] Research drawing rounded rects see orielly book
+   - [x] Research using draw dirty rect instead of filling layer with Color
+   - [ ] Figure out what "needsDisplay = true" is?
+   - [x] Try to work with general drawing, get a basic understanding and make some utility classes
+ - [ ] ~~Start adding selector class to the fold. and style based on state etc. Compare notes on this firstFunction~~
+ - [ ] Move the current element code into the element project
+   - [ ] Get the gradients while you are at it
+ - [ ] Try to style text of the button (see that youtube video for this)
+ - [ ] Try to get events from button from from subchild of a components
+ - [ ] Try to build a button with NSView only 
+ - [ ] Do event tests with this from subChildren of a component etc
+ - [ ] Try to style a textfield 
+ - [ ] get a hex int to hex string converter that works (you have this but look online first)
+ - [x] get line aka stroke to work
+ - [x] Install the awesome ios color scheme.
+ - [x] Get Element to recognize class type and then set style to equivalent style
+ - [x] Try to style Button
+   - [x] Get mutating func working with an extension
+	- [x] Get skinState to work
+	- [x] Add utility style methods like copy,overideStyleProperty etc
+- [ ] **Generalities:**
+ - [x] Merge the Element lib on your ipad to your macbook. 
+   - [x] a way to do it is to create 2 local repos and gracefully merge them. research this, or use
+   - [x] ~~or do it via bitbucket~~
+ - [ ] Research advance use of playground: [here](http://nshipster.com/xcplayground/) 
+ - [x] Research swift framework: [here](http://ihunter.svbtle.com/how-to-import-framework-in-playground) 
+ - [x] ~~Upload the current Element code to BitBucket, and sync it with macbook, ipad, iphone and mac mini( this is important becuase you can then chip away at small problems while researching on your ipad}~~
+ - [ ] We need gitSync to work with private repos, so that we can upload Element to bitbucket. so that it can be vcs'ed
+ - [x] ~~Add the xcode libs to bitbucket priv repo?~~
+   - [ ] Setup a priv git account on the macmini, you found a tut for this!
+ - [x] ~~other people must have writtem swift gotchas / guides, find them see awesome list for this~~
+   - [x] apparently not, so write your own
+ - [ ] how do you make stopPropagation working in swift?
+ - [ ] how does the text elemnt work in swift is it as extensive as in other languages?
+ - [ ] when coding obj-c impliment some of the commenting convention found [here](https://github.com/NYTimes/objective-c-style-guide) 
+ - [ ] download the lister app by apple to check it out [here](https://developer.apple.com/library/prerelease/ios/samplecode/Lister/Introduction/Intro.html) 
+ - [ ] research delegate
+ - [ ] Do a test with NsNotif... to se if it could be used as the observer class for user interections in Element (think checkButton, lists, focus triggers etc) must be simple to use, optionaly you could use the sterling event dispatcher port
+ - [ ] ~~do research then try to get retina support on your current codebase and setup~~ (this is on hold, swift is lovely)
+ - [ ] Research nsnotificationcenter vs delegate vs Key-Value-Observation aka kvo
+ - [ ] Contemplate renaming project to StyleKit (more in style with the apple world) or Element Kit? 
+ - [x] ~~Start adding Swift code to this repo base on the code on BitBucket~~
+ - [x] Sync this wiki to mac mini and macbook.
+ - [x] mostly this project will consist off research post in wiki and issues, about regexp, super class tests, database integration, svg drawing, graphics drawing etc, to see if Element is even viable to be made for swift. 
+ - [x] research optional chaining: [here](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/OptionalChaining.html) 
+ - [x] ~~research interface builder~~ its bad
+ - [x] custom operators in swift, google it
+ - [x] how do you throw an error in swift
+ - [x] can you use is type in conjunction with Protocols, YES!!!!
+ - [x] naming scheme for protocols, IPlayble or? [swift naming conventions](https://github.com/raywenderlich/swift-style-guide#naming) 
+ - [x] how do you use a windown in swift, do you have access to evry part of it? Yes!
+ - [x] does custom windows have a shadow? do extensive research into the window in swift,They can!!
+ - [x] does swift have display containers, and can you querry them for childrens? parent?,yes views
+ - [x] how do you deal with events in swift? can you obtain targets from events, bubbling etc?
+ - [x] what is the prefered commenting style in swift? javadoc or? there is non yet
+ - [x] does swift have typeOf? not yet, sudo solutions do exist
+ - [x] can you get classtype from class path? use regedp
+ - [x] class derived from instance, not yet,sudo solution exist
+ - [x] qualifiedSuperclassName? yes, its called .dynamicType
+ - [x] qualifiedClassName.5 yes. String(self) see classhirarchy,md for more info
+ - [x] does swift have arry methods such as pop, shift, unshift etc? [here](https://github.com/mredig/SKUtilities/blob/master/time_conv/Utilities/SGG_SKUtilities.m) 
+ - [x] does swift hav NaN values when dealing with numbers? or do you use nil for this? whatabout negative NaN? [here](http://stackoverflow.com/questions/24351377/which-is-the-swift-equivalent-of-isnan) 
+ - [x] how do you dispatch an event with swift? NSNotification
+ - [x] ~~upscale the 1x UI previews you have now to 2x for the retina view. This may be tediouse but probably worth adding to the readme.md file. your cur lib supports retina~~ 
+ - [x] start adding utils methods wi stub code into the Swift element project, after model from prev projects
+ - [x] write a simple apllescript app that sorts markdown todo lists. 45min

@@ -1,10 +1,19 @@
 **Components**
 
 * [[Button]]
-* [[Stepper]]
+* [[CheckBoxButton]]
+* [[ColorPanel]]
+* [[GradientPanel]]
+* [[IconBar]]
+* [[LeverSpinner]]
 * [[List]]
-* [[Table]]
+* [[RadioBullet]]
+* [[RBSliderList]]
 * [[Slider]]
+* [[Stepper]]
+* [[TabBar]]
+* [[Table]]
+* [[Window]]
 
 **Info**
 
