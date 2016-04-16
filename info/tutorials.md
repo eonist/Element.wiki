@@ -1,8 +1,8 @@
 ### Install Element:
 
 1. Download Element
-2. Download swift-utils
-3. Drag and drop both folders into XCode
+2. Download [swift-utils](https://github.com/eonist/swift-utils) 
+3. Drag both folders into XCode
 
 **Here is a normal workflow for setting up an app with StyleKit:**
 
