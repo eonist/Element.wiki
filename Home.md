@@ -1,3 +1,3 @@
 <img width="200" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/element_logo.svg">
 
-On the right you will find articles on how to use the different UI components. Also be sure to download the Element [Explorer](https://github.com/stylekit/explorer)  app to have a central place to refer to when setting up different components. The OSX 10.11 El Capitan CSS StyleKit: [here](https://github.com/stylekit/ElCapitan) 
+**On the right** you will find articles on how to use the different UI components. Also be sure to download the Element [Explorer](https://github.com/stylekit/explorer)  app to have a central place to refer to when setting up different components. The OSX 10.11 El Capitan CSS StyleKit: [here](https://github.com/stylekit/ElCapitan) 
