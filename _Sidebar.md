@@ -1,7 +1,7 @@
 **Info**
 
 * [[Features]]
-* [[Tutorial]]
+* [[Tutorials]]
 
 **Components Other**
 
