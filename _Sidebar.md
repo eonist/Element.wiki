@@ -3,32 +3,29 @@
 * [[Live Edit]]
 * [[playground support]]
 * [[Animation]]
-
-**Info**
-
 * [[Tutorial]]
 * [[Example App]]
 
-**Other-UI**
+**Components Other**
 
 * [[ColorBox]]
 * [[ColorInput]]
 * [[ColorPanel]]
 * [[GradientPanel]]
 
-**Advance-UI**
+**Components Advance**
 
 * [[SliderTreeList]]
 * [[Table]]
 * [[TreeList]]
 
-**Basic-UI**
+**Components Basic**
 
 * [[Button]]
 * [[CheckBoxButton]]
 * [[ColorTags]]
 * [[ComboBox]]
-* [[HNodeSli]]
+* [[HNodeSlider]]
 * [[IconBar]]
 * [[IconButton]]
 * [[IconButtons]]
@@ -48,7 +45,7 @@
 * [[TextArea]]
 * [[TextButton]]
 * [[TextInput]]
-* [[VNodeSli]]
+* [[VNodeSlier]]
 * [[VolumeSlider]]
 * [[Window]]
 
