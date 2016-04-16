@@ -40,6 +40,13 @@ class SpecialButton:Button{
 `cmd + r`
 
 
+### UIExplorer app:
+
+a central place to refer to when setting up different components: [Explorer](https://github.com/stylekit/explorer)  
+
+### StyleKits:
+The OSX 10.11 El Capitan CSS StyleKit: [here](https://github.com/stylekit/ElCapitan) 
+
 ### Example code:
 
 **Inline CSS**
