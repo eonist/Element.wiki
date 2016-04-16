@@ -1,10 +1,7 @@
-**Features**
+**Info**
 
-* [[Live Edit]]
-* [[playground support]]
-* [[Animation]]
+* [[Features]]
 * [[Tutorial]]
-* [[Example App]]
 
 **Components Other**
 
