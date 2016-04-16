@@ -1,7 +1,7 @@
 Case study of the List element<!--more-->
 
-
-<img width="224" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2016-02-18 at 07.45.26.png">  
+<img width="434" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2016-04-13 at 14.58.33.png">
+ 
 - 1. [Example](#example) 
 - 2. [Notes](#notes) 
 - 3. [Tasks](#tasks) 
