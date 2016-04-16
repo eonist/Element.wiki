@@ -96,12 +96,3 @@ Button:down{
 	drop-shadow(0px 0 #002D4E 0.8 1.6 1.6 2 2 false);/*same as SubtleShadow but with a blue tint*/
 }
 ```
-
-**Example App** (with default styles)  
-
-![regular](https://cloud.githubusercontent.com/assets/11816788/10409978/73830764-6f33-11e5-9123-fc01cb294feb.png) 
-
-**Different CSS file**
-
-(same code, different .css files)  
-![different](https://cloud.githubusercontent.com/assets/11816788/10409979/738342f6-6f33-11e5-9910-536762c9669c.png) 
