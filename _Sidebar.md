@@ -1,3 +1,13 @@
+**Features**
+
+* [[Animation]]
+* [[Live Edit]]
+* [[playground support]]
+
+**Info**
+
+* [[Tutorial]]
+
 **Components**
 
 * [[Button]]
@@ -14,7 +24,3 @@
 * [[TabBar]]
 * [[Table]]
 * [[Window]]
-
-**Info**
-
-* [[Tutorial]]
