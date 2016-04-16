@@ -42,7 +42,6 @@
 * [[TextArea]]
 * [[TextButton]]
 * [[TextInput]]
-* [[VNodeSlier]]
+* [[VNodeSlider]]
 * [[VolumeSlider]]
 * [[Window]]
-
