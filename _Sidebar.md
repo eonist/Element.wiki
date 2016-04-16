@@ -9,14 +9,28 @@
 * [[Tutorial]]
 * [[Example App]]
 
-**Components**
+**Other-UI**
+
+* [[ColorBox]]
+* [[ColorInput]]
+* [[ColorPanel]]
+* [[GradientPanel]]
+
+**Advance-UI**
+
+* [[SliderTreeList]]
+* [[Table]]
+* [[TreeList]]
+
+**Basic-UI**
 
 * [[Button]]
 * [[CheckBoxButton]]
-* [[ColorPanel]]
+* [[ColorTags]]
 * [[ComboBox]]
-* [[GradientPanel]]
+* [[HNodeSli]]
 * [[IconBar]]
+* [[IconButton]]
 * [[IconButtons]]
 * [[LeverSpinner]]
 * [[List]]
@@ -27,16 +41,14 @@
 * [[SelectButton]]
 * [[SingleLineTextArea]]
 * [[Slider]]
+* [[SliderList]]
 * [[SliderTextArea]]
-* [[SliderTreeList]]
 * [[Stepper]]
 * [[TabBar]]
-* [[Table]]
 * [[TextArea]]
 * [[TextButton]]
 * [[TextInput]]
+* [[VNodeSli]]
 * [[VolumeSlider]]
 * [[Window]]
-
-
 
