@@ -1,3 +1,5 @@
+<img width="460" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2016-04-14 at 12.51.44.png">
+
 Testing some states with some different styles<!--more--> :  
 
 **CSS:**
