@@ -3,20 +3,20 @@
 * [[Features]]
 * [[Tutorials]]
 
-**Components Other**
+**Components (Other)**
 
 * [[ColorBox]]
 * [[ColorInput]]
 * [[ColorPanel]]
 * [[GradientPanel]]
 
-**Components Advance**
+**Components (Advance)**
 
 * [[SliderTreeList]]
 * [[Table]]
 * [[TreeList]]
 
-**Components Basic**
+**Components (Basic)**
 
 * [[Button]]
 * [[CheckBoxButton]]
