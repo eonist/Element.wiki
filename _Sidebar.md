@@ -3,18 +3,18 @@
 * [[Features]]
 * [[Tutorials]]
 
+**Components (Advance)**
+
+* [[SliderTreeList]]
+* [[Table]]
+* [[TreeList]]
+
 **Components (Other)**
 
 * [[ColorBox]]
 * [[ColorInput]]
 * [[ColorPanel]]
 * [[GradientPanel]]
-
-**Components (Advance)**
-
-* [[SliderTreeList]]
-* [[Table]]
-* [[TreeList]]
 
 **Components (Basic)**
 
