@@ -1,6 +1,5 @@
 **Info**
 
-* [[Features]]
 * [[Tutorials]]
 
 **Components (Advance)**
