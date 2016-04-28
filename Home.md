@@ -1,5 +1,3 @@
-<img width="200" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/element_logo.svg">
-
 ### Live Edit feature:
 
 <img width="448" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/live_edit_3.mov.gif">
