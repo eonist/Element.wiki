@@ -1,10 +1,3 @@
-### Rich interactive animations:
-
-<img width="456" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/demo_app_30fps_full_smaller_size.gif">  
-High-res 60FPS version of the above Gif-anim here: [vimeo](https://vimeo.com/158515887)  or [dropbox](https://dl.dropboxusercontent.com/u/2559476/demo_app_60fps_full.mov)
-
-Element now has support for [rich interactive animation in 60FPS](http://stylekit.org/blog/2016/02/24/CVDisplayLink/) (The first ever swift UI framework that offers this, not even apple has this) 
-
 ### Element has XCode playground support:
 
 Here is an example where the GraphicsLib is used: (GraphicsLib is the graphics engine in Element)
@@ -17,8 +10,3 @@ Here is an example where the GraphicsLib is used: (GraphicsLib is the graphics e
 
 Edit your UI design "live" while the app is running. No recompiling needed. Use any TextEditor to edit the .css files   
 [vimeo](https://vimeo.com/162281545) 
-
-Live Styling a volume-slider: [vimeo](https://vimeo.com/162808921)  
-Live Styling a button: [vimeo](https://vimeo.com/162510726)  
-Realigning design assets: [vimeo](https://vimeo.com/162430939)   
-Live changing SVG design: [vimeo](https://vimeo.com/162366067)   
