@@ -1,8 +1,8 @@
-# How does it work:
+# How it works:
 
 1.  [Element](#)
 2.  [Skin](#)
--  [GraphicsSkin](#)
+3.  [GraphicsSkin](#)
 4.  [Graphics](#)
 5.  [Style](#)
 5.  [SkinState](#)
