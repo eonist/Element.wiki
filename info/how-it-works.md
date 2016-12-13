@@ -1,29 +1,31 @@
 # How it works:
 
-1.  [Element](#)
-2.  [Skin](#)
-3.  [GraphicsSkin](#)
-4.  [Graphics](#)
-5.  [Style](#)
-5.  [SkinState](#)
-6.  [StyleManager](#)
-7.  [Layout alignment](#)
-8.  [Custom graphics](#)
-
-### Element (is an NSView)
-
+1. [Element](#)
+    - [Skin](#)
+        * [GraphicsSkin](#)
+		* [Graphics](#)
+    - [Style](#)
+	    * [SkinState](#)
+		* [StyleProperty](#)
+2.  [StyleManager](#)
+3.  [Layout alignment](#)
+4.  [SVG](#)
+    
+### Element 
+- is an NSView
 - Element has 3 parts: Skin, Style and State
 - Every GUI component has 1 Element
 
-### Skin (There are 2 types of Skin classes)
+### Skin
+There are 2 types of Skin classes:
 1. GraphicsSkin
 2. TextSkin (NSTextField)
 
-#### GraphicsSkin (is a NSView)
-And has 1 or more Graphics classes 
+#### GraphicsSkin
+Is a NSView and has 1 or many Graphics classes 
 
-#### Graphics (is an NSView)
-The Graphics class has 2 CAShape classes attached:
+#### Graphics
+The Graphics class is an NSView and has 2 CAShape classes attached:
 1. LineShape 
 2. FillShape
 
@@ -49,5 +51,5 @@ It supports chain importing other .css files
 GUI components are aligned and positioned through .css layout rules.
 Float, clear, display etc. components can also be positioned manually with swift code. 
 
-#### Custom graphics:
+#### SVG:
 Multiple SVG vector graphics can be easily inserted in any Skin. 
