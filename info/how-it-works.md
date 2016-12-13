@@ -1,19 +1,28 @@
-## How does it work:
+# How does it work:
 
-Every GUI component has 1 Element
+1.  [Element](#)
+2.  [Skin](#)
+-  [GraphicsSkin](#)
+4.  [Graphics](#)
+5.  [Style](#)
+5.  [SkinState](#)
+6.  [StyleManager](#)
+7.  [Layout alignment](#)
+8.  [Custom graphics](#)
 
 ### Element (is an NSView)
 
-Element has 3 parts: Skin, Style and State
+- Element has 3 parts: Skin, Style and State
+- Every GUI component has 1 Element
 
 ### Skin (There are 2 types of Skin classes)
 1. GraphicsSkin
 2. TextSkin (NSTextField)
 
-#### GraphicsSkin is a NSView
+#### GraphicsSkin (is a NSView)
 And has 1 or more Graphics classes 
 
-#### Graphics Class is a NSView
+#### Graphics (is an NSView)
 The Graphics class has 2 CAShape classes attached:
 1. LineShape 
 2. FillShape
