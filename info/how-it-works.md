@@ -1,5 +1,3 @@
-# How it works:
-
 1. [Element](#)
     - [Skin](#)
         * [GraphicsSkin](#)
