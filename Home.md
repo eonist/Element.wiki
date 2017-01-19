@@ -2,6 +2,8 @@
 
 <img width="530" alt="img" src="https://raw.githubusercontent.com/stylekit/img/master/PlaygroundFrameworkLoop_20FPS_half_size.mp4.gif">
 
+[More info here](http://stylekit.org/blog/2017/01/16/playground-and-framework/) 
+
 ### Element has XCode playground support:
 
 Here is an example where the GraphicsLib is used: (GraphicsLib is the graphics engine in Element)
