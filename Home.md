@@ -2,7 +2,11 @@
 
 Here is an example where the GraphicsLib is used: (GraphicsLib is the graphics engine in Element)
 
-<img width="1072" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2016-04-16 at 15.32.42.png">
+<img width="536" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2016-04-16 at 15.32.42.png">
+
+### Interactivity in XCode playground:
+
+<img width="530" alt="img" src="https://raw.githubusercontent.com/stylekit/img/master/PlaygroundFrameworkLoop_20FPS_half_size.mp4.gif">
 
 ### Live Edit feature:
 
