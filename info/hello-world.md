@@ -1,6 +1,6 @@
 ## Hello world w/ Element
 
-Swift code:
+### Swift code:
 
 ```swift
 let style = Style("Button",[],[StyleProperty("fill",NSColor.blue)])
@@ -12,5 +12,5 @@ func onClick(event:Event){
 btn.event = onClick
 ```
 
-Demo:
+### Demo:
 <img width="1048" alt="img" src="https://raw.githubusercontent.com/stylekit/img/master/hello world.mp4.gif">
