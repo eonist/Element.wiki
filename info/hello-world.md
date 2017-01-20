@@ -1,4 +1,4 @@
-## Hello world w/ Element
+## Hello world in Element
 
 ### Swift code:
 
@@ -14,3 +14,8 @@ btn.event = onClick
 
 ### Demo:
 <img width="1048" alt="img" src="https://raw.githubusercontent.com/stylekit/img/master/hello world.mp4.gif">
+
+### Resources:
+[NSView in playground](https://gist.github.com/eonist/0aa86f28aaec7f94729f3cbfdab83636)   
+  
+[Third party frameworks in playground](http://stylekit.org/blog/2017/01/16/playground-and-framework/)   
