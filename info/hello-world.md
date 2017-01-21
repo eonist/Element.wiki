@@ -12,7 +12,7 @@ func onClick(event:Event){
 btn.event = onClick
 ```
 
-### Demo:
+### Playground Demo:
 <img width="1048" alt="img" src="https://raw.githubusercontent.com/stylekit/img/master/hello world.mp4.gif">
 
 ### Resources:
