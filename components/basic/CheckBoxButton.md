@@ -1,7 +1,7 @@
 Case study of the CheckBoxButton element<!--more-->
 
 
-<img width="450" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/el_cap_check_box_btn.mov.gif">
+<img width="450" alt="img" src="https://raw.githubusercontent.com/stylekit/img/master/el_cap_check_box_btn.mov.gif">
  
  
 - 1. [Example](#example) 

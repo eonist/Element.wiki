@@ -1,4 +1,4 @@
-<img width="430" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/volumeslider.mov.gif">
+<img width="430" alt="img" src="https://raw.githubusercontent.com/stylekit/img/master/volumeslider.mov.gif">
 
 **Example code:**  
 

@@ -1,8 +1,8 @@
 Introducing the TabBar made with Element:<!--more--> 
 
-<img width="365" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2016-04-12 at 14.37.33.png">
+<img width="365" alt="img" src="https://raw.githubusercontent.com/stylekit/img/master/Screen Shot 2016-04-12 at 14.37.33.png">
 
-<img width="240" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/3wfe32fewfw.gif">
+<img width="240" alt="img" src="https://raw.githubusercontent.com/stylekit/img/master/3wfe32fewfw.gif">
 
 
 The pure swift code: 

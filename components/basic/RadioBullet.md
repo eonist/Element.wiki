@@ -1,8 +1,8 @@
 Case study of the RadioBullet element <!--more-->
 
-<img width="500" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/radiobullets_crop_low.gif">
+<img width="500" alt="img" src="https://raw.githubusercontent.com/stylekit/img/master/radiobullets_crop_low.gif">
 
-<img width="197" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2016-04-11 at 08.58.59.png">
+<img width="197" alt="img" src="https://raw.githubusercontent.com/stylekit/img/master/Screen Shot 2016-04-11 at 08.58.59.png">
 
 - 1. [Example](#example) 
 - 2. [Notes](#notes) 

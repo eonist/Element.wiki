@@ -1,4 +1,4 @@
-<img width="460" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2016-04-14 at 12.51.44.png">
+<img width="460" alt="img" src="https://raw.githubusercontent.com/stylekit/img/master/Screen Shot 2016-04-14 at 12.51.44.png">
 
 Testing some states with some different styles<!--more--> :  
 
@@ -28,4 +28,4 @@ StyleManager.addStyle(css)
 let textButton = TextButton("Hello world",200,80)
 self.addSubview(textButton)
 ```
-<img width="320" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/23oifje2424.gif">
+<img width="320" alt="img" src="https://raw.githubusercontent.com/stylekit/img/master/23oifje2424.gif">

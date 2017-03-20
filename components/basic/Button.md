@@ -1,4 +1,4 @@
-<img width="434" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/Screen Shot 2016-04-12 at 11.22.05.png">
+<img width="434" alt="img" src="https://raw.githubusercontent.com/stylekit/img/master/Screen Shot 2016-04-12 at 11.22.05.png">
 
 
 

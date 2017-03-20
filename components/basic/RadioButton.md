@@ -1,1 +1,1 @@
-<img width="410" alt="img" src="https://dl.dropboxusercontent.com/u/2559476/colorpanel_el_cap.mov.gif">
+<img width="410" alt="img" src="https://raw.githubusercontent.com/stylekit/img/master/colorpanel_el_cap.mov.gif">
