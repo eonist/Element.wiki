@@ -2,6 +2,7 @@
 
 * [[Diagrams]]
 * [[Tutorials]]
+* [[frameworkInstructions]]
 
 **Components (Advance)**
 
