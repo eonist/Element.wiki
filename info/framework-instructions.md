@@ -3,7 +3,6 @@
 3. make .framework from Element files (drag Utils.framework into framework project)
 4. make a new App project. (drag both Element.framework and Utils.framework into app-project)
 5. Add both frameworks under Embedded binaries in the app's General settings
-
-Add Hello world code from here: https://github.com/eonist/Element#installation
+6. Add Hello world code from [here](https://github.com/eonist/Element#installation) 
 
 **Note:** [How to make .framework](http://stylekit.org/blog/2017/01/14/framework/) 
