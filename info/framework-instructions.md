@@ -8,4 +8,4 @@
 **Note:** [How to make .framework](http://stylekit.org/blog/2017/01/14/framework/) 
 
 
-Alternatively you can drag and drop [these](https://github.com/carg0/framework) Binaries into your XCode project and test Element right away. Don't forget Adding the frameworks to the Embedded binaries section. 
+Alternatively you can drag and drop [these](https://github.com/carg0/framework) Binaries into your XCode project and test Element right away. Don't forget Adding the frameworks to the Embedded binaries section. And you should be able to test Element in no time.
